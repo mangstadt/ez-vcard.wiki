@@ -186,9 +186,8 @@ Defines the location of the person's birth.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
 
 **Java class:** [ezvcard.property.Birthplace](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Birthplace.html)
 
@@ -324,9 +323,8 @@ Defines the person's time of death.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
 
 **Java class:** [ezvcard.property.Deathdate](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Deathdate.html)
 
@@ -378,9 +376,8 @@ Defines the location of the person's death.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
 
 **Java class:** [ezvcard.property.Deathplace](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Deathplace.html)
 
@@ -444,9 +441,9 @@ Defines a professional subject area that the person has knowledge of. For exampl
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** | 
+[RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
 
-```java*``` Defined in separate specification.
 
 **Java class:** [ezvcard.property.Expertise](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Expertise.html)
 
@@ -536,9 +533,8 @@ Defines a recreational activity that the person actively engages in. For example
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
 
 **Java class:** [ezvcard.property.Hobby](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Hobby.html)
 
@@ -554,10 +550,9 @@ vcard.addHobby(hobby);
 An instant message handle.  The handle is represented as a URI in the format "`<IM-PROTOCOL>:<IM-HANDLE>`".  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **3.0**```java**``` [RFC 4770](http://tools.ietf.org/html/rfc4770) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+[RFC 4770](http://tools.ietf.org/html/rfc4770) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
-
-```java*``` Defined in separate specification.
 
 **Java class:** [ezvcard.property.Impp](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Impp.html)
 
@@ -578,9 +573,8 @@ Defines a recreational activity that the person is interested in. For example, i
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.5](http://tools.ietf.org/html/rfc6715#page-5)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6715 p.5](http://tools.ietf.org/html/rfc6715#page-5)
 
 **Java class:** [ezvcard.property.Interest](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Interest.html)
 
@@ -680,7 +674,7 @@ Defines the exact text to put on the mailing label when sending snail mail to th
 
 **Java class:** [ezvcard.property.Label](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Label.html)
 
-`*`The label property is not supported in vCard version 4.0. Instead, labels are included as <i>parameters</i> to their corresponding ADR properties. When marshalling a vCard, ez-vcard will use either the label property or the LABEL parameter, depending on the requested vCard version.
+`*`The label property is not supported in vCard version 4.0. Instead, labels are included as _parameters_ to their corresponding ADR properties. When marshalling a vCard, ez-vcard will use either the label property or the LABEL parameter, depending on the requested vCard version.
 
 **Orphaned labels**
 
@@ -866,9 +860,8 @@ Defines a URI that can be used to retrieve information about the person's co-wor
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.6](http://tools.ietf.org/html/rfc6715#page-6)
-
-```java*``` Defined in separate specification.
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+[RFC 6715 p.6](http://tools.ietf.org/html/rfc6715#page-6)
 
 **Java class:** [ezvcard.property.OrgDirectory](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/OrgDirectory.html)
 
@@ -929,7 +922,7 @@ Identifies the software application that created the vCard.
 
 ```java
 VCard vcard = new VCard();
-vcard.setProdId("ez-vcard 0.6.0");
+vcard.setProdId("ez-vcard 0.9.6");
 ```
 
 #PROFILE
@@ -1014,14 +1007,14 @@ Defines a string that should be used when an application sorts this vCard in som
 
 **Java class:** [ezvcard.property.SortString](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/SortString.html)
 
-`*`The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the N (`StructuredName`) and/or ORG (`Organization`) types.
+`*`The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the [StructuredName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/StructuredName.html) and/or [Organization](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Organization.html) properties.
 
 ```java
 //3.0
 VCard vcard = new VCard();
 
 StructuredName n = new StructuredName();
-n.setFamily("d'Armour");
+n.setFamily("D'Armour");
 n.setGiven("Miles");
 vcard.setStructuredName(n);
 vcard.setSortString("Armour");
@@ -1032,7 +1025,7 @@ vcard.setSortString("Armour");
 VCard vcard = new VCard();
 
 StructuredName n = new StructuredName();
-n.setFamily("d'Armour");
+n.setFamily("D'Armour");
 n.setGiven("Miles");
 n.setSortAs("Armour");
 vcard.setStructuredName(n);
