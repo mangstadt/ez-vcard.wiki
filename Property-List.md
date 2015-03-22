@@ -4,7 +4,9 @@ The page contains a listing of all the vCard properties ez-vcard supports, and a
 
 Defines a mailing address.
 
-|| ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32)
 
 **Java class:** [ezvcard.property.Address](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Address.html)
 
@@ -35,9 +37,11 @@ for (Address adr : vcard.getAddresses()){
 ```
 
 #AGENT
-Defines information about the person's agent.
+Contains the contact information of someone who acts on behalf of the person defined in the vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.18](http://www.imc.org/pdi/vcard-21.doc) ||https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.19](http://tools.ietf.org/html/rfc2426#page-19) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0** ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.18](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.19](http://tools.ietf.org/html/rfc2426#page-19) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
 **Java class:** [ezvcard.property.Agent](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Agent.html)
 
@@ -75,7 +79,9 @@ if (agentVCard != null){
 #ANNIVERSARY
 Defines the person's anniversary.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** ||https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.31](http://tools.ietf.org/html/rfc6350#page-31) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.31](http://tools.ietf.org/html/rfc6350#page-31)
 
 **Java class:** [ezvcard.property.Anniversary](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Anniversary.html)
 
@@ -126,7 +132,9 @@ if (text != null){
 #BDAY
 Defines the person's birthday.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
 **Java class:** [ezvcard.property.Birthday](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Birthday.html)
 
@@ -176,7 +184,9 @@ if (text != null){
 #BIRTHPLACE
 Defines the location of the person's birth.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
 
 ```java*``` Defined in separate specification.
 
@@ -223,7 +233,9 @@ if (uri != null){
 #CALADRURI
 Defines a URL to use for sending a scheduling request to the person's calendar.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50)
 
 **Java class:** [ezvcard.property.CalendarRequestUri](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/CalendarRequestUri.html)
 
@@ -235,7 +247,9 @@ vcard.addCalendarRequestUri("mailto:janedoe@ibm.com");
 #CALURI
 Defines a URL that points to the person's calendar.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50)
 
 **Java class:** [ezvcard.property.CalendarUri](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/CalendarUri.html)
 
@@ -247,7 +261,9 @@ vcard.addCalendarUri("http://www.ibm.com/janedoe/calendar");
 #CATEGORIES
 Defines a list of keywords that can be used to describe the person.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.43](http://tools.ietf.org/html/rfc6350#page-43) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.43](http://tools.ietf.org/html/rfc6350#page-43)
 
 **Java class:** [ezvcard.property.Categories](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Categories.html)
 
@@ -259,7 +275,9 @@ vcard.setCategories("Developer", "Java coder", "Ladies' man");
 #CLASS
 Describes the sensitivity of the information in the vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0** ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
 **Java class:** [ezvcard.property.Classification](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Classification.html)
 
@@ -274,7 +292,9 @@ Maps a globally-unique URI to a PID parameter value.  The PID parameter can be s
 
 The CLIENTPIDMAP property and the PID parameter are used during the synchronization (merging) process of two versions of the same vCard.  For example, if the user has a copy of her vCard on her desktop computer and her smart phone, and she makes different modifications to each copy, then the two copies could be synchronized in order to merge all the changes into a single, new vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47)
 
 **Java class:** [ezvcard.property.ClientPidMap](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/ClientPidMap.html)
 
@@ -302,7 +322,9 @@ vcard.addClientPidMap(clientpidmap);
 #DEATHDATE
 Defines the person's time of death.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
 
 ```java*``` Defined in separate specification.
 
@@ -354,7 +376,9 @@ if (text != null){
 #DEATHPLACE
 Defines the location of the person's death.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
 
 ```java*``` Defined in separate specification.
 
@@ -401,7 +425,9 @@ if (uri != null){
 #EMAIL
 Defines an email address associated with the person.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
 **Java class:** [ezvcard.property.Email](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Email.html)
 
@@ -416,7 +442,9 @@ workEmail.setPref(1); //the most preferred email
 #EXPERTISE
 Defines a professional subject area that the person has knowledge of. For example, if the person is a software engineer, he or she might list technologies such as "Java", "Web services", and "Agile development practices".
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
 
 ```java*``` Defined in separate specification.
 
@@ -433,7 +461,9 @@ vcard.addExpertise(expertise);
 #FBURL
 Defines a URL that shows when the person is free/busy on their calendar.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.49](http://tools.ietf.org/html/rfc6350#page-49) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.49](http://tools.ietf.org/html/rfc6350#page-49)
 
 **Java class:** [ezvcard.property.FreeBusyUrl](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/FreeBusyUrl.html)
 
@@ -445,7 +475,9 @@ vcard.addFbUrl("http://www.example.com/freebusy/janedoe");
 #FN
 Defines the person's full name in a human-readable format.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.8](http://tools.ietf.org/html/rfc2426#page-8) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.28](http://tools.ietf.org/html/rfc6350#page-28) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.8](http://tools.ietf.org/html/rfc2426#page-8) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.28](http://tools.ietf.org/html/rfc6350#page-28)
 
 **Java class:** [ezvcard.property.FormattedName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/FormattedName.html)
 
@@ -457,7 +489,9 @@ vcard.setFormattedName("Dr. Gregory House M.D.");
 #GENDER
 Defines the person's sex.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32)
 
 **Java class:** [ezvcard.property.Gender](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Gender.html)
 
@@ -486,7 +520,9 @@ A set of latitude/longitude coordinates. There is no rule for what these coordin
 "org": the coordinates of the organization's headquarters.
 "location": the coordinates of the location itself.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.38](http://tools.ietf.org/html/rfc6350#page-38) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.38](http://tools.ietf.org/html/rfc6350#page-38)
 
 **Java class:** [ezvcard.property.Geo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Geo.html)
 
@@ -498,7 +534,9 @@ vcard.setGeo(40.7127, -74.0059);
 #HOBBY
 Defines a recreational activity that the person actively engages in. For example, if a person has a hobby of "hockey", it would mean that he likes to play hockey. Someone who just likes to <i>watch</i> hockey would list hockey as an INTEREST instead.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
 
 ```java*``` Defined in separate specification.
 
@@ -515,7 +553,9 @@ vcard.addHobby(hobby);
 #IMPP
 An instant message handle.  The handle is represented as a URI in the format "`<IM-PROTOCOL>:<IM-HANDLE>`".  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **3.0**```java**``` [RFC 4770](http://tools.ietf.org/html/rfc4770) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **3.0**```java**``` [RFC 4770](http://tools.ietf.org/html/rfc4770) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
 ```java*``` Defined in separate specification.
 
@@ -536,7 +576,9 @@ vcard.addImpp(impp);
 #INTEREST
 Defines a recreational activity that the person is interested in. For example, if a person has an interest in "hockey", it would mean that he likes to watch hockey games. Someone who likes to actually <i>play</i> hockey would list hockey as a HOBBY instead.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6715 p.5](http://tools.ietf.org/html/rfc6715#page-5) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.5](http://tools.ietf.org/html/rfc6715#page-5)
 
 ```java*``` Defined in separate specification.
 
@@ -553,7 +595,9 @@ vcard.addInterest(interest);
 #KEY
 Defines a public encryption key.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.22](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.48](http://tools.ietf.org/html/rfc6350#page-48) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.22](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) |
+[](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.48](http://tools.ietf.org/html/rfc6350#page-48)
 
 **Java class:** [ezvcard.property.Key](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Key.html)
 
@@ -603,7 +647,9 @@ for (Key key : vcard.getKeys()){
 #KIND
 Defines the type of entity that this vCard represents, such as an individual or an organization.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.25](http://tools.ietf.org/html/rfc6350#page-25) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.25](http://tools.ietf.org/html/rfc6350#page-25)
 
 **Java class:** [ezvcard.property.Kind](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Kind.html)
 
@@ -628,7 +674,9 @@ if (kind.isIndividual()){
 #LABEL
 Defines the exact text to put on the mailing label when sending snail mail to the person. Note that instances of this class should NEVER be added to a vCard! Instead, use the `Address.setLabel()` method to assign a mailing label to an ADR property.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.12](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.13](http://tools.ietf.org/html/rfc2426#page-13) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0**`*` ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.12](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.13](http://tools.ietf.org/html/rfc2426#page-13) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**`*`
 
 **Java class:** [ezvcard.property.Label](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Label.html)
 
@@ -641,7 +689,9 @@ ez-vcard defines an "orphaned label" as a label property that could not be assig
 #LANG
 Defines a language that the person speaks.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.37](http://tools.ietf.org/html/rfc6350#page-37) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.37](http://tools.ietf.org/html/rfc6350#page-37)
 
 **Java class:** [ezvcard.property.Language](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Language.html)
 
@@ -658,7 +708,9 @@ lang.setPref(2); //second-most preferred
 #LOGO
 Defines a company logo.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
 **Java class:** [ezvcard.property.Logo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Logo.html)
 
@@ -697,7 +749,9 @@ for (Logo logo : vcard.getLogos()){
 #MAILER
 Defines the email client that the person uses.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0** ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
 **Java class:** [ezvcard.property.Mailer](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Mailer.html)
 
@@ -709,7 +763,9 @@ vcard.setMailer("Thunderbird");
 #MEMBER
 Defines the members that make up the group. This property can only be used if the vCard's KIND property is set to "group".
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.41](http://tools.ietf.org/html/rfc6350#page-41) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.41](http://tools.ietf.org/html/rfc6350#page-41)
 
 **Java class:** [ezvcard.property.Member](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Member.html)
 
@@ -731,7 +787,9 @@ vcard.addMember(member);
 #N
 Defines the individual components of the person's name.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29)
 
 **Java class:** [ezvcard.property.StructuredName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/StructuredName.html)
 
@@ -749,7 +807,9 @@ vcard.setStructuredName(n);
 #NAME
 Defines a textual representation of the SOURCE property.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0** ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
 **Java class:** [ezvcard.property.SourceDisplayText](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/SourceDisplayText.html)
 
@@ -761,7 +821,9 @@ vcard.setSourceDisplayText("My vCard");
 #NICKNAME
 Defines the person's nicknames.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29)
 
 **Java class:** [ezvcard.property.Nickname](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Nickname.html)
 
@@ -773,7 +835,9 @@ vcard.setNickname("Rick", "Ricky", "Bobby");
 #NOTE
 Defines a free-form text field that contains miscellaneous information.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44)
 
 **Java class:** [ezvcard.property.Note](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Note.html)
 
@@ -786,7 +850,9 @@ note.setLanguage("en-us");
 #ORG
 Defines a list of organizations the person belongs to. The list is ordered. It begins with the broadest organization and ends with the most specific.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
 **Java class:** [ezvcard.property.Organization](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Organization.html)
 
@@ -798,7 +864,9 @@ vcard.setOrganization("Google", "GMail Team", "Spam Detection Team");
 #ORG-DIRECTORY
 Defines a URI that can be used to retrieve information about the person's co-workers.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/question.png **4.0**```java*``` [RFC 6715 p.6](http://tools.ietf.org/html/rfc6715#page-6) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/question.png) **4.0**```java*``` [RFC 6715 p.6](http://tools.ietf.org/html/rfc6715#page-6)
 
 ```java*``` Defined in separate specification.
 
@@ -812,7 +880,9 @@ vcard.addOrgDirectory("http://www.company.com/staff");
 #PHOTO
 Defines a photo, such as the person's portrait.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.10](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.10](http://tools.ietf.org/html/rfc2426#page-10) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.10](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.10](http://tools.ietf.org/html/rfc2426#page-10) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
 **Java class:** [ezvcard.property.Photo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Photo.html)
 
@@ -851,7 +921,9 @@ for (Photo photo : vcard.getPhotos()){
 #PRODID
 Identifies the software application that created the vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44)
 
 **Java class:** [ezvcard.property.ProductId](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/ProductId.html)
 
@@ -863,7 +935,9 @@ vcard.setProdId("ez-vcard 0.6.0");
 #PROFILE
 Simply identifies the vCard as a "vCard".
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0** ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
 **Java class:** [ezvcard.property.Profile](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Profile.html)
 
@@ -876,7 +950,9 @@ vcard.setProfile(profile);
 #RELATED
 Defines someone that the person is related to.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.42](http://tools.ietf.org/html/rfc6350#page-42) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.42](http://tools.ietf.org/html/rfc6350#page-42)
 
 **Java class:** [ezvcard.property.Related](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Related.html)
 
@@ -904,7 +980,9 @@ vcard.addRelated(related);
 #REV
 Defines the date that the vCard was last modified by its owner.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
 **Java class:** [ezvcard.property.Revision](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Revision.html)
 
@@ -916,7 +994,9 @@ vcard.setRevision(new Date());
 #ROLE
 Defines the function that the person plays within his or her organization.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
 **Java class:** [ezvcard.property.Role](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Role.html)
 
@@ -928,7 +1008,9 @@ vcard.addRole("Project Leader");
 #SORT-STRING
 Defines a string that should be used when an application sorts this vCard in some way.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **4.0**`*` ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**`*`
 
 **Java class:** [ezvcard.property.SortString](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/SortString.html)
 
@@ -959,7 +1041,9 @@ vcard.setStructuredName(n);
 #SOUND
 Defines a sound, such as the correct pronunciation of the person's name.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.20](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.23](http://tools.ietf.org/html/rfc2426#page-23) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.20](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.23](http://tools.ietf.org/html/rfc2426#page-23) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
 **Java class:** [ezvcard.property.Sound](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Sound.html)
 
@@ -998,7 +1082,9 @@ for (Sound sound : vcard.getSounds()){
 #SOURCE
 Defines a URL that can be used to retrieve the most up-to-date version of the vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.24](http://tools.ietf.org/html/rfc6350#page-24) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.24](http://tools.ietf.org/html/rfc6350#page-24)
 
 **Java class:** [ezvcard.property.Source](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Source.html)
 
@@ -1010,7 +1096,9 @@ vcard.addSource("http://www.company.com/employees/doe_john.vcf");
 #TEL
 Defines a telephone number.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.13](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.14](http://tools.ietf.org/html/rfc2426#page-14) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.34](http://tools.ietf.org/html/rfc6350#page-34) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.13](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.14](http://tools.ietf.org/html/rfc2426#page-14) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.34](http://tools.ietf.org/html/rfc6350#page-34)
 
 **Java class:** [ezvcard.property.Telephone](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Telephone.html)
 
@@ -1034,7 +1122,9 @@ vcard.addTelephoneNumber(tel);
 #TZ
 Defines the timezone that the person lives/works in.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.22](http://tools.ietf.org/html/rfc6350#page-22) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.22](http://tools.ietf.org/html/rfc6350#page-22)
 
 **Java class:** [ezvcard.property.Timezone](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Timezone.html)
 
@@ -1053,7 +1143,9 @@ vcard.addTimezone(tz);
 #TITLE
 Defines the person's title in his or her organization.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
 **Java class:** [ezvcard.property.Title](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Title.html)
 
@@ -1065,7 +1157,9 @@ vcard.addTitle("Research Scientist");
 #UID
 Defines a globally unique identifier for this vCard.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.24](http://tools.ietf.org/html/rfc2426#page-24) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.46](http://tools.ietf.org/html/rfc6350#page-46) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.24](http://tools.ietf.org/html/rfc2426#page-24) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.46](http://tools.ietf.org/html/rfc6350#page-46)
 
 **Java class:** [ezvcard.property.Uid](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Uid.html)
 
@@ -1081,7 +1175,9 @@ vcard.setUid(uid);
 #URL
 Defines a URL that points to the person's homepage or business website.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.25](http://tools.ietf.org/html/rfc2426#page-25) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.25](http://tools.ietf.org/html/rfc2426#page-25) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47)
 
 **Java class:** [ezvcard.property.Url](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Url.html)
 
@@ -1093,7 +1189,9 @@ vcard.addUrl("http://www.company.com");
 #XML
 Contains an XML element that was not recognized when parsing an xCard (XML-formatted vCard).
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/x.png **2.1** || https://ez-vcard.googlecode.com/svn/wiki/images/x.png **3.0** || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.27](http://tools.ietf.org/html/rfc6350#page-27) ||
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.27](http://tools.ietf.org/html/rfc6350#page-27)
 
 **Java class:** [ezvcard.property.Xml](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Xml.html)
 
