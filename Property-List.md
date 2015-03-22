@@ -4,7 +4,7 @@ The page contains a listing of all the vCard properties ez-vcard supports, and a
 
 Defines a mailing address.
 
-|| https://ez-vcard.googlecode.com/svn/wiki/images/check.png **2.1** [2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32) ||
+|| ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) || https://ez-vcard.googlecode.com/svn/wiki/images/check.png **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32) ||
 
 **Java class:** [ezvcard.property.Address](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Address.html)
 
