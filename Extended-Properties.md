@@ -2,7 +2,7 @@ The vCard standard allows for "extended" properties to exist in a vCard.  An ext
 
 #1 Basic Usage
 
-To retrieve extended properties from an object, use the [VCard.getExtendedProperties(String)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getExtendedProperties(java.lang.String)) method.  This will return a list of [RawProperty](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/property/RawProperty.html) objects, which contain the values of each property.
+To retrieve extended properties from an object, use the [VCard.getExtendedProperties(String)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperties(java.lang.String)) method.  This will return a list of [RawProperty](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/RawProperty.html) objects, which contain the values of each property.
 
 ```java
 VCard vcard = ...
@@ -12,7 +12,7 @@ for (RawProperty manager : managers){
 }
 ```
 
-A complete list of all the vCard's extended properties can be retrieved using the [getExtendedProperties()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getExtendedProperties()) method.
+A complete list of all the vCard's extended properties can be retrieved using the [getExtendedProperties()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperties()) method.
 
 ```java
 VCard vcard = ...
@@ -22,7 +22,7 @@ for (RawProperty property : extendedProperties){
 }
 ```
 
-To add an extended property to a vCard, call the [VCard.addExtendedProperty(String, String)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#addExtendedProperty(java.lang.String,%20java.lang.String)) method.  This method returns the [RawProperty](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/property/RawProperty.html) object that was added to the vCard, allowing you to make further modifications to the property if necessary.
+To add an extended property to a vCard, call the [VCard.addExtendedProperty(String, String)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addExtendedProperty(java.lang.String,%20java.lang.String)) method.  This method returns the [RawProperty](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/RawProperty.html) object that was added to the vCard, allowing you to make further modifications to the property if necessary.
 
 ```java
 VCard vcard = new VCard();
@@ -33,7 +33,7 @@ spouse.addParameter("X-GENDER", "female");
 
 #2 Creating a custom property class
 
-In addition to using the [RawProperty](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/property/RawProperty.html) class to get/set the value of an extended property, you can also can create your own custom property class.  This is useful if the property value is in a format that requires some sort of complex parsing.  It requires the creation of two classes: a **property class** and a **scribe class**.
+In addition to using the [RawProperty](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/RawProperty.html) class to get/set the value of an extended property, you can also can create your own custom property class.  This is useful if the property value is in a format that requires some sort of complex parsing.  It requires the creation of two classes: a **property class** and a **scribe class**.
 
 **NOTE:**
 
@@ -41,7 +41,7 @@ This is how all of the standard properties are implemented in ez-vcard, so feel 
 
 ##2.1 Property class
 
-The **property class** holds the value of the property.  Its only requirement is that it has to extend the [VCardProperty](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/property/VCardProperty.html) class.  Otherwise, it's a [POJO](https://en.wikipedia.org/wiki/POJO).
+The **property class** holds the value of the property.  Its only requirement is that it has to extend the [VCardProperty](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html) class.  Otherwise, it's a [POJO](https://en.wikipedia.org/wiki/POJO).
 
 The example below shows a property class for a property that holds the person's favorite colors.
 
@@ -84,7 +84,7 @@ public class FavoriteColors extends VCardProperty {
 
 ###2.1.1 `_validate` method
 
-The `_validate` method is optional.  It is used to verify the correctness of the property's data model.  It is invoked when the [VCard.validate()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion)) method is called.
+The `_validate` method is optional.  It is used to verify the correctness of the property's data model.  It is invoked when the [VCard.validate()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion)) method is called.
 
 | Parameter | Description |
 | --------- | ----------- |
@@ -98,7 +98,7 @@ The **scribe class** is responsible for reading and writing the property to a fi
 
 **NOTE:**
 
-Do not be alarmed at the size of this class.  Most of the methods do not require an implementation.  The behavior of the default implementations are described in the Javadocs for [VCardPropertyScribe](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html).
+Do not be alarmed at the size of this class.  Most of the methods do not require an implementation.  The behavior of the default implementations are described in the Javadocs for [VCardPropertyScribe](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html).
 
 ```java
 public static class FavoriteColorsScribe extends VCardPropertyScribe<FavoriteColors> {
@@ -245,11 +245,11 @@ Generates the plain-text representation of the property.
 | `FavoriteColors property` | The property object that is being written. |
 | `VCardVersion version` | The version of the vCard that is being generated. |
 
-Our example uses the [list(Collection)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#list(java.util.Collection)) utility method to generate a comma-delimited list that safely escapes all special characters.
+Our example uses the [list(Collection)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#list(java.util.Collection)) utility method to generate a comma-delimited list that safely escapes all special characters.
 
-**Special characters:** It is recommended that all special vCard characters be backslash-escaped if they do not have special meanings within the property value.  These special characters are: comma (`,`), semicolon (`;`), and backslash (`\`).  The [VCardPropertyScribe.escape()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#escape(java.lang.String)) method can be used to do this.  Newline escaping and line folding do not need to be handled here (they are handled in the [VCardWriter](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/text/VCardWriter.html) class).
+**Special characters:** It is recommended that all special vCard characters be backslash-escaped if they do not have special meanings within the property value.  These special characters are: comma (`,`), semicolon (`;`), and backslash (`\`).  The [VCardPropertyScribe.escape()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#escape(java.lang.String)) method can be used to do this.  Newline escaping and line folding do not need to be handled here (they are handled in the [VCardWriter](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardWriter.html) class).
 
-**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the writer from adding the property to the final vCard stream.
+**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the writer from adding the property to the final vCard stream.
 
 **Example:** Our `FavoriteColorsScribe` class will produce a vCard property that looks something like this:
 
@@ -267,11 +267,11 @@ Parses the plain-text representation of the property.
 | `VCardParameters parameters` | The property's parameters.  These parameters will be assigned to the property object when the `_parseText` method returns. |
 | `List<String> warnings` | Any non-critical parsing problems can be added to this list. |
 
-Our example uses the [list(String)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#list(java.lang.String)) utility method to parse a comma-delimited list.
+Our example uses the [list(String)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/scribe/VCardPropertyScribe.html#list(java.lang.String)) utility method to parse a comma-delimited list.
 
-**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [VCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/text/VCardReader.html#getWarnings()) method.
+**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [VCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#getWarnings()) method.
 
-**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be unmarshalled as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [VCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/text/VCardReader.html#getWarnings()) method.
+**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be unmarshalled as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [VCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#getWarnings()) method.
 
 ###2.2.8 `_writeXml`
 
@@ -280,11 +280,11 @@ Generates the XML (xCard) representation of the property.
 | Method argument | Description |
 | --------------- | ----------- |
 | `FavoriteColors property` | The property object that is being written. |
-| `XCardElement element` | Represents the property's XML element.  This class wraps xCard functionality around a raw "`org.w3c.dom.Element`" object.  The raw `Element` object can be retrieved by calling [XCardElement.element()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/xml/XCardElement.html#element()), and can be modified as needed. |
+| `XCardElement element` | Represents the property's XML element.  This class wraps xCard functionality around a raw "`org.w3c.dom.Element`" object.  The raw `Element` object can be retrieved by calling [XCardElement.element()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardElement.html#element()), and can be modified as needed. |
 
-In our example, the [XCardElement.append()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/xml/XCardElement.html#append(ezvcard.VCardDataType,java.lang.String)) method is used to add child `<text>` elements to the property's XML element.  These elements will belong to the xCard XML namespace.
+In our example, the [XCardElement.append()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardElement.html#append(ezvcard.VCardDataType,java.lang.String)) method is used to add child `<text>` elements to the property's XML element.  These elements will belong to the xCard XML namespace.
 
-**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the writer from adding the property to the XML document.
+**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the writer from adding the property to the XML document.
 
 **Example:**  Our `FavoriteColorsScribe` class will produce an XML element that looks something like this:
 
@@ -309,13 +309,13 @@ Parses the XML (xCard) representation of the property.
 
 | Method argument | Description |
 | --------------- | ----------- |
-| `XCardElement element` | Represents the property's XML element.  This class wraps xCard functionality around a raw "`org.w3c.dom.Element`" object.  The raw `Element` object can be retrieved by calling [XCardElement.element()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/xml/XCardElement.html#element()). |
+| `XCardElement element` | Represents the property's XML element.  This class wraps xCard functionality around a raw "`org.w3c.dom.Element`" object.  The raw `Element` object can be retrieved by calling [XCardElement.element()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardElement.html#element()). |
 | `VCardParameters parameters` | The property's parameters.  These parameters will be assigned to the property object when the `_parseXml` method returns. |
 | `List<String> warnings` | Any non-critical parsing problems can be added to this list. |
 
-**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [XCardDocument.getParseWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getParseWarnings()) method.
+**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [XCardDocument.getParseWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getParseWarnings()) method.
 
-**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be parsed as an [XML](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/property/Xml.html) property instead.  XML properties can be retrieved by making the following method call: [VCard.getProperties(Xml.class)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getProperties(java.lang.Class)).  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [XCardDocument.getParseWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getParseWarnings()) method.
+**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be parsed as an [XML](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Xml.html) property instead.  XML properties can be retrieved by making the following method call: [VCard.getProperties(Xml.class)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getProperties(java.lang.Class)).  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [XCardDocument.getParseWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getParseWarnings()) method.
 
 ###2.2.10 `_parseHtml`
 
@@ -328,9 +328,9 @@ Parses the HTML (hCard) representation of the property.
 
 In our example, we look for a "lang" HTML attribute and assign its value to the "language" parameter.  We then look for all sub-elements that have a "class=color" attribute, and add their values to the property.
 
-**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [HCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/html/HCardReader.html#getWarnings()) method.
+**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [HCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardReader.html#getWarnings()) method.
 
-**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be parsed as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [HCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/html/HCardReader.html#getWarnings()) method.
+**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be parsed as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [HCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardReader.html#getWarnings()) method.
 
 ###2.2.11 `_writeJson`
 
@@ -340,9 +340,9 @@ Generates the JSON (jCard) representation of the property.
 | --------------- | ----------- |
 | `FavoriteColors property` | The property object that is being written. |
 
-Our example uses the [JCardValue.multi()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardValue.html) factory method to create a new [JCardValue](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardValue.html) instance which contains a list of values.
+Our example uses the [JCardValue.multi()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardValue.html) factory method to create a new [JCardValue](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardValue.html) instance which contains a list of values.
 
-The [JCardValue](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardValue.html) class contains the following factory methods to aid in the construction the three most typical types of jCard values.
+The [JCardValue](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardValue.html) class contains the following factory methods to aid in the construction the three most typical types of jCard values.
 
  * **single** - Defines the value as a single value, such as a single string.  Most properties are single valued.
  * **multi** - Defines the value as a list of values (such as our `FavoriteColors` property).
@@ -365,7 +365,7 @@ JCardValue value = JCardValue.structured(1, Arrays.asList(2, 3), 4);
 //yields: [{}, "integer", [1, [2, 3]("propName",), 4]]
 ```
 
-**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the marshaller from adding the property to the final jCard document.  The exception message will be logged as a warning.  Warnings can be retrieved using the [JCardWriter.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardWriter.html#getWarnings()) method.
+**SkipMeException:** If it is determined that the property should NOT be included in the vCard, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  This exception will prevent the marshaller from adding the property to the final jCard document.  The exception message will be logged as a warning.  Warnings can be retrieved using the [JCardWriter.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardWriter.html#getWarnings()) method.
 
 **Example:** Our `FavoriteColorsScribe` class will produce a jCard property that looks something like this:
 
@@ -384,23 +384,23 @@ Parses the JSON (hCard) representation of the property.
 | `VCardParameters parameters` | The property's parameters.  These parameters will be assigned to the property object when the `_parseJson` method returns. |
 | `List<String> warnings` | Any non-critical parsing problems can be added to this list. |
 
-In our example, the [JCardValue.asMulti()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardValue.html) method is called to convert the raw JSON value to a multi-valued list, where each value is added to the property object.
+In our example, the [JCardValue.asMulti()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardValue.html) method is called to convert the raw JSON value to a multi-valued list, where each value is added to the property object.
 
-The [JCardValue](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardValue.html) class has helper methods to aid in the retrieval of the three most typical types of jCard values.
+The [JCardValue](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardValue.html) class has helper methods to aid in the retrieval of the three most typical types of jCard values.
 
  * **asSingle** - Gets the value of a property that contains a single value.  Most properties are single valued.
  * **asMulti** - Gets the value of a property that contains multiple values (such as our `FavoriteColors` property).
  * **asStructured** - Gets the value of a property that contains a structured value (i.e. a "list of lists", such as the N property).
 
-**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [JCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardReader.html#getWarnings()) method.
+**SkipMeException:** If it is determined that the property should NOT be added to the [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) object, a [SkipMeException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/SkipMeException.html) can be thrown.  The exception message will be logged as a warning.  Warnings can be retrieved using the [JCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html#getWarnings()) method.
 
-**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be unmarshalled as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [JCardReader.getWarnings()](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/io/json/JCardReader.html#getWarnings()) method.
+**CannotParseException:** If the property value cannot be parsed, a [CannotParseException](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/CannotParseException.html) can be thrown.  This will cause the property to be unmarshalled as a `RawProperty` instead.  These properties can be retrieved by calling the [VCard.getExtendedProperty()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperty(java.lang.String)) method.  Also, a warning will be added to the parser's warnings list.  Warnings can be retrieved using the [JCardReader.getWarnings()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html#getWarnings()) method.
 
 ##2.3 Usage
 
 ###2.3.1 Reading
 
-Before a vCard is parsed, the extended property scribe must be registered with the reader object.  Then, once a vCard has been read, the instances of the extended property can be retrieved using the [VCard.getProperty(Class)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getProperty(java.lang.Class)) or [VCard.getProperties(Class)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#getProperties(java.lang.Class)) methods.
+Before a vCard is parsed, the extended property scribe must be registered with the reader object.  Then, once a vCard has been read, the instances of the extended property can be retrieved using the [VCard.getProperty(Class)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getProperty(java.lang.Class)) or [VCard.getProperties(Class)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getProperties(java.lang.Class)) methods.
 
 ```java
 //using "Ezvcard" class
@@ -426,7 +426,7 @@ List<FavoriteColors> all = vcard.getProperties(FavoriteColors.class);
 
 ###2.3.2 Writing
 
-To add an instance of an extended property class to a vCard, call the [VCard.addProperty(VCardProperty)](https://ez-vcard.googlecode.com/svn/javadocs/latest/ezvcard/VCard.html#addProperty(ezvcard.property.VCardProperty)) method.  Then, register the property's scribe with the writer class before writing the vCard.
+To add an instance of an extended property class to a vCard, call the [VCard.addProperty(VCardProperty)](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addProperty(ezvcard.property.VCardProperty)) method.  Then, register the property's scribe with the writer class before writing the vCard.
 
 ```java
 VCard vcard = new VCard();

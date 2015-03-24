@@ -5,7 +5,7 @@
    * [[Extended Properties]]
    * [[Examples]]
  * [[Downloads]]
- * [Javadocs](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html)
+ * [Javadocs](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html)
  * [[Project Dependencies|Dependencies]]
  * [[Supported Specifications]]
  * [[vCard Property Index|Property List]]

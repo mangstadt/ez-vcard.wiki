@@ -8,7 +8,7 @@ Defines a mailing address.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32)
 
-**Java class:** [ezvcard.property.Address](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Address.html)
+**Java class:** [ezvcard.property.Address](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html)
 
 ```java
 VCard vcard = new VCard();
@@ -43,7 +43,7 @@ Contains the contact information of someone who acts on behalf of the person def
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.19](http://tools.ietf.org/html/rfc2426#page-19) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
-**Java class:** [ezvcard.property.Agent](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Agent.html)
+**Java class:** [ezvcard.property.Agent](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Agent.html)
 
 ```java
 VCard vcard = new VCard();
@@ -83,7 +83,7 @@ Defines the person's anniversary.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.31](http://tools.ietf.org/html/rfc6350#page-31)
 
-**Java class:** [ezvcard.property.Anniversary](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Anniversary.html)
+**Java class:** [ezvcard.property.Anniversary](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Anniversary.html)
 
 ```java
 VCard vcard = new VCard();
@@ -136,7 +136,7 @@ Defines the person's birthday.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
-**Java class:** [ezvcard.property.Birthday](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Birthday.html)
+**Java class:** [ezvcard.property.Birthday](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Birthday.html)
 
 ```java
 VCard vcard = new VCard();
@@ -189,7 +189,7 @@ Defines the location of the person's birth.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
 
-**Java class:** [ezvcard.property.Birthplace](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Birthplace.html)
+**Java class:** [ezvcard.property.Birthplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Birthplace.html)
 
 ```java
 VCard vcard = new VCard();
@@ -236,7 +236,7 @@ Defines a URL to use for sending a scheduling request to the person's calendar.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50)
 
-**Java class:** [ezvcard.property.CalendarRequestUri](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/CalendarRequestUri.html)
+**Java class:** [ezvcard.property.CalendarRequestUri](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/CalendarRequestUri.html)
 
 ```java
 VCard vcard = new VCard();
@@ -250,7 +250,7 @@ Defines a URL that points to the person's calendar.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.50](http://tools.ietf.org/html/rfc6350#page-50)
 
-**Java class:** [ezvcard.property.CalendarUri](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/CalendarUri.html)
+**Java class:** [ezvcard.property.CalendarUri](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/CalendarUri.html)
 
 ```java
 VCard vcard = new VCard();
@@ -264,7 +264,7 @@ Defines a list of keywords that can be used to describe the person.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.43](http://tools.ietf.org/html/rfc6350#page-43)
 
-**Java class:** [ezvcard.property.Categories](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Categories.html)
+**Java class:** [ezvcard.property.Categories](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Categories.html)
 
 ```java
 VCard vcard = new VCard();
@@ -278,7 +278,7 @@ Describes the sensitivity of the information in the vCard.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
-**Java class:** [ezvcard.property.Classification](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Classification.html)
+**Java class:** [ezvcard.property.Classification](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Classification.html)
 
 ```java
 VCard vcard = new VCard();
@@ -295,7 +295,7 @@ The CLIENTPIDMAP property and the PID parameter are used during the synchronizat
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47)
 
-**Java class:** [ezvcard.property.ClientPidMap](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/ClientPidMap.html)
+**Java class:** [ezvcard.property.ClientPidMap](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/ClientPidMap.html)
 
 ```java
 VCard vcard = new VCard();
@@ -326,7 +326,7 @@ Defines the person's time of death.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
 
-**Java class:** [ezvcard.property.Deathdate](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Deathdate.html)
+**Java class:** [ezvcard.property.Deathdate](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathdate.html)
 
 ```java
 VCard vcard = new VCard();
@@ -379,7 +379,7 @@ Defines the location of the person's death.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
 
-**Java class:** [ezvcard.property.Deathplace](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Deathplace.html)
+**Java class:** [ezvcard.property.Deathplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathplace.html)
 
 ```java
 VCard vcard = new VCard();
@@ -426,7 +426,7 @@ Defines an email address associated with the person.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
-**Java class:** [ezvcard.property.Email](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Email.html)
+**Java class:** [ezvcard.property.Email](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Email.html)
 
 ```java
 VCard vcard = new VCard();
@@ -445,7 +445,7 @@ Defines a professional subject area that the person has knowledge of. For exampl
 [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
 
 
-**Java class:** [ezvcard.property.Expertise](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Expertise.html)
+**Java class:** [ezvcard.property.Expertise](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Expertise.html)
 
 ```java
 VCard vcard = new VCard();
@@ -462,7 +462,7 @@ Defines a URL that shows when the person is free/busy on their calendar.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.49](http://tools.ietf.org/html/rfc6350#page-49)
 
-**Java class:** [ezvcard.property.FreeBusyUrl](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/FreeBusyUrl.html)
+**Java class:** [ezvcard.property.FreeBusyUrl](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/FreeBusyUrl.html)
 
 ```java
 VCard vcard = new VCard();
@@ -476,7 +476,7 @@ Defines the person's full name in a human-readable format.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.8](http://tools.ietf.org/html/rfc2426#page-8) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.28](http://tools.ietf.org/html/rfc6350#page-28)
 
-**Java class:** [ezvcard.property.FormattedName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/FormattedName.html)
+**Java class:** [ezvcard.property.FormattedName](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/FormattedName.html)
 
 ```java
 VCard vcard = new VCard();
@@ -490,7 +490,7 @@ Defines the person's sex.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32)
 
-**Java class:** [ezvcard.property.Gender](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Gender.html)
+**Java class:** [ezvcard.property.Gender](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Gender.html)
 
 ```java
 VCard vcard = new VCard();
@@ -521,7 +521,7 @@ A set of latitude/longitude coordinates. There is no rule for what these coordin
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.38](http://tools.ietf.org/html/rfc6350#page-38)
 
-**Java class:** [ezvcard.property.Geo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Geo.html)
+**Java class:** [ezvcard.property.Geo](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Geo.html)
 
 ```java
 VCard vcard = new VCard();
@@ -536,7 +536,7 @@ Defines a recreational activity that the person actively engages in. For example
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
 
-**Java class:** [ezvcard.property.Hobby](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Hobby.html)
+**Java class:** [ezvcard.property.Hobby](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Hobby.html)
 
 ```java
 VCard vcard = new VCard();
@@ -554,7 +554,7 @@ An instant message handle.  The handle is represented as a URI in the format "`<
 [RFC 4770](http://tools.ietf.org/html/rfc4770) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
-**Java class:** [ezvcard.property.Impp](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Impp.html)
+**Java class:** [ezvcard.property.Impp](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Impp.html)
 
 ```java
 VCard vcard = new VCard();
@@ -576,7 +576,7 @@ Defines a recreational activity that the person is interested in. For example, i
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6715 p.5](http://tools.ietf.org/html/rfc6715#page-5)
 
-**Java class:** [ezvcard.property.Interest](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Interest.html)
+**Java class:** [ezvcard.property.Interest](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Interest.html)
 
 ```java
 VCard vcard = new VCard();
@@ -593,7 +593,7 @@ Defines a public encryption key.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) |
 [](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.48](http://tools.ietf.org/html/rfc6350#page-48)
 
-**Java class:** [ezvcard.property.Key](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Key.html)
+**Java class:** [ezvcard.property.Key](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Key.html)
 
 ```java
 VCard vcard = new VCard();
@@ -645,7 +645,7 @@ Defines the type of entity that this vCard represents, such as an individual or 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.25](http://tools.ietf.org/html/rfc6350#page-25)
 
-**Java class:** [ezvcard.property.Kind](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Kind.html)
+**Java class:** [ezvcard.property.Kind](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Kind.html)
 
 ```java
 VCard vcard = new VCard();
@@ -672,7 +672,7 @@ Defines the exact text to put on the mailing label when sending snail mail to th
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.13](http://tools.ietf.org/html/rfc2426#page-13) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**`*`
 
-**Java class:** [ezvcard.property.Label](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Label.html)
+**Java class:** [ezvcard.property.Label](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Label.html)
 
 `*`The label property is not supported in vCard version 4.0. Instead, labels are included as _parameters_ to their corresponding ADR properties. When marshalling a vCard, ez-vcard will use either the label property or the LABEL parameter, depending on the requested vCard version.
 
@@ -687,7 +687,7 @@ Defines a language that the person speaks.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.37](http://tools.ietf.org/html/rfc6350#page-37)
 
-**Java class:** [ezvcard.property.Language](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Language.html)
+**Java class:** [ezvcard.property.Language](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Language.html)
 
 ```java
 VCard vcard = new VCard();
@@ -706,7 +706,7 @@ Defines a company logo.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
-**Java class:** [ezvcard.property.Logo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Logo.html)
+**Java class:** [ezvcard.property.Logo](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Logo.html)
 
 ```java
 VCard vcard = new VCard();
@@ -747,7 +747,7 @@ Defines the email client that the person uses.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
-**Java class:** [ezvcard.property.Mailer](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Mailer.html)
+**Java class:** [ezvcard.property.Mailer](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Mailer.html)
 
 ```java
 VCard vcard = new VCard();
@@ -761,7 +761,7 @@ Defines the members that make up the group. This property can only be used if th
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.41](http://tools.ietf.org/html/rfc6350#page-41)
 
-**Java class:** [ezvcard.property.Member](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Member.html)
+**Java class:** [ezvcard.property.Member](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Member.html)
 
 ```java
 VCard vcard = new VCard();
@@ -785,7 +785,7 @@ Defines the individual components of the person's name.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29)
 
-**Java class:** [ezvcard.property.StructuredName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/StructuredName.html)
+**Java class:** [ezvcard.property.StructuredName](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/StructuredName.html)
 
 ```java
 VCard vcard = new VCard();
@@ -805,7 +805,7 @@ Defines a textual representation of the SOURCE property.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
-**Java class:** [ezvcard.property.SourceDisplayText](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/SourceDisplayText.html)
+**Java class:** [ezvcard.property.SourceDisplayText](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/SourceDisplayText.html)
 
 ```java
 VCard vcard = new VCard();
@@ -819,7 +819,7 @@ Defines the person's nicknames.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29)
 
-**Java class:** [ezvcard.property.Nickname](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Nickname.html)
+**Java class:** [ezvcard.property.Nickname](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Nickname.html)
 
 ```java
 VCard vcard = new VCard();
@@ -833,7 +833,7 @@ Defines a free-form text field that contains miscellaneous information.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44)
 
-**Java class:** [ezvcard.property.Note](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Note.html)
+**Java class:** [ezvcard.property.Note](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Note.html)
 
 ```java
 VCard vcard = new VCard();
@@ -848,7 +848,7 @@ Defines a list of organizations the person belongs to. The list is ordered. It b
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
-**Java class:** [ezvcard.property.Organization](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Organization.html)
+**Java class:** [ezvcard.property.Organization](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Organization.html)
 
 ```java
 VCard vcard = new VCard();
@@ -863,7 +863,7 @@ Defines a URI that can be used to retrieve information about the person's co-wor
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
 [RFC 6715 p.6](http://tools.ietf.org/html/rfc6715#page-6)
 
-**Java class:** [ezvcard.property.OrgDirectory](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/OrgDirectory.html)
+**Java class:** [ezvcard.property.OrgDirectory](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/OrgDirectory.html)
 
 ```java
 VCard vcard = new VCard();
@@ -877,7 +877,7 @@ Defines a photo, such as the person's portrait.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.10](http://tools.ietf.org/html/rfc2426#page-10) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
-**Java class:** [ezvcard.property.Photo](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Photo.html)
+**Java class:** [ezvcard.property.Photo](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Photo.html)
 
 ```java
 VCard vcard = new VCard();
@@ -918,7 +918,7 @@ Identifies the software application that created the vCard.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44)
 
-**Java class:** [ezvcard.property.ProductId](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/ProductId.html)
+**Java class:** [ezvcard.property.ProductId](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/ProductId.html)
 
 ```java
 VCard vcard = new VCard();
@@ -932,7 +932,7 @@ Simply identifies the vCard as a "vCard".
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**
 
-**Java class:** [ezvcard.property.Profile](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Profile.html)
+**Java class:** [ezvcard.property.Profile](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Profile.html)
 
 ```java
 VCard vcard = new VCard();
@@ -947,7 +947,7 @@ Defines someone that the person is related to.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.42](http://tools.ietf.org/html/rfc6350#page-42)
 
-**Java class:** [ezvcard.property.Related](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Related.html)
+**Java class:** [ezvcard.property.Related](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Related.html)
 
 ```java
 VCard vcard = new VCard();
@@ -977,7 +977,7 @@ Defines the date that the vCard was last modified by its owner.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
-**Java class:** [ezvcard.property.Revision](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Revision.html)
+**Java class:** [ezvcard.property.Revision](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Revision.html)
 
 ```java
 VCard vcard = new VCard();
@@ -991,7 +991,7 @@ Defines the function that the person plays within his or her organization.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
-**Java class:** [ezvcard.property.Role](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Role.html)
+**Java class:** [ezvcard.property.Role](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Role.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1005,9 +1005,9 @@ Defines a string that should be used when an application sorts this vCard in som
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0**`*`
 
-**Java class:** [ezvcard.property.SortString](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/SortString.html)
+**Java class:** [ezvcard.property.SortString](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/SortString.html)
 
-`*`The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the [StructuredName](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/StructuredName.html) and/or [Organization](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Organization.html) properties.
+`*`The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the [StructuredName](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/StructuredName.html) and/or [Organization](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Organization.html) properties.
 
 ```java
 //3.0
@@ -1038,7 +1038,7 @@ Defines a sound, such as the correct pronunciation of the person's name.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.23](http://tools.ietf.org/html/rfc2426#page-23) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
-**Java class:** [ezvcard.property.Sound](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Sound.html)
+**Java class:** [ezvcard.property.Sound](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Sound.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1079,7 +1079,7 @@ Defines a URL that can be used to retrieve the most up-to-date version of the vC
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.24](http://tools.ietf.org/html/rfc6350#page-24)
 
-**Java class:** [ezvcard.property.Source](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Source.html)
+**Java class:** [ezvcard.property.Source](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Source.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1093,7 +1093,7 @@ Defines a telephone number.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.14](http://tools.ietf.org/html/rfc2426#page-14) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.34](http://tools.ietf.org/html/rfc6350#page-34)
 
-**Java class:** [ezvcard.property.Telephone](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Telephone.html)
+**Java class:** [ezvcard.property.Telephone](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Telephone.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1119,7 +1119,7 @@ Defines the timezone that the person lives/works in.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.22](http://tools.ietf.org/html/rfc6350#page-22)
 
-**Java class:** [ezvcard.property.Timezone](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Timezone.html)
+**Java class:** [ezvcard.property.Timezone](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Timezone.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1140,7 +1140,7 @@ Defines the person's title in his or her organization.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
-**Java class:** [ezvcard.property.Title](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Title.html)
+**Java class:** [ezvcard.property.Title](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Title.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1154,7 +1154,7 @@ Defines a globally unique identifier for this vCard.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.24](http://tools.ietf.org/html/rfc2426#page-24) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.46](http://tools.ietf.org/html/rfc6350#page-46)
 
-**Java class:** [ezvcard.property.Uid](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Uid.html)
+**Java class:** [ezvcard.property.Uid](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Uid.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1172,7 +1172,7 @@ Defines a URL that points to the person's homepage or business website.
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.25](http://tools.ietf.org/html/rfc2426#page-25) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47)
 
-**Java class:** [ezvcard.property.Url](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Url.html)
+**Java class:** [ezvcard.property.Url](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Url.html)
 
 ```java
 VCard vcard = new VCard();
@@ -1186,7 +1186,7 @@ Contains an XML element that was not recognized when parsing an xCard (XML-forma
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.27](http://tools.ietf.org/html/rfc6350#page-27)
 
-**Java class:** [ezvcard.property.Xml](https://ez-vcard.googlecode.com/svn/javadocs/latest/index.html?ezvcard/property/Xml.html)
+**Java class:** [ezvcard.property.Xml](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Xml.html)
 
 ```java
 VCard vcard = new VCard();
