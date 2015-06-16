@@ -28,7 +28,7 @@ The following chaining methods can be called to customize the parsing operation.
 | ----------------------------- | ---- | --- | ---- | ---- | ----------- |
 | `caretDecoding(boolean)`        | x      |       |        |        | Sets whether parameter values should be decoded using circumflex accent encoding (enabled by default).  See the [javadocs](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#setCaretDecodingEnabled(boolean)) for a description of this encoding mechanism. |
 | `pageUrl(String)`               |        |       | x     |         | Sets the URL of the webpage being parsed.  This is used to resolve relative links within the HTML page and to set the SOURCE property on the vCard.  Calling this method has no effect if a `URL` object was passed into the `Ezvcard.parseHtml()` method. |
-| `register(VCardPropertyScribe)` | x      | x     | x     | x       | Registers a property scribe.  See [ExtendedProperties] for more information on scribes. |
+| `register(VCardPropertyScribe)` | x      | x     | x     | x       | Registers a property scribe.  See [[Extended Properties]] for more information on scribes. |
 | `warnings(List<List<String>>)`  | x      | x     | x     | x       | Allows the user to retrieve the warnings that were generated during the parsing operation.  Warnings are generated if the vCard deviates from the standard in some way and/or ez-vcard has to make a guess as to how to parse the vCard. The warnings will be added to the `List` object that was passed into this method. This `List` object is a "list of lists" because the data stream may contain more than one vCard and each parsed vCard generates its own list of warnings. |
 
 ##1.3 Termination methods
@@ -42,7 +42,7 @@ The chaining operation terminates when one of the following methods is called.  
 
 #2 Reader classes
 
-For additional control over the parsing operation, the following classes can be used.  These classes are what what [Ezvcard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html) calls under the hood.
+For additional control over the parsing operation, the following classes can be used.  These classes are what [Ezvcard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html) calls under the hood.
 
 | Class | Description | Streaming? |
 | ----- | ----------- | ---------- |
@@ -62,7 +62,7 @@ The example below reads the vCards from a file.
 File file = new File("vcards.vcf");
 VCardReader reader = new VCardReader(file);
 VCard vcard = null;
-while ((vcard # reader.readNext()) ! null){
+while ((vcard = reader.readNext()) != null){
   ...
 }
 reader.close();
@@ -90,7 +90,7 @@ The example below reads the vCards from a file.
 File file = new File("vcards.xml");
 XCardReader reader = new XCardReader(file);
 VCard vcard = null;
-while ((vcard # reader.readNext()) ! null){
+while ((vcard = reader.readNext()) != null){
   ...
 }
 reader.close();
@@ -135,7 +135,7 @@ The example below reads the vCards from a file.
 File file = new File("vcards.json");
 JCardReader reader = new JCardReader(file);
 VCard vcard = null;
-while ((vcard # reader.readNext()) ! null){
+while ((vcard = reader.readNext()) != null){
   ...
 }
 reader.close();
@@ -157,6 +157,7 @@ If your application does not require jCard parsing functionality, you can exclud
   </exclusions>
 </dependency>
 ```
+Note that this library requires Java 1.6, unlike the rest of the ez-vcard codebase, which requires Java 1.5.
 
 #3 Differences between `Ezvcard` and reader classes
 
@@ -164,7 +165,7 @@ Most of the functionality in the reader classes can be accessed from the [Ezvcar
 
 ##3.1 Streaming
 
-The [VCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html), [XCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/XCardReader.html), and [JCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html) classes are streaming--they parse the vCard data as it is read off the wire.  This makes them useful for parsing large data streams.  [Ezvcard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html), by contrast, consumes more memory because it stores all of the parsed [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) objects in memory at once.
+The [VCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html), [XCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/XCardReader.html), and [JCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html) classes are streaming--they parse the vCard data as it is read off the wire.  This makes them useful for parsing large data streams.  The [Ezvcard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html) class, by contrast, consumes more memory because it stores all of the parsed [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) objects in memory at once.
 
 The code sample below shows how the streaming API works.  Each [VCard](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html) object is read one at a time, allowing them to be garbage collected once they have been processed and the next has been read.
 
@@ -172,7 +173,7 @@ The code sample below shows how the streaming API works.  Each [VCard](http://ma
 Reader reader = ...
 VCardReader vcardReader = new VCardReader(reader);
 VCard vcard = null;
-for ((vcard # vcardReader.readNext()) ! null) {
+for ((vcard = vcardReader.readNext()) != null) {
   //do something with the VCard before reading the next one
 }
 vcardReader.close();
