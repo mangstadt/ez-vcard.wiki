@@ -512,10 +512,10 @@ if (gender.isMale()){
 #GEO
 A set of latitude/longitude coordinates. There is no rule for what these coordinates must represent, but the meaning could vary depending on the value of the vCard KIND property.
  
-"individual": the location of the person's home or workplace.
-"group": the location of the group's meeting place.
-"org": the coordinates of the organization's headquarters.
-"location": the coordinates of the location itself.
+* "individual": the location of the person's home or workplace.
+* "group": the location of the group's meeting place.
+* "org": the coordinates of the organization's headquarters.
+* "location": the coordinates of the location itself.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
@@ -547,7 +547,7 @@ vcard.addHobby(hobby);
 ```
 
 #IMPP
-An instant message handle.  The handle is represented as a URI in the format "`<IM-PROTOCOL>:<IM-HANDLE>`".  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
+An instant message handle.  The handle is represented as a URI in the format `<IM-PROTOCOL>:<IM-HANDLE>`.  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
