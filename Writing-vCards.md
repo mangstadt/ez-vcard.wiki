@@ -18,8 +18,10 @@ Different write methods can be called, depending on the format of the vCard.  Ea
 | ------ | ----------- |
 | `Ezvcard.write(...)` | Writes vCards in the traditional, plain text format. |
 | `Ezvcard.writeXml(...)` | Writes vCards to an XML document (xCard). |
-| `Ezvcard.writeHtml(...)` | Writes vCards to an HTML page (hCard). |
+| `Ezvcard.writeHtml(...)` | Writes vCards to an HTML page (hCard) `*`. |
 | `Ezvcard.writeJson(...)` | Writes vCards to a JSON stream (jCard). |
+
+`*` hCard writing does not work in Android, due to a dependency issue.
 
 ##1.2 Chaining methods
 
@@ -158,6 +160,8 @@ If your application does not require hCard writing functionality, you can exclud
   </exclusions>
 </dependency>
 ```
+
+Please note that hCard writing does not work in Android, due to a dependency issue.
 
 ##3.5 `JCardWriter`
 
