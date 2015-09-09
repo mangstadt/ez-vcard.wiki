@@ -1,3 +1,5 @@
+**Table of Contents**
+
  * [[What is a vCard?]]
  * Using ez-vcard
    * [[Reading vCards]]

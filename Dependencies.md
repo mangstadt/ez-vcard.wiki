@@ -1,11 +1,20 @@
-ez-vcard uses the following dependencies.  They can be excluded, depending on the kind of vCard formats your application requires. 
+ez-vcard uses the following dependencies.  Many can be excluded, depending on the kind of vCard formats your application requires. 
 
-| Name | Group ID | Artifact ID | Version | Required? | Description |
-| ---- | -------- | ----------- | ------- | --------- | ----------- |
-| [jsoup](http://jsoup.org) | org.jsoup | jsoup | 1.7.3 | for hCard parsing | HTML-parsing library used for parsing hCards. |
-| [FreeMarker](http://freemarker.org) | org.freemarker | freemarker | 2.3.19 | for hCard writing | Templating library used for creating HTML pages that contain hCards. |
-| [Jackson](http://jackson.codehaus.org) | com.fasterxml.jackson.core | jackson-core | 2.3.3 | for jCard reading/writing | JSON processor for jCards. |
-| [Apache Commons Codec](http://commons.apache.org/codec/) | commons-codec | commons-codec | 1.6 | _embedded_ | Selected portions of this library's source code have been inserted directly into the ez-vcard code base in order to resolve an Android compatibility issue (see [this discussion](https://groups.google.com/forum/?fromgroups=#!topic/ez-vcard-discuss/w2TK7yetwr8)). |
+**[jsoup](http://jsoup.org)**  
+Maven ID: `org.jsoup:jsoup:1.7.3`  
+HTML parser used for parsing hCards (HTML-encoded vCards).
+
+**[FreeMarker](http://freemarker.org)**  
+Maven ID: `org.freemarker:freemarker:2.3.19`  
+Templating library used for creating HTML pages that contain hCards (HTML-encoded vCards).
+
+**[Jackson](http://jackson.codehaus.org)**  
+Maven ID: `com.fasterxml.jackson.core:jackson-core:2.3.3`  
+JSON library used for parsing and writing jCards (JSON-encoded vCards).
+
+**[Apache Commons Codec](http://commons.apache.org/codec/)**  
+Maven ID: `commons-codec:commons-codec:1.6`  
+Utility library providing common decoder/encoder algorithms. Selected portions of this library's source code have been inserted directly into the ez-vcard code base in order to resolve an Android compatibility issue (see [this discussion](https://groups.google.com/forum/?fromgroups=#!topic/ez-vcard-discuss/w2TK7yetwr8)).
 
 Maven-enabled projects can exclude dependencies like so:
 
