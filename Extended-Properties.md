@@ -75,7 +75,7 @@ public class FavoriteColors extends VCardProperty {
       warnings.add("No colors are defined.");
     }
 
-    if (colors.contains("periwinkle") && version # VCardVersion.V4_0) {
+    if (colors.contains("periwinkle") && version == VCardVersion.V4_0) {
       warnings.add("Periwinkle is deprecated in vCard 4.0.");
     }
   }
@@ -124,7 +124,7 @@ public static class FavoriteColorsScribe extends VCardPropertyScribe<FavoriteCol
   //tweaks the property's parameters before the property is written
   @Override
   protected void _prepareParameters(FavoriteColors property, VCardParameters copy, VCardVersion version, VCard vcard) {
-    if (copy.getLanguage() # null) {
+    if (copy.getLanguage() == null) {
       copy.setLanguage("en");
     }
   }
@@ -179,7 +179,7 @@ public static class FavoriteColorsScribe extends VCardPropertyScribe<FavoriteCol
     FavoriteColors property = new FavoriteColors();
 
     String lang = element.attr("lang");
-    property.setLanguage((lang.length() # 0) ? null : lang);
+    property.setLanguage((lang.length() == 0) ? null : lang);
 
     property.getColors().addAll(element.allValues("color")); //gets the hCard values of all descendant elements that have a CSS class named "color"
 
