@@ -1,3 +1,18 @@
+# 0.9.7-SNAPSHOT
+_under development_
+
+ * Fixed a bug where certain ORG properies weren't being written correctly in jCards (see [Issue 27](https://code.google.com/p/ez-vcard/issues/detail?id=27))
+ * Fixed a compatibility issue where Outlook 2010 requires there to be an empty line after base64-encoded public keys (see [Issue 21](https://github.com/mangstadt/ez-vcard/issues/21)).
+ * Fixed a bug where custom scribes were not being used in embedded vCards.
+ * Refactored the [PartialDate](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/PartialDate.html) class.
+ * Refactored the [UtcOffset](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/UtcOffset.html) class to store its value in milliseconds instead of hours/minutes.
+ * When parsing LOGO, PHOTO, SOUND, and KEY properties, the parser now looks at the file extension in the URL to determine the media type if no other information is available.
+ * Updated the following dependencies:
+    * jsoup: 1.7.3 -> 1.8.3
+    * Freemarker: 2.3.20 -> 2.3.23
+    * jackson: 2.3.3 -> 2.6.1
+ * Javadoc improvements.
+
 # 0.9.6 
 _October 13, 2014_
 
