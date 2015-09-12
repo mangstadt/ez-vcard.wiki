@@ -1,0 +1,1 @@
+*ez-vcard is maintained by Michael Angstadt*
