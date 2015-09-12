@@ -1,4 +1,4 @@
-| Name | Specs |
+| Name | Specification |
 | ---- | ------------- |
 | vCard 2.1 | [versit Consortium Specification](http://www.imc.org/pdi/vcard-21.rtf) |
 | vCard 3.0 | [RFC 2426](http://tools.ietf.org/html/rfc2426) |

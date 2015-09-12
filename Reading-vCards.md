@@ -24,12 +24,30 @@ Different parsing methods can be called, depending on the format of the vCard.  
 
 The following chaining methods can be called to customize the parsing operation.  The methods which are available depend on the type of vCard being parsed.
 
-| Method                        | Text | XML | HTML | JSON | Description |
-| ----------------------------- | ---- | --- | ---- | ---- | ----------- |
-| `caretDecoding(boolean)`        | x      |       |        |        | Sets whether parameter values should be decoded using circumflex accent encoding (enabled by default).  See the [javadocs](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#setCaretDecodingEnabled(boolean)) for a description of this encoding mechanism. |
-| `pageUrl(String)`               |        |       | x     |         | Sets the URL of the webpage being parsed.  This is used to resolve relative links within the HTML page and to set the SOURCE property on the vCard.  Calling this method has no effect if a `URL` object was passed into the `Ezvcard.parseHtml()` method. |
-| `register(VCardPropertyScribe)` | x      | x     | x     | x       | Registers a property scribe.  See [[Extended Properties]] for more information on scribes. |
-| `warnings(List<List<String>>)`  | x      | x     | x     | x       | Allows the user to retrieve the warnings that were generated during the parsing operation.  Warnings are generated if the vCard deviates from the standard in some way and/or ez-vcard has to make a guess as to how to parse the vCard. The warnings will be added to the `List` object that was passed into this method. This `List` object is a "list of lists" because the data stream may contain more than one vCard and each parsed vCard generates its own list of warnings. |
+|                               | Text | XML | HTML | JSON |
+| ----------------------------- | ---- | --- | ---- | ---- |
+| `caretDecoding(boolean)`      | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) |
+
+Sets whether parameter values should be decoded using circumflex accent encoding (enabled by default).  See the [javadocs](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#setCaretDecodingEnabled(boolean)) for a description of this encoding mechanism.
+
+
+|                               | Text | XML | HTML | JSON |
+| ----------------------------- | ---- | --- | ---- | ---- |
+| `pageUrl(String)`             | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) |
+
+Sets the URL of the webpage being parsed.  This is used to resolve relative links within the HTML page and to set the SOURCE property on the vCard.  Calling this method has no effect if a `URL` object was passed into the `Ezvcard.parseHtml()` method.
+
+|                               | Text | XML | HTML | JSON |
+| ----------------------------- | ---- | --- | ---- | ---- |
+| `register(VCardPropertyScribe)` | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) |
+
+Registers a property scribe.  See [[Extended Properties]] for more information on scribes.
+
+|                               | Text | XML | HTML | JSON |
+| ----------------------------- | ---- | --- | ---- | ---- |
+| `warnings(List<List<String>>)`  | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) | ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) |
+
+Allows the user to retrieve the warnings that were generated during the parsing operation.  Warnings are generated if the vCard deviates from the standard in some way and/or ez-vcard has to make a guess as to how to parse the vCard. The warnings will be added to the `List` object that was passed into this method. This `List` object is a "list of lists" because the data stream may contain more than one vCard and each parsed vCard generates its own list of warnings.
 
 ##1.3 Termination methods
 
@@ -46,11 +64,11 @@ For additional control over the parsing operation, the following classes can be 
 
 | Class | Description | Streaming? |
 | ----- | ----------- | ---------- |
-| [VCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html) | Parses vCards encoded in the traditional, plain text format. | yes |
-| [XCardDocument](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html) | Parses vCards from an XML document (xCard). | no |
-| [XCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardReader.html) | Parses vCards from an XML document (xCard). | yes |
-| [HCardParser](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardParser.html) | Parses vCards from an HTML page (hCard). | no |
-| [JCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html) | Parses vCards from a JSON stream (jCard). | yes |
+| [VCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html) | Parses vCards encoded in the traditional, plain text format. | ![yes](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) |
+| [XCardDocument](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html) | Parses vCards from an XML document (xCard). | ![no](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) |
+| [XCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardReader.html) | Parses vCards from an XML document (xCard). | ![yes](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) |
+| [HCardParser](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardParser.html) | Parses vCards from an HTML page (hCard). | ![no](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) |
+| [JCardReader](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html) | Parses vCards from a JSON stream (jCard). | ![yes](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) |
 
 ##2.1 `VCardReader`
 
