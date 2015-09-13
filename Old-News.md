@@ -1,3 +1,11 @@
+**September 13, 2015**
+
+[[Version 0.9.7|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+
+**March 21, 2015**
+
+Due to the [impending shutdown of Google Code](http://google-opensource.blogspot.com/2015/03/farewell-to-google-code.html), ez-vcard has moved to Github!  Please bear with me as I work out the kinks. :)
+
 **October 13, 2014**
 
 [[Version 0.9.6|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.

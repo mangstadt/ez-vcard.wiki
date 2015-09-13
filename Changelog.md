@@ -1,5 +1,5 @@
-# 0.9.7-SNAPSHOT
-_under development_
+# 0.9.7
+_September 13, 2015_
 
  * Fixed a bug where certain ORG properies weren't being written correctly in jCards (see [Issue 27](https://code.google.com/p/ez-vcard/issues/detail?id=27))
  * Fixed a compatibility issue where Outlook 2010 requires there to be an empty line after base64-encoded public keys (see [Issue 21](https://github.com/mangstadt/ez-vcard/issues/21)).
