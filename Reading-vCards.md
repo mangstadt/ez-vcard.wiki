@@ -191,7 +191,7 @@ The code sample below shows how the streaming API works.  Each [VCard](http://ma
 Reader reader = ...
 VCardReader vcardReader = new VCardReader(reader);
 VCard vcard = null;
-for ((vcard = vcardReader.readNext()) != null) {
+while ((vcard = vcardReader.readNext()) != null) {
   //do something with the VCard before reading the next one
 }
 vcardReader.close();
