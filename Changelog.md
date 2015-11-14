@@ -1,3 +1,13 @@
+# 0.9.8
+_November 14, 2015_
+
+* Added the ability to specify the XML version when writing xCards (see [Issue 29](https://github.com/mangstadt/ez-vcard/issues/29)).  Note that most JDKs only support version 1.0 natively, so you'll need to include a library like [xalan](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22xalan%22%20AND%20a%3A%22xalan%22) if you want XML 1.1 support.
+* Added the ability to specify your own, custom JAXP output properties when writing xCards.
+* Fixed an issue where ez-vcard would consume multiple whitespace characters when reading a folded line.  This was in conflict with the specifications, which state that folded lines must begin with only **one** whitespace character (see [Issue 30](https://github.com/mangstadt/ez-vcard/issues/30)).
+* Added logic to IMPP properties to use the `TYPE=pref` or `PREF=1` parameters, depending on what version the vCard is being written in (see [Issue 32](https://github.com/mangstadt/ez-vcard/issues/32)).
+* Rolled-back a change from 0.9.7, which added a blank line after all base64-encoded property values.  This is necessary for compatibility with Microsoft Outlook mail clients, but breaks other vCard consumers.  Added the ability to turn this feature on by calling the `VCardReader.setOutlookCompatibility()` method (it is now off by default) (see [Issue 33](https://github.com/mangstadt/ez-vcard/issues/33)).
+* Made the parsing of folded, quoted-printable property values more robust by refactoring the way ez-vcard parses input.
+
 # 0.9.7
 _September 13, 2015_
 

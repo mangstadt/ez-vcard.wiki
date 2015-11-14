@@ -1,3 +1,7 @@
+**November 14, 2015**
+
+[[Version 0.9.8|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+
 **September 13, 2015**
 
 [[Version 0.9.7|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
