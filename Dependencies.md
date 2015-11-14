@@ -3,7 +3,7 @@ ez-vcard requires Java **1.5** or above (with some exceptions, see below).
 ez-vcard uses the following dependencies.  Many can be excluded, depending on the kind of vCard formats your application requires. 
 
 **[jsoup](http://jsoup.org)** *optional*  
-Maven coordinates: `org.jsoup:jsoup:1.8.3` 
+Maven coordinates: `org.jsoup:jsoup:1.8.3`  
 HTML parser used for parsing hCards (HTML-encoded vCards).
 
 **[FreeMarker](http://freemarker.org)** *optional*  
