@@ -6,7 +6,7 @@ In this guide, we will be using the [Ezvcard].  This class contains a collection
 
 To parse a vCard, start by calling the [Ezvcard.parse()][parse] method.  This method is overloaded to take a `String`, `File`, `InputStream`, or `Reader` as an argument.
 
-Then, you can optionally call additional methods which allow you to customize the parsing process.  For example, [caretDecoding(false)][caretDecoding] can be called to disable a certain kind of encoding scheme that only some iCalendar producers support.
+Then, you can optionally call additional methods which allow you to customize the parsing process.  For example, [caretDecoding(false)][caretDecoding] can be called to disable a certain kind of encoding scheme that only some vCard producers support.
 
 Finally, call the [first()][first] or [all()][all] methods to execute the parsing operation.
 
