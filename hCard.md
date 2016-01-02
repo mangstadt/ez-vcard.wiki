@@ -180,7 +180,6 @@ If your application does not require the use of the [`HCardPage`] class, you can
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
 [`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardParser.html#readNext()
 [`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings()
-[`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
 [Javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
 [`HCardPage`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
 [template]: https://github.com/mangstadt/ez-vcard/blob/master/src/main/resources/ezvcard/io/html/hcard-template.html

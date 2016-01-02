@@ -119,7 +119,6 @@ try {
 [`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#readNext()
 [`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings()
 [reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#close()
-[`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
 [`VCardWriter`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardWriter.html
 [`VCardVersion`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCardVersion.html
 [`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write(ezvcard.VCard)

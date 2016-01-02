@@ -149,4 +149,3 @@ If your application does not require jCard functionality, you can exclude the "j
 [`JCardWriter`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardWriter.html
 [`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write(ezvcard.VCard)
 [writer-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardWriter.html#close()
-[`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
