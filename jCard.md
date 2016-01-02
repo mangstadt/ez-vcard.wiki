@@ -82,7 +82,7 @@ RawProperty prop = vcard.getExtendedProperty("REV");
 System.out.println("Extended property: " + prop.getValue());
 ```
 
-The above code outputs the following.  The comma characters are escaped to simulate how the value would appear in a plain-text vCard.
+The above code produces the following output.  The comma characters are escaped to simulate how the value would appear in a plain-text vCard.
 
 ```
 Warnings: [Line 1 (rev property): Property value could not be parsed.  It will be saved as an extended property instead.

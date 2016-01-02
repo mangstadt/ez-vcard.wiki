@@ -137,7 +137,7 @@ Xml prop = vcard.getXmls().get(0);
 System.out.println("XML property: " + XmlUtils.toString(prop.getValue()));
 ```
 
-The above code outputs:
+The above code produces the following output:
 
 ```
 Warnings: [rev property: Property value could not be parsed.  It will be saved as a XML property instead.
