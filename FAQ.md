@@ -88,6 +88,24 @@ PRODID:ez-vcard 0.9.8
 END:VCARD
 ```
 
+### How do you change the line folding settings?
+
+```java
+VCardWriter writer = new VCardWriter(...);
+ 
+//disable line folding
+writer.getRawWriter().getFoldedLineWriter().setLineLength(null);
+ 
+//change line length
+writer.getRawWriter().getFoldedLineWriter().setLineLength(50);
+ 
+//change folded line indent string
+writer.getRawWriter().getFoldedLineWriter().setIndent("\t");
+ 
+//change newline character
+writer.getRawWriter().getFoldedLineWriter().setNewline("*");
+```
+
 [getStreetAddressFull]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddressFull()
 [getStreetAddresses]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddresses()
 [HCardPage]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
