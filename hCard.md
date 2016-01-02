@@ -70,7 +70,7 @@ try {
 
 ## 1.3 A note about unparseable property values
 
-Properties whose values cannot be parsed are treated as **extended properties** (properties that are not defined in the specifications).  For example, if the date in a `REV` property value is malformed, the property will instead be unmarshalled as a [`RawProperty`].  The property's value will contain the entire HTML element in string form.  A warning will also be logged.
+If a property's value cannot be parsed (for example, due to a malformed date value), the property is treated as an **extended property** and a warning is logged.  The extended property's value will contain the property's entire HTML element in string form. The code below demonstrates this:
 
 ```java
 String html =
@@ -98,7 +98,7 @@ RawProperty prop = vcard.getExtendedProperty("REV");
 System.out.println("Extended property: " + prop.getValue());
 ```
 
-The above code outputs:
+The above code produces the following output:
 
 ```
 Warnings: [rev property: Property value could not be parsed.  It will be saved as an extended property instead.
@@ -129,7 +129,7 @@ If your application does not require hCard parsing functionality, you can exclud
 
 # 2 Writing HTML-encoded vCard data
 
-hCards are very tightly intertwined with the HTML code of a webpage.  Due to this fact, it's difficult to develop a general purpose hCard "writer" that can be used for any given webpage.  The [`HCardPage`] class creates an HTML page which serves as an *example* of what a vCard looks like when embedded in HTML.  Feel free to use [this Freemarker template file][template] as a starting point for learning how to embed a vCard in an HTML document.
+hCards are very tightly intertwined with the HTML code of a webpage.  Due to this fact, it's difficult to develop a general purpose hCard "writer" that can be used for any given webpage.  The [`HCardPage`] class creates an HTML page which serves as an *example* of what a vCard looks like when embedded in HTML.  Feel free to use its [Freemarker template file][template] as a starting point for learning how to embed a vCard inside an HTML document.
 
 ## 2.1 Important methods
 

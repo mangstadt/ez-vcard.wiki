@@ -1,4 +1,4 @@
-vCard data can be encoded in XML.  This format is called **xCard**.  The xCard specification is defined in [RFC 6351].  xCards only adhere to version 4.0 of the vCard specification.  They do not support versions 2.1 or 3.0.
+vCard data can be encoded in XML using the **xCard** format.  The xCard specification is defined in [RFC 6351].  xCards *only* adhere to version 4.0 of the vCard specification.  They do not support versions 2.1 or 3.0.
 
 Below is an example of a xCard document.
 
@@ -79,7 +79,7 @@ Alternatively, the [`XCardDocument`] class can be used to read XML-encoded vCard
 ### 1.2.1 Important methods
 
 **[`getVCards()`]**  
-Parses all [`VCard`] objects that exist inside of the DOM tree.
+Parses all [`VCard`] objects out of the DOM tree.
 
 **[`getDocument()`]**  
 Returns the wrapped [`Document`][Document] object, giving you full control over the XML data.
@@ -113,9 +113,7 @@ for (VCard vcard : vcards) {
 
 ## 1.3 A note about unparseable property values
 
-If a property's value cannot be parsed, or if the property's XML element does not have the correct child elements, the property is parsed as an [`Xml`] property.  A warning will also be logged.
-
-[`Xml`] properties store the raw XML of the property that could not be parsed.  ez-vcard stores the XML inside of a [`org.w3c.dom.Document`][Document] object.
+If a property's value cannot be parsed, or if the property's XML element does not have the correct child elements, the property is parsed as an [`Xml`] property and a warning is logged.  [`Xml`] properties store the raw XML of the property that could not be parsed.  The code below demonstrates this:
 
 ```java
 String xml =

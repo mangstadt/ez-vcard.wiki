@@ -48,7 +48,7 @@ try {
 
 ## 1.3 A note about unparseable property values
 
-Properties whose values cannot be parsed are treated as **extended properties** (properties that are not defined in the specifications).  For example, if the date in a `BDAY` property value is malformed, the property will instead be unmarshalled as a [`RawProperty`].  A warning will also be logged.
+If a property's value cannot be parsed (for example, due to a malformed date value), the property is treated as an **extended property** and a warning is logged.  The code below demonstrates this:
 
 ```java
 String str =
@@ -70,7 +70,7 @@ RawProperty prop = vcard.getExtendedProperty("BDAY");
 System.out.println("Extended property: " + prop.getValue());
 ```
 
-The above code outputs:
+The above code produces the following output:
 
 ```
 Warnings: [Line 3 (BDAY property): Property value could not be parsed.  It will be saved as an extended property instead.

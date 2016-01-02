@@ -1,4 +1,4 @@
-vCard data can be encoded in JSON.  This format is called **jCard**.  The jCard specification is defined in [RFC 7095].  jCards only adhere to version 4.0 of the vCard specification.  They do not support versions 2.1 or 3.0.
+vCard data can be encoded in JSON using the **jCard** format.  The jCard specification is defined in [RFC 7095].  jCards *only* adhere to version 4.0 of the vCard specification.  They do not support versions 2.1 or 3.0.
 
 Note that, unlike the rest of ez-vcard which requires a 1.5 JVM, you must have a **1.6 JVM or later** in order to work with jCards.
 
@@ -14,23 +14,6 @@ Below is an example of a jCard.
     ["note", {}, "text", "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec at lacus justo. Phasellus quis nisl eget augue gravida tempor in at ante. Suspendisse suscipit eleifend molestie."]
   ]
 ]
-```
-
-If your application does not require jCard functionality, you can exclude the "jackson-core" dependency from your build.
-
-```xml
-<dependency>
-  <groupId>com.googlecode.ez-vcard</groupId>
-  <artifactId>ez-vcard</artifactId>
-  <version>...</version>
-  <exclusions>
-    <!-- jCard parsing not needed -->
-    <exclusion>
-      <groupId>com.fasterxml.jackson.core</groupId>
-      <artifactId>jackson-core</artifactId>
-    </exclusion>
-  </exclusions>
-</dependency>
 ```
 
 # 1 Reading JSON-encoded vCard data
@@ -75,7 +58,7 @@ try {
 
 ## 1.3 A note about unparseable property values
 
-Properties whose values cannot be parsed are treated as **extended properties** (properties that are not defined in the specifications).  For example, if the date in a `REV` property value is malformed, the property will instead be unmarshalled as a [`RawProperty`].  A warning will also be logged.
+If a property's value cannot be parsed (for example, due to a malformed date value), the property is treated as an **extended property** and a warning is logged.  The code below demonstrates this:
 
 ```java
 String json =
@@ -136,6 +119,25 @@ try {
 } finally {
   writer.close();
 }
+```
+
+# 3 Dependency
+
+If your application does not require jCard functionality, you can exclude the "jackson-core" dependency from your build.
+
+```xml
+<dependency>
+  <groupId>com.googlecode.ez-vcard</groupId>
+  <artifactId>ez-vcard</artifactId>
+  <version>...</version>
+  <exclusions>
+    <!-- jCard parsing not needed -->
+    <exclusion>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-core</artifactId>
+    </exclusion>
+  </exclusions>
+</dependency>
 ```
 
 [RFC 7095]: http://tools.ietf.org/html/rfc7095
