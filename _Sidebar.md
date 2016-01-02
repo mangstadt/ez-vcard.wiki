@@ -12,19 +12,22 @@
 2.1 [[Plain-text (traditional)|Plain text]]  
 2.2 [[XML-encoded (xCard)|xCard]]  
 2.3 [[JSON-encoded (jCard)|jCard]]  
-2.3 [[HTML-encoded (hCard)|hCard]]
+2.4 [[HTML-encoded (hCard)|hCard]]
 
-**3 Dealing with Non-standard Data**  
-3.1 [[Extended Properties]]
+**3 [[Differences between the vCard versions|Version differences]]
 
-**4 Project Information**  
-4.1 [[News|Old News]]  
-4.2 [[Dependencies]]  
-4.3 [[Supported Specifications]]  
-4.4 [[Changelog]]
+**4 Dealing with Non-standard Data**  
+4.1 [[Retrieving non-standard properties and parameters|Non standard]]  
+4.2 [[Property scribe]]
 
-**5 Reference**  
-5.1 [[vCard Property Reference|Property List]]  
-5.2 [Javadocs]
+**5 Project Information**  
+5.1 [[News|Old News]]  
+5.2 [[Dependencies]]  
+5.3 [[Supported Specifications]]  
+5.4 [[Changelog]]
+
+**6 Reference**  
+6.1 [[vCard Property Reference|Property List]]  
+6.2 [Javadocs]
 
 [Javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
