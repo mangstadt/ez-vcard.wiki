@@ -186,7 +186,7 @@ Defines the location of the person's birth.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** |
 [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
 
 **Java class:** [ezvcard.property.Birthplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Birthplace.html)
@@ -323,7 +323,7 @@ Defines the person's time of death.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** |
 [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
 
 **Java class:** [ezvcard.property.Deathdate](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathdate.html)
@@ -376,7 +376,7 @@ Defines the location of the person's death.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** |
 [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
 
 **Java class:** [ezvcard.property.Deathplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathplace.html)
@@ -441,7 +441,7 @@ Defines a professional subject area that the person has knowledge of. For exampl
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** | 
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** | 
 [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
 
 
@@ -533,7 +533,7 @@ Defines a recreational activity that the person actively engages in. For example
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **4.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** |
 [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
 
 **Java class:** [ezvcard.property.Hobby](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Hobby.html)
@@ -550,7 +550,7 @@ vcard.addHobby(hobby);
 An instant message handle.  The handle is represented as a URI in the format `<IM-PROTOCOL>:<IM-HANDLE>`.  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **2.1** |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/x.png) **3.0** |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** |
 [RFC 4770](http://tools.ietf.org/html/rfc4770) |
 ![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
@@ -1112,6 +1112,20 @@ tel.setPref(1); //the most preferred
 vcard.addTelephoneNumber(tel);
 ```
 
+#TITLE
+Defines the person's title in his or her organization.
+
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) |
+![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
+
+**Java class:** [ezvcard.property.Title](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Title.html)
+
+```java
+VCard vcard = new VCard();
+vcard.addTitle("Research Scientist");
+```
+
 #TZ
 Defines the timezone that the person lives/works in.
 
@@ -1131,20 +1145,6 @@ vcard.addTimezone(tz);
 java.util.TimeZone javaTz = java.util.TimeZone.getTimeZone("America/New_York");
 tz = new Timezone(javaTz);
 vcard.addTimezone(tz);
-```
-
-#TITLE
-Defines the person's title in his or her organization.
-
-![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) |
-![](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
-
-**Java class:** [ezvcard.property.Title](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Title.html)
-
-```java
-VCard vcard = new VCard();
-vcard.addTitle("Research Scientist");
 ```
 
 #UID
