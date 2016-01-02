@@ -14,7 +14,7 @@
 2.3 [[JSON-encoded (jCard)|jCard]]  
 2.4 [[HTML-encoded (hCard)|hCard]]
 
-**3 [[Differences between the vCard versions|Version differences]]
+**3 [[Differences between the vCard versions|Version differences]]**
 
 **4 Dealing with Non-standard Data**  
 4.1 [[Retrieving non-standard properties and parameters|Non standard]]  
