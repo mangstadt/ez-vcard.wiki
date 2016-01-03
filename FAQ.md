@@ -41,15 +41,15 @@ reader.getScribeIndex().register(new AddressScribe() {
 
 ### I want to create an hCard (HTML-encoded vCard), but want to customize the HTML that is generated.  Why can't I specify my own HTML template with the `HCardPage` class?
 
-hCards are very tightly intertwined with the HTML code of a webpage.  Due to this fact, it's difficult to develop a general purpose hCard "writer" that can be "plugged into" any given webpage.  The [HCardPage] class serves more as an *example* of what a vCard looks like when embedded in HTML than anything else.  But feel free to use [ez-vcard's hCard template file][template] as a starting point for learning how to embed a vCard in an HTML document.
+hCards are very tightly intertwined with the HTML code of a webpage.  Due to this fact, it's difficult to develop a general purpose hCard "writer" that can be "plugged into" any given webpage.  The [`HCardPage`] class serves more as an *example* of what a vCard looks like when embedded in HTML than anything else.  But feel free to use [ez-vcard's hCard template file][template] as a starting point for learning how to embed a vCard in an HTML document.
 
-At any rate, the [HCardPage] class is not much more than a wrapper around some [Freemarker] templating code.  You're not missing much.
+At any rate, the [`HCardPage`] class is not much more than a wrapper around some [Freemarker] templating code.  You're not missing much.
 
 ### How do I get the names and values of all the properties in a vCard? There's no `getName()` or `getValue()` method!
 
 ez-vcard considers property names to be part of the "serialization" part of the framework.  Therefore, they are *not* stored in the property class, but in the property's **scribe** class.
 
-Similarly, the way a property's value looks varies depending on the format a vCard is serialized to.  Many property classes lack a `getValue()` method because the unmarshalled value of property is not always a simple String.  For example, the ADR property value is composed of multiple components.  So, ez-vcard's [Address] class separates each component out into individual String fields.
+Similarly, the way a property's value looks varies depending on the format a vCard is serialized to.  Many property classes lack a `getValue()` method because the unmarshalled value of property is not always a simple String.  For example, the ADR property value is composed of multiple components.  So, ez-vcard's [`Address`] class separates each component out into individual String fields.
 
 The example below outputs the property names of all the properties in a vCard, along with their value serialized in version 3.0 of the plain-text format.
 
@@ -108,7 +108,7 @@ writer.getRawWriter().getFoldedLineWriter().setNewline("*");
 
 [getStreetAddressFull]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddressFull()
 [getStreetAddresses]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddresses()
-[HCardPage]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
+[`HCardPage`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
 [Freemarker]: http://freemarker.incubator.apache.org/
 [template]: https://github.com/mangstadt/ez-vcard/blob/master/src/main/resources/ezvcard/io/html/hcard-template.html
-[Address]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html
+[`Address`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html

@@ -1,16 +1,16 @@
 This quick start guide will show you the basics of how to read and write vCards using ez-vcard.  If you are familiar with Java programming and a programming idiom called [method chaining], it should be fairly intuitive once you see some examples.  The [Javadocs][javadocs] are also a good source of information.
 
-In this guide, we will be using the [Ezvcard].  This class contains a collection of static factory methods that use method chaining to simplify the reading/writing process.  For more control over the reading/writing process, you can use the [VCardReader] and [VCardWriter] classes.
+In this guide, we will be using the [`Ezvcard`] class.  This class contains a collection of static factory methods that use method chaining to simplify the reading/writing process.  For more control over the reading/writing process, you can use the [`VCardReader`] and [`VCardWriter`] classes.
 
 # Reading vCard data
 
-To parse a vCard, start by calling the [Ezvcard.parse()][parse] method.  This method is overloaded to take a `String`, `File`, `InputStream`, or `Reader` as an argument.
+To parse a vCard, start by calling the [`Ezvcard.parse()`][parse] method.  This method is overloaded to take a `String`, `File`, `InputStream`, or `Reader` as an argument.
 
-Then, you can optionally call additional methods which allow you to customize the parsing process.  For example, [caretDecoding(false)][caretDecoding] can be called to disable a certain kind of encoding scheme that only some vCard producers support.
+Then, you can optionally call additional methods which allow you to customize the parsing process.  For example, [`caretDecoding(false)`][caretDecoding] can be called to disable a certain kind of encoding scheme that only some vCard producers support.
 
-Finally, call the [first()][first] or [all()][all] methods to execute the parsing operation.
+Finally, call the [`first()`][first] or [`all()`][all] methods to execute the parsing operation.
 
-The parsed data of each vCard is returned in a [VCard] object.  This object is essentially a [DTO], containing mostly getter/setter methods.
+The parsed data of each vCard is returned in a [`VCard`] object.  This object is essentially a [DTO], containing mostly getter/setter methods.
 
 ```java
 String str =
@@ -32,11 +32,11 @@ String lastName = vcard.getStructuredName().getFamily();
 
 # Writing vCard data
 
-To write a vCard, simply create a new instance of the [VCard] class, and populate it with data.  Then, pass it into the [Ezvcard.write()][write] method.
+To write a vCard, simply create a new instance of the [`VCard`] class, and populate it with data.  Then, pass it into the [`Ezvcard.write()`][write] method.
 
-Then, you can optionally call additional methods which allow you to customize the writing process.  For example, [version()][version] can be called to specify what version of the vCard standard the written data should adhere to (it defaults to 3.0, one of the most commonly-used versions).
+Then, you can optionally call additional methods which allow you to customize the writing process.  For example, [`version()`][version] can be called to specify what version of the vCard standard the written data should adhere to (it defaults to 3.0, one of the most commonly-used versions).
 
-Finally, call the [go()][go] method to execute the write operation.  This method is overloaded to take a  `File`, `OutputStream`, or `Writer` as an argument.  The no-argument version will return the serialized vCard as a String.
+Finally, call the [`go()`][go] method to execute the write operation.  This method is overloaded to take a  `File`, `OutputStream`, or `Writer` as an argument.  The no-argument version will return the serialized vCard as a String.
 
 ```java
 VCard vcard = new VCard();
@@ -63,15 +63,15 @@ PRODID:ez-vcard 0.9.8
 END:VCARD
 ```
 
-Note that, by default, if a property is not supported by the version you are writing the vCard as, it will be excluded from the serialized output.  To disable this, call [versionStrict(false)][versionStrict].
+Note that, by default, if a property is not supported by the version you are writing the vCard as, it will be excluded from the serialized output.  To disable this, call [`versionStrict(false)`][versionStrict].
 
 # Validating a `VCard` object
 
-To help ensure that data within a [VCard] Java object properly adheres to the vCard specifications, the [validate()][validate] method can be called.  This method returns a list of warnings, alerting the developer to such things as a property not being supported by a specific vCard version.
+To help ensure that data within a [`VCard`] Java object properly adheres to the vCard specifications, the [`validate()`][validate] method can be called.  This method returns a list of warnings, alerting the developer to such things as a property not being supported by a specific vCard version.
 
-Note that the presence of validation warnings will not prevent the [VCard] object from being properly written to a data stream.  Syntactically-correct vCard data will still be produced. However, the consuming application may have trouble interpreting some of the data, due to the presence of these warnings.
+Note that the presence of validation warnings will not prevent the [`VCard`] object from being properly written to a data stream.  Syntactically-correct vCard data will still be produced. However, the consuming application may have trouble interpreting some of the data, due to the presence of these warnings.
 
-And, as mentioned above, if a property is not supported by the version you are writing the vCard as, it will be excluded from the serialized output.  To disable this, call [versionStrict(false)][versionStrict] when writing the vCard.
+And, as mentioned above, if a property is not supported by the version you are writing the vCard as, it will be excluded from the serialized output.  To disable this, call [`versionStrict(false)`][versionStrict] when writing the vCard.
 
 ```java
 VCard vcard = new VCard();
@@ -98,15 +98,15 @@ W00: A StructuredName property is required for vCard versions 2.1 and 3.0.
 
 [method chaining]: https://en.wikipedia.org/wiki/Method_chaining
 [javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
-[Ezvcard]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/Ezvcard.html
-[VCardReader]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardReader.html
-[VCardWriter]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardWriter.html
+[`Ezvcard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/Ezvcard.html
+[`VCardReader`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardReader.html
+[`VCardWriter`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardWriter.html
 [parse]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html#parse(java.lang.String)
 [caretDecoding]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/chain/ChainingTextParser.html#caretDecoding(boolean)
 [first]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/chain/ChainingTextParser.html#first()
 [all]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/chain/ChainingTextParser.html#all()
 [DTO]: https://en.wikipedia.org/wiki/Data_transfer_object
-[VCard]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
+[`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
 [write]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/Ezvcard.html#write(ezvcard.VCard...)
 [version]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/chain/ChainingTextWriter.html#version(ezvcard.VCardVersion)
 [go]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/chain/ChainingTextWriter.html#go()
