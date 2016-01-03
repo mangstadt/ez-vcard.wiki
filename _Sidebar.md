@@ -17,7 +17,7 @@
 **3 [[Differences between the vCard versions|Version differences]]**
 
 **4 Dealing with Non-standard Data**  
-4.1 [[Retrieving non-standard properties and parameters|Non standard]]  
+4.1 [[Working with non-standard properties and parameters|Non standard]]  
 4.2 [[Property scribe]]
 
 **5 Project Information**  
