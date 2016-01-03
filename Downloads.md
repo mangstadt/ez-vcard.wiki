@@ -43,115 +43,115 @@
 [0.9.8-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.8/ez-vcard-0.9.8-with-deps.zip
 [0.9.8-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.8/ez-vcard-0.9.8-sources.jar)
 [0.9.8-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.8/ez-vcard-0.9.8-javadoc.jar
-[0.9.8-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.8/index.html
+[0.9.8-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.8/index.html
 
 [0.9.7-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.7.jar
 [0.9.7-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.7/ez-vcard-0.9.7-with-deps.zip
 [0.9.7-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.7-sources.jar)
 [0.9.7-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.7-javadoc.jar
-[0.9.7-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.7/index.html
+[0.9.7-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.7/index.html
 
 [0.9.6-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.6/ez-vcard-0.9.6.jar
 [0.9.6-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.6/ez-vcard-0.9.6-with-deps.zip
 [0.9.6-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.6-sources.jar)
 [0.9.6-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.6/ez-vcard-0.9.6-javadoc.jar
-[0.9.6-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.6/index.html
+[0.9.6-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.6/index.html
 
 [0.9.5-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.5/ez-vcard-0.9.5.jar
 [0.9.5-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.5/ez-vcard-0.9.5-with-deps.zip
 [0.9.5-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.5-sources.jar)
 [0.9.5-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.5/ez-vcard-0.9.5-javadoc.jar
-[0.9.5-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.5/index.html
+[0.9.5-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.5/index.html
 
 [0.9.4-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.4/ez-vcard-0.9.4.jar
 [0.9.4-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.4/ez-vcard-0.9.4-with-deps.zip
 [0.9.4-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.4-sources.jar)
 [0.9.4-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.4/ez-vcard-0.9.4-javadoc.jar
-[0.9.4-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.4/index.html
+[0.9.4-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.4/index.html
 
 [0.9.3-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.3/ez-vcard-0.9.3.jar
 [0.9.3-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.3/ez-vcard-0.9.3-with-deps.zip
 [0.9.3-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.3-sources.jar)
 [0.9.3-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.3/ez-vcard-0.9.3-javadoc.jar
-[0.9.3-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.3/index.html
+[0.9.3-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.3/index.html
 
 [0.9.2-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.2/ez-vcard-0.9.2.jar
 [0.9.2-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.2/ez-vcard-0.9.2-with-deps.zip
 [0.9.2-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.7/ez-vcard-0.9.2-sources.jar)
 [0.9.2-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.2/ez-vcard-0.9.2-javadoc.jar
-[0.9.2-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.2/index.html
+[0.9.2-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.2/index.html
 
 [0.9.1-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.1.jar
 [0.9.1-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.1-with-deps.zip
 [0.9.1-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.1-sources.jar
 [0.9.1-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.1-javadoc.jar
-[0.9.1-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.1/index.html
+[0.9.1-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.1/index.html
 
 [0.9.0-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.0.jar
 [0.9.0-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.0-with-deps.zip
 [0.9.0-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.0-sources.jar
 [0.9.0-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.9.0-javadoc.jar
-[0.9.0-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.9.0/index.html
+[0.9.0-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.0/index.html
 
 [0.8.5-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.5.jar
 [0.8.5-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.5-with-deps.zip
 [0.8.5-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.5-sources.jar
 [0.8.5-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.5-javadoc.jar
-[0.8.5-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.5/index.html
+[0.8.5-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.5/index.html
 
 [0.8.4-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.4.jar
 [0.8.4-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.4-with-deps.zip
 [0.8.4-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.4-sources.jar
 [0.8.4-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.4-javadoc.jar
-[0.8.4-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.4/index.html
+[0.8.4-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.4/index.html
 
 [0.8.3-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.3.jar
 [0.8.3-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.3-with-deps.zip
 [0.8.3-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.3-sources.jar
 [0.8.3-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.3-javadoc.jar
-[0.8.3-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.3/index.html
+[0.8.3-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.3/index.html
 
 [0.8.2-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.2.jar
 [0.8.2-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.2-with-deps.zip
 [0.8.2-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.2-sources.jar
 [0.8.2-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.2-javadoc.jar
-[0.8.2-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.2/index.html
+[0.8.2-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.2/index.html
 
 [0.8.1-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.1.jar
 [0.8.1-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.1-with-deps.zip
 [0.8.1-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.1-sources.jar
 [0.8.1-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.1-javadoc.jar
-[0.8.1-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.1/index.html
+[0.8.1-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.1/index.html
 
 [0.8.0-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.0.jar
 [0.8.0-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.0-with-deps.zip
 [0.8.0-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.0-sources.jar
 [0.8.0-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.8.0-javadoc.jar
-[0.8.0-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.8.0/index.html
+[0.8.0-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.8.0/index.html
 
 [0.7.3-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.3.jar
 [0.7.3-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.3-with-deps.zip
 [0.7.3-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.3-sources.jar
 [0.7.3-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.3-javadoc.jar
-[0.7.3-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.7.3/index.html
+[0.7.3-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.7.3/index.html
 
 [0.7.2-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.2.jar
 [0.7.2-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.2-with-deps.zip
 [0.7.2-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.2-sources.jar
 [0.7.2-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.2-javadoc.jar
-[0.7.2-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.7.2/index.html
+[0.7.2-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.7.2/index.html
 
 [0.7.1-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.1.jar
 [0.7.1-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.1-with-deps.zip
 [0.7.1-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.1-sources.jar
 [0.7.1-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.1-javadoc.jar
-[0.7.1-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.7.1/index.html
+[0.7.1-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.7.1/index.html
 
 [0.7.0-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.0.jar
 [0.7.0-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.0-with-deps.zip
 [0.7.0-src]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.0-sources.jar
 [0.7.0-javadocs-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.7.0-javadoc.jar
-[0.7.0-javadocs]: http://mangstadt.github.io/biweekly/javadocs/0.7.0/index.html
+[0.7.0-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.7.0/index.html
 
 [0.6.0-jar]: http://ez-vcard.googlecode.com/files/ez-vcard-0.6.0.jar
 [0.6.0-deps]: http://ez-vcard.googlecode.com/files/ez-vcard-0.6.0-with-deps.zip
