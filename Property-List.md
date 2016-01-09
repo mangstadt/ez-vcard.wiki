@@ -4,7 +4,7 @@ The page contains a listing of all the vCard properties ez-vcard supports, and a
 
 Defines a mailing address.
 
-![][y] **2.1** [vCard 2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.11][2.1] |
 ![][y] **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
 ![][y] **4.0** [RFC 6350 p.32](http://tools.ietf.org/html/rfc6350#page-32)
 
@@ -39,7 +39,7 @@ for (Address adr : vcard.getAddresses()){
 #AGENT
 Contains the contact information of someone who acts on behalf of the person defined in the vCard.
 
-![][y] **2.1** [vCard 2.1 p.18](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.18][2.1] |
 ![][y] **3.0** [RFC 2426 p.19](http://tools.ietf.org/html/rfc2426#page-19) |
 ![][n] **4.0**
 
@@ -132,7 +132,7 @@ if (text != null){
 #BDAY
 Defines the person's birthday.
 
-![][y] **2.1** [vCard 2.1 p.11](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.11][2.1] |
 ![][y] **3.0** [RFC 2426 p.11](http://tools.ietf.org/html/rfc2426#page-11) |
 ![][y] **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
@@ -422,7 +422,7 @@ if (uri != null){
 #EMAIL
 Defines an email address associated with the person.
 
-![][y] **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.15][2.1] |
 ![][y] **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
 ![][y] **4.0** [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
@@ -472,7 +472,7 @@ vcard.addFbUrl("http://www.example.com/freebusy/janedoe");
 #FN
 Defines the person's full name in a human-readable format.
 
-![][y] **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.9][2.1] |
 ![][y] **3.0** [RFC 2426 p.8](http://tools.ietf.org/html/rfc2426#page-8) |
 ![][y] **4.0** [RFC 6350 p.28](http://tools.ietf.org/html/rfc6350#page-28)
 
@@ -517,7 +517,7 @@ A set of latitude/longitude coordinates. There is no rule for what these coordin
 * "org": the coordinates of the organization's headquarters.
 * "location": the coordinates of the location itself.
 
-![][y] **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.16][2.1] |
 ![][y] **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
 ![][y] **4.0** [RFC 6350 p.38](http://tools.ietf.org/html/rfc6350#page-38)
 
@@ -589,9 +589,9 @@ vcard.addInterest(interest);
 #KEY
 Defines a public encryption key.
 
-![][y] **2.1** [vCard 2.1 p.22](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.22][2.1] |
 ![][y] **3.0** [RFC 2426 p.26](http://tools.ietf.org/html/rfc2426#page-26) |
-[](https://github.com/mangstadt/ez-vcard/wiki/images/check.png) **4.0** [RFC 6350 p.48](http://tools.ietf.org/html/rfc6350#page-48)
+![][y] **4.0** [RFC 6350 p.48](http://tools.ietf.org/html/rfc6350#page-48)
 
 **Java class:** [ezvcard.property.Key](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Key.html)
 
@@ -668,7 +668,7 @@ if (kind.isIndividual()){
 #LABEL
 Defines the exact text to put on the mailing label when sending snail mail to the person. Note that instances of this class should NEVER be added to a vCard! Instead, use the `Address.setLabel()` method to assign a mailing label to an ADR property.
 
-![][y] **2.1** [vCard 2.1 p.12](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.12][2.1] |
 ![][y] **3.0** [RFC 2426 p.13](http://tools.ietf.org/html/rfc2426#page-13) |
 ![][n] **4.0**`*`
 
@@ -702,7 +702,7 @@ lang.setPref(2); //second-most preferred
 #LOGO
 Defines a company logo.
 
-![][y] **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.17][2.1] |
 ![][y] **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
 ![][y] **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
@@ -743,7 +743,7 @@ for (Logo logo : vcard.getLogos()){
 #MAILER
 Defines the email client that the person uses.
 
-![][y] **2.1** [vCard 2.1 p.15](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.15][2.1] |
 ![][y] **3.0** [RFC 2426 p.15](http://tools.ietf.org/html/rfc2426#page-15) |
 ![][n] **4.0**
 
@@ -781,7 +781,7 @@ vcard.addMember(member);
 #N
 Defines the individual components of the person's name.
 
-![][y] **2.1** [vCard 2.1 p.9](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.9][2.1] |
 ![][y] **3.0** [RFC 2426 p.9](http://tools.ietf.org/html/rfc2426#page-9) |
 ![][y] **4.0** [RFC 6350 p.29](http://tools.ietf.org/html/rfc6350#page-29)
 
@@ -829,7 +829,7 @@ vcard.setNickname("Rick", "Ricky", "Bobby");
 #NOTE
 Defines a free-form text field that contains miscellaneous information.
 
-![][y] **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.19][2.1] |
 ![][y] **3.0** [RFC 2426 p.21](http://tools.ietf.org/html/rfc2426#page-21) |
 ![][y] **4.0** [RFC 6350 p.44](http://tools.ietf.org/html/rfc6350#page-44)
 
@@ -844,7 +844,7 @@ note.setLanguage("en-us");
 #ORG
 Defines a list of organizations the person belongs to. The list is ordered. It begins with the broadest organization and ends with the most specific.
 
-![][y] **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.19][2.1] |
 ![][y] **3.0** [RFC 2426 p.20](http://tools.ietf.org/html/rfc2426#page-20) |
 ![][y] **4.0** [RFC 6350 p.40](http://tools.ietf.org/html/rfc6350#page-40)
 
@@ -873,7 +873,7 @@ vcard.addOrgDirectory("http://www.company.com/staff");
 #PHOTO
 Defines a photo, such as the person's portrait.
 
-![][y] **2.1** [vCard 2.1 p.10](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.10][2.1] |
 ![][y] **3.0** [RFC 2426 p.10](http://tools.ietf.org/html/rfc2426#page-10) |
 ![][y] **4.0** [RFC 6350 p.30](http://tools.ietf.org/html/rfc6350#page-30)
 
@@ -973,7 +973,7 @@ vcard.addRelated(related);
 #REV
 Defines the date that the vCard was last modified by its owner.
 
-![][y] **2.1** [vCard 2.1 p.19](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.19][2.1] |
 ![][y] **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
 ![][y] **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
@@ -987,7 +987,7 @@ vcard.setRevision(new Date());
 #ROLE
 Defines the function that the person plays within his or her organization.
 
-![][y] **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.17][2.1] |
 ![][y] **3.0** [RFC 2426 p.18](http://tools.ietf.org/html/rfc2426#page-18) |
 ![][y] **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
@@ -1034,7 +1034,7 @@ vcard.setStructuredName(n);
 #SOUND
 Defines a sound, such as the correct pronunciation of the person's name.
 
-![][y] **2.1** [vCard 2.1 p.20](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.20][2.1] |
 ![][y] **3.0** [RFC 2426 p.23](http://tools.ietf.org/html/rfc2426#page-23) |
 ![][y] **4.0** [RFC 6350 p.45](http://tools.ietf.org/html/rfc6350#page-45)
 
@@ -1089,7 +1089,7 @@ vcard.addSource("http://www.company.com/employees/doe_john.vcf");
 #TEL
 Defines a telephone number.
 
-![][y] **2.1** [vCard 2.1 p.13](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.13][2.1] |
 ![][y] **3.0** [RFC 2426 p.14](http://tools.ietf.org/html/rfc2426#page-14) |
 ![][y] **4.0** [RFC 6350 p.34](http://tools.ietf.org/html/rfc6350#page-34)
 
@@ -1115,7 +1115,7 @@ vcard.addTelephoneNumber(tel);
 #TITLE
 Defines the person's title in his or her organization.
 
-![][y] **2.1** [vCard 2.1 p.17](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.17][2.1] |
 ![][y] **3.0** [RFC 2426 p.17](http://tools.ietf.org/html/rfc2426#page-17) |
 ![][y] **4.0** [RFC 6350 p.39](http://tools.ietf.org/html/rfc6350#page-39)
 
@@ -1129,7 +1129,7 @@ vcard.addTitle("Research Scientist");
 #TZ
 Defines the timezone that the person lives/works in.
 
-![][y] **2.1** [vCard 2.1 p.16](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.16][2.1] |
 ![][y] **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
 ![][y] **4.0** [RFC 6350 p.22](http://tools.ietf.org/html/rfc6350#page-22)
 
@@ -1150,7 +1150,7 @@ vcard.addTimezone(tz);
 #UID
 Defines a globally unique identifier for this vCard.
 
-![][y] **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.21][2.1] |
 ![][y] **3.0** [RFC 2426 p.24](http://tools.ietf.org/html/rfc2426#page-24) |
 ![][y] **4.0** [RFC 6350 p.46](http://tools.ietf.org/html/rfc6350#page-46)
 
@@ -1168,7 +1168,7 @@ vcard.setUid(uid);
 #URL
 Defines a URL that points to the person's homepage or business website.
 
-![][y] **2.1** [vCard 2.1 p.21](http://www.imc.org/pdi/vcard-21.doc) |
+![][y] **2.1** [vCard 2.1 p.21][2.1] |
 ![][y] **3.0** [RFC 2426 p.25](http://tools.ietf.org/html/rfc2426#page-25) |
 ![][y] **4.0** [RFC 6350 p.47](http://tools.ietf.org/html/rfc6350#page-47)
 
@@ -1196,3 +1196,4 @@ vcard.addXml(xml);
 
 [y]: https://github.com/mangstadt/ez-vcard/wiki/images/check.png
 [n]: https://github.com/mangstadt/ez-vcard/wiki/images/x.png
+[2.1]: http://www.imc.org/pdi/vcard-21.doc
