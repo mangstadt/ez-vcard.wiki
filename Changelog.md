@@ -1,3 +1,19 @@
+# 0.9.9-SNAPSHOT
+
+* Added `equals()` and `hashCode()` methods to all property and parameter classes.  This allows you to check two `VCard` objects for value equality.
+* Added the ability to make **deep copies** of property objects.  For example, to make a copy of a `VCard` object, simply invoke its copy constructor.
+* Added useful `toString()` methods to all property classes.
+* Relaxed the logic that checks property names for validity before writing them to an output stream.  Before, it would throw an exception if a property name contained any characters not allowed by the specifications.  Now, it only throws an exception if the property name contains a character that breaks the syntax (such as newline sequences and colon characters). Spec-compliant character checks have been moved to the validation framework (see [VCard#validate()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion))). 
+* Parameter values are no longer quietly modified to remove or replace invalid characters. All characters are now allowed, except for the ones that break the syntax (in which case, an exception is thrown). Spec-compliant character checks have been moved to the validation framework (see [VCard#validate()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion))).
+* The ADR property is now multi-value aware.  According to the ADR property syntax, it is possible for each component of the address to contain multiple values, even though this almost never happens in practice.  ez-vcard would previously only recognize the first value and ignore the rest.  This became an issue when the vCard contained a comma character in the street address component, and the comma is was properly escaped (see next item).
+* Added [`Address.getStreetAddressFull()`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html) and [`Address.getExtendedAddressFull()`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html) methods.  These can be used in the event that the parsed ADR property did not properly escape any comma characters in the extended and street addresses.
+* Fixed a bug that allowed UTF-16 surrogate pairs to be split up across folded lines (see [Pull Request 36](https://github.com/mangstadt/ez-vcard/pull/36)).
+* Improved performance by removing some regular expressions.
+* Renamed `XCardDocument.add(VCard)` to `addVCard(VCard)`.
+* Fixed an issue where special characters in IMPP property value URIs were not being encoded correctly when being written to an output stream (see [Pull Request 34](https://github.com/mangstadt/ez-vcard/pull/34)).
+* Added [`VCardRawReader.setVersionAlias()`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardRawReader.html) method, which allows you to define how a vCard is parsed if it contains a non-standard version number.
+* Moved exception messages into a [resource bundle](https://github.com/mangstadt/ez-vcard/blob/master/src/main/resources/ezvcard/messages.properties).
+
 # 0.9.8
 _November 14, 2015_
 
@@ -35,8 +51,6 @@ _October 13, 2014_
 
 # 0.9.5 
 _July 26, 2014_
-
-We've reached *1,000 commits!* :D
 
  * Fixed a bug where not all newline sequences were being written as `<br />` in hCards (credit: aliteralmind).
  * Fixed a bug where XCardWriter was incorrectly encoding "\r" characters in Windows newline sequences (credit: aliteralmind).
