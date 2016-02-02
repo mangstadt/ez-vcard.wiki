@@ -1,7 +1,7 @@
 # 0.9.9-SNAPSHOT
 
 * Added `equals()` and `hashCode()` methods to all property and parameter classes.  This allows you to check two `VCard` objects for value equality.
-* Added the ability to make **deep copies** of property objects.  For example, to make a copy of a `VCard` object, simply invoke its copy constructor.
+* Added the ability to make **deep copies** of `VCard` objects.  Simply invoke its copy constructor.
 * Added useful `toString()` methods to all property classes.
 * Relaxed the logic that checks property names for validity before writing them to an output stream.  Before, it would throw an exception if a property name contained any characters not allowed by the specifications.  Now, it only throws an exception if the property name contains a character that breaks the syntax (such as newline sequences and colon characters). Spec-compliant character checks have been moved to the validation framework (see [VCard#validate()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion))). 
 * Parameter values are no longer quietly modified to remove or replace invalid characters. All characters are now allowed, except for the ones that break the syntax (in which case, an exception is thrown). Spec-compliant character checks have been moved to the validation framework (see [VCard#validate()](http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#validate(ezvcard.VCardVersion))).
