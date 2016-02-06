@@ -1,5 +1,6 @@
 | Version | Release Date | Downloads |
 | ------- | ------------ | --------- |
+| *0.9.9* | _2016-02-06_ | [JAR][0.9.9-jar] &bull; [JAR with Deps][0.9.9-deps] &bull; [Source][0.9.9-src] &bull; Javadocs ([JAR][0.9.9-javadocs-jar] \| [HTML][0.9.9-javadocs]) |
 | *0.9.8* | _2015-11-14_ | [JAR][0.9.8-jar] &bull; [JAR with Deps][0.9.8-deps] &bull; [Source][0.9.8-src] &bull; Javadocs ([JAR][0.9.8-javadocs-jar] \| [HTML][0.9.8-javadocs]) |
 | *0.9.7* | _2015-09-13_ | [JAR][0.9.7-jar] &bull; [JAR with Deps][0.9.7-deps] &bull; [Source][0.9.7-src] &bull; Javadocs ([JAR][0.9.7-javadocs-jar] \| [HTML][0.9.7-javadocs]) |
 | *0.9.6* | _2014-10-13_ | [JAR][0.9.6-jar] &bull; [JAR with Deps][0.9.6-deps] &bull; [Source][0.9.6-src] &bull; Javadocs ([JAR][0.9.6-javadocs-jar] \| [HTML][0.9.6-javadocs]) |
@@ -8,7 +9,7 @@
 | *0.9.3* | _2014-04-01_ | [JAR][0.9.3-jar] &bull; [JAR with Deps][0.9.3-deps] &bull; [Source][0.9.3-src] &bull; Javadocs ([JAR][0.9.3-javadocs-jar] \| [HTML][0.9.3-javadocs]) |
 | *0.9.2* | _2014-02-04_ | [JAR][0.9.2-jar] &bull; [JAR with Deps][0.9.2-deps] &bull; [Source][0.9.2-src] &bull; Javadocs ([JAR][0.9.2-javadocs-jar] \| [HTML][0.9.2-javadocs]) |
 | *0.9.1* | _2013-12-24_ | [JAR][0.9.1-jar] &bull; [JAR with Deps][0.9.1-deps] &bull; [Source][0.9.1-src] &bull; Javadocs ([JAR][0.9.1-javadocs-jar] \| [HTML][0.9.1-javadocs]) |
-| *0.9.0* | _2013-10-25_ | [JAR][0.9.0-jar] &bull; [JAR with Deps][0.9.0-deps] &bull; [Source][0.9.1-src] &bull; Javadocs ([JAR][0.9.0-javadocs-jar] \| [HTML][0.9.0-javadocs]) |
+| *0.9.0* | _2013-10-25_ | [JAR][0.9.0-jar] &bull; [JAR with Deps][0.9.0-deps] &bull; [Source][0.9.0-src] &bull; Javadocs ([JAR][0.9.0-javadocs-jar] \| [HTML][0.9.0-javadocs]) |
 | *0.8.5* | _2013-10-01_ | [JAR][0.8.5-jar] &bull; [JAR with Deps][0.8.5-deps] &bull; [Source][0.8.5-src] &bull; Javadocs ([JAR][0.8.5-javadocs-jar] \| [HTML][0.8.5-javadocs]) |
 | *0.8.4* | _2013-09-19_ | [JAR][0.8.4-jar] &bull; [JAR with Deps][0.8.4-deps] &bull; [Source][0.8.4-src] &bull; Javadocs ([JAR][0.8.4-javadocs-jar] \| [HTML][0.8.4-javadocs]) |
 | *0.8.3* | _2013-08-04_ | [JAR][0.8.3-jar] &bull; [JAR with Deps][0.8.3-deps] &bull; [Source][0.8.3-src] &bull; Javadocs ([JAR][0.8.3-javadocs-jar] \| [HTML][0.8.3-javadocs]) |
@@ -38,6 +39,11 @@
 </dependency>
 ```
 
+[0.9.9-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.9/ez-vcard-0.9.9.jar
+[0.9.9-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.9/ez-vcard-0.9.9-with-deps.zip
+[0.9.9-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.9/ez-vcard-0.9.9-sources.jar)
+[0.9.9-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.9/ez-vcard-0.9.9-javadoc.jar
+[0.9.9-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.9.9/index.html
 
 [0.9.8-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.9.8/ez-vcard-0.9.8.jar
 [0.9.8-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.9.8/ez-vcard-0.9.8-with-deps.zip

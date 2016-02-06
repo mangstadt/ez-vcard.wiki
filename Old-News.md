@@ -1,10 +1,14 @@
+**February 6, 2016**
+
+[[Version 0.9.9|Downloads]] released.  This release adds a number of improvements and bug fixes.  Please see the [[Changelog]] for details.
+
 **November 14, 2015**
 
-[[Version 0.9.8|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+[[Version 0.9.8|Downloads]] released.  This release fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
 
 **September 13, 2015**
 
-[[Version 0.9.7|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+[[Version 0.9.7|Downloads]] released.  This release fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
 
 **March 21, 2015**
 
@@ -12,7 +16,7 @@ Due to the [impending shutdown of Google Code](http://google-opensource.blogspot
 
 **October 13, 2014**
 
-[[Version 0.9.6|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+[[Version 0.9.6|Downloads]] released.  This release fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
 
 **August 17, 2014**
 
@@ -20,11 +24,11 @@ Do you use ez-vcard with Android?  The [ez-vcard-android](http://github.com/mang
 
 **July 26, 2014**
 
-[[Version 0.9.5|Downloads]] released.  This released fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
+[[Version 0.9.5|Downloads]] released.  This release fixes a few miscellaneous bugs.  Please see the [[Changelog]] for details.
 
 **May 31, 2014**
 
-[[Version 0.9.4|Downloads]] released.  This released adds xCard streaming support, and fixes a handful of bugs.  Please see the [[Changelog]] for details.
+[[Version 0.9.4|Downloads]] released.  This release adds xCard streaming support, and fixes a handful of bugs.  Please see the [[Changelog]] for details.
 
 **April 1, 2014**
 

@@ -1,4 +1,5 @@
-# 0.9.9-SNAPSHOT
+# 0.9.9
+_February 6, 2016_
 
 * Added `equals()` and `hashCode()` methods to all property and parameter classes.  This allows you to check two `VCard` objects for value equality.
 * Added the ability to make **deep copies** of `VCard` objects.  Simply invoke its copy constructor.
