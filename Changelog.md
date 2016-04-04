@@ -1,3 +1,18 @@
+# 0.9.10-SNAPSHOT
+
+* Added support for the jackson-databind framework (see [`JCardModule`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardModule.html) and [`@JCardFormat`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardFormat.html)).
+* Removed various "add/remove" methods from the property classes that simply add and remove elements from a `List` (for example `Telephone.addType()`). This was done to remove cruft from the API. Instead, use the getter method to get the `List` object, and perform your modifications on that.
+* Made the `List` objects returned by the `VCard` class immutable to avoid problems that could occur if the developer thinks they are backed by the `VCard` object.
+* Modified serialization logic to ensure that the PRODID property is the first property to be written (after VERSION).  This is not required by the specs, but may help with interoperability.
+* INDEX and PREF parameters are no longer validated in their "setter" methods. Moved validation logic to the `validate()` method.
+* PID parameter values are now represented with `Pid` objects, instead of an `Integer` arrays.
+* GEO parameter values are now represented with a `GeoUri` object, instead of two `doubles`.
+* Improved the `DataUri` class so it supports more than just binary data.
+* Renamed `StructuredName.getAdditional()` to `getAdditionalNames()`.
+* Removed the `setXXX(List<String>)` methods from the `Address` class.
+* Updated commons-codec code to the latest version (1.10).
+* Removed unnecessary commons-codec files.
+
 # 0.9.9
 _February 6, 2016_
 
