@@ -2,7 +2,7 @@
 
 * Added support for the jackson-databind framework (see [`JCardModule`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardModule.html) and [`@JCardFormat`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardFormat.html)).
 * Improved pretty-printing support for jCards. `JCardWriter` now makes use of jackson's pretty-printing framework.
-* Removed various "add/remove" methods from the property classes that simply add and remove elements from a `List` (for example `Telephone.addType()`). This was done to remove cruft from the API. Instead, use the getter method to get the `List` object, and perform your modifications on that.
+* Removed various "add/remove" methods from the property classes that simply add and remove elements from a `List` (for example `Telephone.addType()`). This was done to remove cruft from the API. Instead, use the getter method to get the `List` object, and perform your modifications on that (for example, `Telephone.getTypes().add()`).
 * Made the `List` objects returned by the `VCard` class immutable to avoid problems that could occur if the developer thinks they are backed by the `VCard` object.
 * Modified serialization logic to ensure that the PRODID property is the first property to be written (after VERSION).  This is not required by the specs, but may help with interoperability.
 * INDEX and PREF parameters are no longer validated in their "setter" methods. Moved validation logic to the `validate()` method.
