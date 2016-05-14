@@ -1,19 +1,23 @@
 # 0.9.10-SNAPSHOT
 
-* Added support for the jackson-databind framework (see [`JCardModule`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardModule.html) and [`@JCardFormat`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardFormat.html)).
-* Improved pretty-printing support for jCards. `JCardWriter` now makes use of jackson's pretty-printing framework.
-* Removed various "add/remove" methods from the property classes that simply add and remove elements from a `List` (for example `Telephone.addType()`). This was done to remove cruft from the API. Instead, use the getter method to get the `List` object, and perform your modifications on that (for example, `Telephone.getTypes().add()`).
-* Made the `List` objects returned by the `VCard` class immutable to avoid problems that could occur if the developer thinks they are backed by the `VCard` object.
+* Improved this library's multimap implementation ([`ListMultimap`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/ListMultimap.html)) so that `List` objects returned by its `get()` method are backed by the multimap.  In other words, any changes that are made to these `List` objects will update the multimap, and vice versa. This effects the following:
+  * `List` objects returned by the [`VCard`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html) class, which hold property objects.
+  * `List` objects returned by the [`VCardParameters`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/parameter/VCardParameters.html) class, which hold parameter values.
+* In response to the above change, various "add/remove" methods were removed from the property classes that simply added and removed elements from a `List` (for example `Telephone.addType()`). This was done to remove cruft from the API. Instead, use the getter method to get the `List` object, and perform your modifications on that.
 * Modified serialization logic to ensure that the PRODID property is the first property to be written (after VERSION).  This is not required by the specs, but may help with interoperability.
 * INDEX and PREF parameters are no longer validated in their "setter" methods. Moved validation logic to the `validate()` method.
-* PID parameter values are now represented with `Pid` objects, instead of an `Integer` arrays.
-* GEO parameter values are now represented with a `GeoUri` object, instead of two `doubles`.
-* Improved the `DataUri` class so it supports more than just binary data.
+* PID parameter values are now represented with [`Pid`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/parameter/Pid.html) objects, instead of `Integer` arrays.
+* GEO parameter values are now represented with [`GeoUri`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/GeoUri.html) objects, instead of two `doubles`.
+* Improved the [`DataUri`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/DataUri.html) class so it supports more than just binary data.
 * Renamed `StructuredName.getAdditional()` to `getAdditionalNames()`.
 * Renamed the various `indent()` methods for jCards to `prettyPrint()`.
-* Removed the `setXXX(List<String>)` methods from the `Address` class.
-* Updated commons-codec code to the latest version (1.10).
-* Removed unnecessary commons-codec files.
+* Improved jCard (JSON) pretty printing by making use of jackson's pretty printing framework.
+* Added optional support for the jackson-databind framework (see [`JCardModule`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardModule.html) and [`@JCardFormat`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardFormat.html)).
+* Fixed an issue with xCard where extended properties with "unknown" data types were parsed incorrectly under certain circumstances.
+* Fixed a round-tripping issue with xCard and jCards where extended properties with backslash-escaped characters were double-escaped when parsed.
+* The names of extended properties in xCards are now converted to upper-case when parsed.
+* Updated the embedded [commons-codec](http://commons.apache.org/proper/commons-codec/) code to the latest version (1.10).
+* Removed unnecessary [commons-codec](http://commons.apache.org/proper/commons-codec/) source files.
 
 # 0.9.9
 _February 6, 2016_
