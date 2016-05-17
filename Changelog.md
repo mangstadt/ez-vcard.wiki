@@ -1,4 +1,5 @@
-# 0.9.10-SNAPSHOT
+# 0.9.10
+_May 17, 2016_
 
 * Improved this library's multimap implementation ([`ListMultimap`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/util/ListMultimap.html)) so that `List` objects returned by its `get()` method are backed by the multimap.  In other words, any changes that are made to these `List` objects will update the multimap, and vice versa. This effects the following:
   * `List` objects returned by the [`VCard`](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html) class, which hold property objects.
