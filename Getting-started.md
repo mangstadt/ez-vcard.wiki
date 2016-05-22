@@ -44,7 +44,7 @@ VCard vcard = new VCard();
 StructuredName n = new StructuredName();
 n.setFamily("Doe");
 n.setGiven("Jonathan");
-n.addPrefix("Mr");
+n.getPrefixes().add("Mr");
 vcard.setStructuredName(n);
 
 vcard.setFormattedName("John Doe");
@@ -57,9 +57,9 @@ The above code produces the following output:
 ```
 BEGIN:VCARD
 VERSION:4.0
+PRODID:ez-vcard 0.9.10
 N:Doe;Jonathan;;Mr;
 FN:John Doe
-PRODID:ez-vcard 0.9.8
 END:VCARD
 ```
 

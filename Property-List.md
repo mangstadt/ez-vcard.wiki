@@ -19,7 +19,7 @@ adr.setLocality("Austin");
 adr.setRegion("TX");
 adr.setPostalCode("12345");
 adr.setCountry("USA");
-adr.addType(AddressType.WORK);
+adr.getTypes().add(AddressType.WORK);
 
 //optionally, set the mailing label text
 adr.setLabel("123 Main St.\nAustin, TX 12345\nUSA");
@@ -793,8 +793,8 @@ VCard vcard = new VCard();
 StructuredName n = new StructuredName();
 n.setFamily("House");
 n.setGiven("Gregory");
-n.addPrefix("Dr");
-n.addSuffix("MD");
+n.getPrefixes().add("Dr");
+n.getSuffixes().add("MD");
 vcard.setStructuredName(n);
 ```
 
@@ -954,19 +954,19 @@ VCard vcard = new VCard();
 
 //static factory methods
 Related related = Related.email("bob.smith@example.com");
-related.addType(RelatedType.CO_WORKER);
-related.addType(RelatedType.FRIEND);
+related.getTypes().add(RelatedType.CO_WORKER);
+related.getTypes().add(RelatedType.FRIEND);
 vcard.addRelated(related);
 
 //free-form text
 related = new Related();
 related.setText("Edna Smith");
-related.addType(RelatedType.SPOUSE);
+related.getTypes().add(RelatedType.SPOUSE);
 vcard.addRelated(related);
 
 //reference another vCard by putting its UID property here
 related = new Related("urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af");
-related.addType(RelatedType.SIBLING);
+related.getTypes().add(RelatedType.SIBLING);
 vcard.addRelated(related);
 ```
 
@@ -1100,14 +1100,14 @@ VCard vcard = new VCard();
 
 //text
 Telephone tel = new Telephone("(123) 555-6789");
-tel.addType(TelephoneType.HOME);
+tel.getTypes().add(TelephoneType.HOME);
 tel.setPref(2); //the second-most preferred
 vcard.addTelephoneNumber(tel);
 
 //URI (vCard version 4.0 only)
 TelUri uri = new TelUri.Builder("+1-800-555-9876").extension("111").build();
 tel = new Telephone(uri);
-tel.addType(TelephoneType.WORK);
+tel.getTypes().add(TelephoneType.WORK);
 tel.setPref(1); //the most preferred
 vcard.addTelephoneNumber(tel);
 ```

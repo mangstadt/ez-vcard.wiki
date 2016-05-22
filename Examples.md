@@ -101,8 +101,8 @@ VCard vcard = new VCard();
 StructuredName n = new StructuredName();
 n.setFamily("House");
 n.setGiven("Gregory");
-n.addPrefix("Dr");
-n.addSuffix("MD");
+n.getPrefixes().add("Dr");
+n.getSuffixes().add("MD");
 vcard.setStructuredName(n);
 
 vcard.setFormattedName("Dr. Gregory House M.D.");
@@ -152,7 +152,7 @@ Ezvcard.write(vcard).go(file);
 ```java
 Collection<VCard> vcards = ...
 File file = new File("vcards.vcf");
-Ezvcard.write(vcards).go(writer);
+Ezvcard.write(vcards).go(file);
 ```
 
 #3 Extended (non-standard) data
@@ -278,7 +278,7 @@ public class JohnDoeVCard {
     StructuredName n = new StructuredName();
     n.setFamily("Doe");
     n.setGiven("Jonathan");
-    n.addPrefix("Mr");
+    n.getPrefixes().add("Mr");
     vcard.setStructuredName(n);
 
     vcard.setFormattedName("Jonathan Doe");
@@ -296,7 +296,7 @@ public class JohnDoeVCard {
     adr.setPostalCode("12345");
     adr.setCountry("USA");
     adr.setLabel("123 Wall St.\nNew York, NY 12345\nUSA");
-    adr.addType(AddressType.WORK);
+    adr.getTypes().add(AddressType.WORK);
     vcard.addAddress(adr);
 
     adr = new Address();
@@ -306,7 +306,7 @@ public class JohnDoeVCard {
     adr.setPostalCode("54321");
     adr.setCountry("USA");
     adr.setLabel("123 Main St.\nAlbany, NY 54321\nUSA");
-    adr.addType(AddressType.HOME);
+    adr.getTypes().add(AddressType.HOME);
     vcard.addAddress(adr);
 
     vcard.addTelephoneNumber("1-555-555-1234", TelephoneType.WORK);

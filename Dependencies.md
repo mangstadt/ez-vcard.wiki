@@ -15,7 +15,7 @@ Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.6.1`
 JSON library used for parsing and writing jCards (JSON-encoded vCards). Requires a 1.6 JVM.
 
 **[Apache Commons Codec](http://commons.apache.org/codec/)**  
-Maven coordinates: `commons-codec:commons-codec:1.6`  
+Maven coordinates: `commons-codec:commons-codec:1.10`  
 Utility library providing common decoder/encoder algorithms. Selected portions of this library's source code have been inserted directly into the ez-vcard code base in order to resolve an Android compatibility issue (see [this discussion](https://groups.google.com/forum/?fromgroups=#!topic/ez-vcard-discuss/w2TK7yetwr8)).
 
 Maven-enabled projects can exclude dependencies like so:
