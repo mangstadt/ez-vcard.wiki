@@ -1,3 +1,12 @@
+# 0.9.11-SNAPSHOT
+_under development_
+
+* Added XXE protection when parsing xCards ([Issue 55](https://github.com/mangstadt/ez-vcard/issues/55)).
+* Added `VCardWriter.setTargetApplication()` method for use when a specific vCard consumer requires special processing.  This method replaced the `VCardWriter.setOutlookCompatibility()` method.
+* Changed all 2.1 `ENCODING` parameter values to be in upper-case instead of lower-case.  This make them a little bit more spec-compliant because the 2.1 specification does not say anything about these parameter values being case-insensitive. This also resolve a compatibility issue with the Windows 10 Contacts app ([Issue 56](https://github.com/mangstadt/ez-vcard/issues/56))
+* Changed the way trailing semicolons on structured values are handled.  They are now trimmed by default in vCard versions 2.1 and 3.0.  For example, instead of writing `N:Family;;;;`, it will now write `N:Family`. This setting can be changed by calling `VCardWriter.setIncludeTrailingSemicolons()` ([Issue 57](https://github.com/mangstadt/ez-vcard/issues/57)).
+
+
 # 0.9.10
 _May 17, 2016_
 
