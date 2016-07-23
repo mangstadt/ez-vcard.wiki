@@ -80,7 +80,7 @@ vcard.setGender(Gender.male());
 
 TelUri uri = new TelUri.Builder("+1-800-555-1234").extension("123").build();
 Telephone tel = new Telephone(uri);
-tel.addType(TelephoneType.TEXT);
+tel.getTypes().add(TelephoneType.TEXT);
 vcard.addTelephoneNumber(tel);
 
 ValidationWarnings warnings = vcard.validate(VCardVersion.V2_1);
