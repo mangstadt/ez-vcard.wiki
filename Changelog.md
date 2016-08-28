@@ -1,5 +1,5 @@
-# 0.9.11-SNAPSHOT
-_under development_
+# 0.9.11
+_August 28, 2016_
 
 * Added XXE protection when parsing xCards ([Issue 55](https://github.com/mangstadt/ez-vcard/issues/55)).
 * Added `VCardWriter.setTargetApplication()` method for use when a specific vCard consumer requires special processing.  This method replaced the `VCardWriter.setOutlookCompatibility()` method.
