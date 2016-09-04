@@ -1,4 +1,4 @@
-The page contains a listing of all the vCard properties ez-vcard supports, and also includes code samples.
+The page contains a listing of all the vCard properties ez-vcard supports, along with code samples.
 
 #ADR
 
@@ -666,7 +666,9 @@ if (kind.isIndividual()){
 ```
 
 #LABEL
-Defines the exact text to put on the mailing label when sending snail mail to the person. Note that instances of this class should NEVER be added to a vCard! Instead, use the `Address.setLabel()` method to assign a mailing label to an ADR property.
+Defines the exact text to put on the mailing label when sending snail mail to the person.
+
+Note that, when using ez-vcard, instances of this class should NOT be added to the `VCard` object. Instead, use the `Address.setLabel()` method to assign a mailing label to its corresponding [ADR](#adr) property.
 
 ![][y] **2.1** [vCard 2.1 p.12][2.1] |
 ![][y] **3.0** [RFC 2426 p.13](http://tools.ietf.org/html/rfc2426#page-13) |
@@ -674,11 +676,11 @@ Defines the exact text to put on the mailing label when sending snail mail to th
 
 **Java class:** [ezvcard.property.Label](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Label.html)
 
-`*`The label property is not supported in vCard version 4.0. Instead, labels are included as _parameters_ to their corresponding ADR properties. When marshalling a vCard, ez-vcard will use either the label property or the LABEL parameter, depending on the requested vCard version.
+`*` The label property is not supported in vCard version 4.0. Instead, labels are included as _parameters_ to their corresponding [ADR](#adr) properties. When marshalling a vCard, ez-vcard will use either the LABEL property or the LABEL parameter, depending on the target vCard version.
 
 **Orphaned labels**
 
-ez-vcard defines an "orphaned label" as a label property that could not be assigned to an address (a label is assigned to an address if its list of TYPE parameters is identical to the address's list of TYPE parameters). The `VCard.addOrphanedLabel()` method can be used to add such labels to a vCard, but its use is strongly discouraged. The `VCard.getOrphanedLabels()` method can be useful when parsing version 2.1 or 3.0 vCards in order to retrieve any label properties that the parser could not assign to an address.
+ez-vcard defines an "orphaned label" as a LABEL property that could not be assigned to an address (a LABEL is assigned to an address if its list of TYPE parameters is identical to the address's list of TYPE parameters). The `VCard.addOrphanedLabel()` method can be used to add such labels to a vCard, but its use is strongly discouraged. The `VCard.getOrphanedLabels()` method can be useful when parsing version 2.1 or 3.0 vCards in order to retrieve any label properties that the parser could not assign to an address.
 
 #LANG
 Defines a language that the person speaks.
@@ -755,7 +757,7 @@ vcard.setMailer("Thunderbird");
 ```
 
 #MEMBER
-Defines the members that make up the group. This property can only be used if the vCard's KIND property is set to "group".
+Defines the members that make up the group. This property can only be used if the vCard's [KIND](#kind) property is set to "group".
 
 ![][n] **2.1** |
 ![][n] **3.0** |
@@ -799,7 +801,7 @@ vcard.setStructuredName(n);
 ```
 
 #NAME
-Defines a textual representation of the SOURCE property.
+Defines a textual representation of the [SOURCE](#source) property.
 
 ![][n] **2.1** |
 ![][y] **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
@@ -852,7 +854,7 @@ Defines a list of organizations the person belongs to. The list is ordered. It b
 
 ```java
 VCard vcard = new VCard();
-vcard.setOrganization("Google", "GMail Team", "Spam Detection Team");
+vcard.setOrganization("Google", "Gmail Team", "Spam Detection Squad");
 ```
 
 #ORG-DIRECTORY
@@ -926,7 +928,7 @@ vcard.setProdId("ez-vcard 0.9.6");
 ```
 
 #PROFILE
-Simply identifies the vCard as a "vCard".
+Simply identifies the data as being vCard data.
 
 ![][n] **2.1** |
 ![][y] **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
@@ -999,7 +1001,7 @@ vcard.addRole("Project Leader");
 ```
 
 #SORT-STRING
-Defines a string that should be used when an application sorts this vCard in some way.
+Defines a string that should be used to sort the vCard.
 
 ![][n] **2.1** |
 ![][y] **3.0** [RFC 2426 p.22](http://tools.ietf.org/html/rfc2426#page-22) |
@@ -1007,7 +1009,7 @@ Defines a string that should be used when an application sorts this vCard in som
 
 **Java class:** [ezvcard.property.SortString](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/SortString.html)
 
-`*`The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the [StructuredName](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/StructuredName.html) and/or [Organization](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Organization.html) properties.
+`*` The SORT-STRING property is not supported in 4.0.  Instead, a SORT-AS parameter can be added to the [N](#n) and/or [ORG](#org) properties.
 
 ```java
 //3.0
@@ -1017,6 +1019,7 @@ StructuredName n = new StructuredName();
 n.setFamily("D'Armour");
 n.setGiven("Miles");
 vcard.setStructuredName(n);
+
 vcard.setSortString("Armour");
 ```
 
@@ -1073,7 +1076,7 @@ for (Sound sound : vcard.getSounds()){
 ```
 
 #SOURCE
-Defines a URL that can be used to retrieve the most up-to-date version of the vCard.
+Defines a URL that can be used to retrieve the latest version of the vCard.
 
 ![][n] **2.1** |
 ![][y] **3.0** [RFC 2426 p.5](http://tools.ietf.org/html/rfc2426#page-5) |
@@ -1127,7 +1130,7 @@ vcard.addTitle("Research Scientist");
 ```
 
 #TZ
-Defines the timezone that the person lives/works in.
+Defines the timezone that the person lives or works in.
 
 ![][y] **2.1** [vCard 2.1 p.16][2.1] |
 ![][y] **3.0** [RFC 2426 p.16](http://tools.ietf.org/html/rfc2426#page-16) |
