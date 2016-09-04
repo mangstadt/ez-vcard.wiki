@@ -186,7 +186,7 @@ Defines the location of the person's birth.
 
 ![][n] **2.1** |
 ![][n] **3.0** |
-![][y] **4.0** |
+![][n] **4.0** |
 [RFC 6474 p.2](http://tools.ietf.org/html/rfc6474#page-2)
 
 **Java class:** [ezvcard.property.Birthplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Birthplace.html)
@@ -323,7 +323,7 @@ Defines the person's time of death.
 
 ![][n] **2.1** |
 ![][n] **3.0** |
-![][y] **4.0** |
+![][n] **4.0** |
 [RFC 6474 p.4](http://tools.ietf.org/html/rfc6474#page-4)
 
 **Java class:** [ezvcard.property.Deathdate](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathdate.html)
@@ -376,7 +376,7 @@ Defines the location of the person's death.
 
 ![][n] **2.1** |
 ![][n] **3.0** |
-![][y] **4.0** |
+![][n] **4.0** |
 [RFC 6474 p.3](http://tools.ietf.org/html/rfc6474#page-3)
 
 **Java class:** [ezvcard.property.Deathplace](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Deathplace.html)
@@ -441,7 +441,7 @@ Defines a professional subject area that the person has knowledge of. For exampl
 
 ![][n] **2.1** |
 ![][n] **3.0** |
-![][y] **4.0** | 
+![][n] **4.0** | 
 [RFC 6715 p.3](http://tools.ietf.org/html/rfc6715#page-3)
 
 
@@ -533,7 +533,7 @@ Defines a recreational activity that the person actively engages in. For example
 
 ![][n] **2.1** |
 ![][n] **3.0** |
-![][y] **4.0** |
+![][n] **4.0** |
 [RFC 6715 p.4](http://tools.ietf.org/html/rfc6715#page-4)
 
 **Java class:** [ezvcard.property.Hobby](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Hobby.html)
@@ -550,9 +550,9 @@ vcard.addHobby(hobby);
 An instant message handle.  The handle is represented as a URI in the format `<IM-PROTOCOL>:<IM-HANDLE>`.  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
 ![][n] **2.1** |
-![][y] **3.0** |
+![][n] **3.0** |
 [RFC 4770](http://tools.ietf.org/html/rfc4770) |
-![][y] **4.0* [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
+![][y] **4.0** [RFC 6350 p.36](http://tools.ietf.org/html/rfc6350#page-36)
 
 **Java class:** [ezvcard.property.Impp](http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Impp.html)
 
