@@ -41,30 +41,33 @@ reader.getScribeIndex().register(new AddressScribe() {
 
 ### I want to create an hCard (HTML-encoded vCard), but want to customize the HTML that is generated.  Why can't I specify my own HTML template with the `HCardPage` class?
 
-hCards are very tightly intertwined with the HTML code of a webpage.  Due to this fact, it's difficult to develop a general purpose hCard "writer" that can be "plugged into" any given webpage.  The [`HCardPage`] class serves more as an *example* of what a vCard looks like when embedded in HTML than anything else.  But feel free to use [ez-vcard's hCard template file][template] as a starting point for learning how to embed a vCard in an HTML document.
+hCards are tightly intertwined with the HTML code of a webpage.  Due to this fact, it is difficult to develop a general purpose hCard "writer" that can be "plugged into" any given webpage.  ez-vcard's [`HCardPage`] class, which is used to generate hCards, serves more as an *example* of what a vCard looks like when embedded in HTML.
 
-At any rate, the [`HCardPage`] class is not much more than a wrapper around some [Freemarker] templating code.  You're not missing much.
+The [`HCardPage`] class itself is not much more than a wrapper around some [Freemarker templating code][template].  If you're interested in learning how to embed an hCard in your own website, feel free to use this template file as a starting point for learning about the hCard format.
 
-### How do I get the names and values of all the properties in a vCard? There's no `getName()` or `getValue()` method!
+### How do I get the names and values of all the properties in a `VCard` object? There's no `getName()` or `getValue()` method!
 
-ez-vcard considers property names to be part of the "serialization" part of the framework.  Therefore, they are *not* stored in the property class, but in the property's **scribe** class.
+ez-vcard considers property names to be part of the "serialization" part of the framework.  Therefore, they are not stored in the property class, but in a separate class that contains logic for serializing and deserializing the property.  ez-vcard calls this class the **scribe class**.
 
-Similarly, the way a property's value looks varies depending on the format a vCard is serialized to.  Many property classes lack a `getValue()` method because the unmarshalled value of property is not always a simple String.  For example, the ADR property value is composed of multiple components.  So, ez-vcard's [`Address`] class separates each component out into individual String fields.
+Similarly, the way a property's value looks varies depending on the version and format a vCard is serialized to.  Many property classes lack a `getValue()` method because the unmarshalled value of a property is not always a simple String.  For example, the value of the ADR property is composed of multiple components, so ez-vcard separates out each component into its own String field.
 
-The example below outputs the property names of all the properties in a vCard, along with their value serialized in version 3.0 of the plain-text format.
+To get the name and value of each property, you'll have to use of each property's scribe class.  The example below demonstrates how to do this.  It uses the `ScribeIndex` class to retrieve each property's scribe class, uses the scribe class to get the property's name and value, and then outputs the name and value to stdout.
+
+Note that a vCard version must be specified in order to generate the property value.  In this example, version 3.0 is used.  Also note that this example does not output property parameters.
 
 ```java
 VCard vcard = ...
 ScribeIndex index = new ScribeIndex();
-for (VCardProperty property : vcard){
+WriteContext context = new WriteContext(VCardVersion.V3_0, null, true);
+for (VCardProperty property : vcard) {
   VCardPropertyScribe scribe = index.getPropertyScribe(property);
   String name = scribe.getPropertyName();
-  String value = scribe.writeText(property, VCardVersion.V3_0);
+  String value = scribe.writeText(property, context);
   System.out.println(name + " = " + value);
 }
 ```
 
-P.S. Maybe you would be better off just calling `vcard.write(System.out)`...?
+If you are interested in doing this for debugging reasons, note that all of ez-vcard's property classes implement Java's `toString()` method, so you can simply pass a `VCard` instance to `System.out` to see its contents.
 
 ### Some of the characters in my vCard are not being read correctly by my email client.
 
@@ -83,27 +86,9 @@ Outputs:
 ```
 BEGIN:VCARD
 VERSION:3.0
-FN;ENCODING=quoted-printable;CHARSET=ISO-8859-1:Andr=E9 M=FCller
-PRODID:ez-vcard 0.9.8
+PRODID:ez-vcard 0.9.11
+FN;ENCODING=QUOTED-PRINTABLE;CHARSET=ISO-8859-1:Andr=E9 M=FCller
 END:VCARD
-```
-
-### How do you change the line folding settings?
-
-```java
-VCardWriter writer = new VCardWriter(...);
- 
-//disable line folding
-writer.getRawWriter().getFoldedLineWriter().setLineLength(null);
- 
-//change line length
-writer.getRawWriter().getFoldedLineWriter().setLineLength(50);
- 
-//change folded line indent string
-writer.getRawWriter().getFoldedLineWriter().setIndent("\t");
- 
-//change newline character
-writer.getRawWriter().getFoldedLineWriter().setNewline("*");
 ```
 
 [getStreetAddressFull]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddressFull()
