@@ -1,4 +1,4 @@
-# 0.10.0
+# 0.10.0-SNAPSHOT
 _under development_
 
 * Refactored plain-text serialization code to use the [vinnie] library.  This library provides generic read/write support for vCard and iCalendar file formats.  This causes the following changes in ez-vcard:
