@@ -1,3 +1,17 @@
+# 0.10.0
+_under development_
+
+* Refactored plain-text serialization code to use the [vinnie] library.  This library provides generic read/write support for vCard and iCalendar file formats.  This causes the following changes in ez-vcard:
+  * All parameters are now given names when writing a 2.1 vCard.  For example, instead of writing `ADR;HOME`, it now writes `ADR;TYPE=home`
+  * Escape sequences are no longer recognized in group names, property names, or parameter names (this was never intentional in the first place).  For example, previously, the newline escape sequence in the property name "HELLO\nWORLD" would have been replaced with a real newline sequence when parsed.
+  * The `\n` newline escape sequence is no longer recognized in parameter values (with the exception of LABEL parameters of ADR properties).  ez-vcard will no longer automatically encode newlines in parameter values when writing a vCard or decode them when parsing a vCard.  Consider enabling [circumflex accent encoding] if you want to insert an encoded newline into a parameter value.
+  * The `\"` escape sequence for inserting double quote characters in parameter values no longer works, as it was not spec-compliant.  Consider enabling [circumflex accent encoding] if you want to insert an encoded double quote into a parameter value.
+  * The individual items in structured property values (such as ADR) and list property values (such as CATEGORIES) are no longer trimmed when parsed.  For example, `CATEGORIES:one, two, three` now yields the list `["one", " two", " three"]` (notice the space character at the beginning of the last two strings).
+* When parsing a vCard and matching up LABEL properties with their associated ADR properties, the order of the TYPE parameters no longer matters.
+
+[circumflex accent encoding]: https://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardWriter.html#setCaretEncodingEnabled(boolean)
+[vinnie]: https://github.com/mangstadt/vinnie
+
 # 0.9.11
 _August 28, 2016_
 
