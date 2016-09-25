@@ -8,8 +8,10 @@ _under development_
   * The `\"` escape sequence for inserting double quote characters in parameter values no longer works, as it was not spec-compliant.  Consider enabling [circumflex accent encoding] if you want to insert an encoded double quote into a parameter value.
   * The individual items in structured property values (such as ADR) and list property values (such as CATEGORIES) are no longer trimmed when parsed.  For example, `CATEGORIES:one, two, three` now yields the list `["one", " two", " three"]` (notice the space character at the beginning of the last two strings).
 * When parsing a vCard and matching up LABEL properties with their associated ADR properties, the order of the TYPE parameters no longer matters.
+* Added the ability to specify your own hCard template (see [HCardPage]).
 
 [circumflex accent encoding]: https://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardWriter.html#setCaretEncodingEnabled(boolean)
+[HCardPage]: https://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardPage.html
 [vinnie]: https://github.com/mangstadt/vinnie
 
 # 0.9.11
