@@ -2,6 +2,10 @@ ez-vcard requires Java **1.5** or above (with some exceptions, see below).
 
 ez-vcard uses the following dependencies.  Many can be excluded, depending on the kind of vCard formats your application requires. 
 
+**[vinnie](https://github.com/mangstadt/vinnie)** *required*  
+Maven coordinates: `com.github.mangstadt:vinnie:1.0.1`  
+A lightweight library that reads and writes "vobject" data (vCard and iCalendar).
+
 **[jsoup](http://jsoup.org)** *optional*  
 Maven coordinates: `org.jsoup:jsoup:1.8.3`  
 HTML parser used for parsing hCards (HTML-encoded vCards).

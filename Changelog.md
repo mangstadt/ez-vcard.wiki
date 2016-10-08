@@ -1,5 +1,5 @@
-# 0.10.0-SNAPSHOT
-_under development_
+# 0.10.0
+_October 8, 2016_
 
 * Refactored plain-text serialization code to use the [vinnie] library.  This library provides generic read/write support for vCard and iCalendar file formats.  This causes the following changes in ez-vcard:
   * All parameters are now given names when writing a 2.1 vCard.  For example, instead of writing `ADR;HOME`, it now writes `ADR;TYPE=home`
