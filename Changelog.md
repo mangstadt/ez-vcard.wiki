@@ -1,3 +1,10 @@
+# 0.10.1-SNAPSHOT
+_under development_
+
+* Fixed a bug that prevented the [`Ezvcard`] class from writing vCards to a file.
+
+[`Ezvcard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/Ezvcard.html
+
 # 0.10.0
 _October 8, 2016_
 
