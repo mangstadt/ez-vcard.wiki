@@ -1,9 +1,19 @@
-# 0.10.1-SNAPSHOT
-_under development_
+# 0.10.1
+_December 31, 2016_
 
+* Fixed an issue regarding how characters are escaped in version 2.1 vCards ([Issue 67]).
 * Fixed a bug that prevented the [`Ezvcard`] class from writing vCards to a file.
+* Fixed a bug that prevented a vCard from being written if certain properties contained an invalid PREF parameter ([Issue 76]).
+* Improved performance of date parsing.
+* Added support for the following timestamp formats ([Issue 73]):
+  * Timestamps that lack a UTC offset (e.g. "20161231T131000").  These will be parsed under the local computer's default timezone.
+  * Timestamps that lack the minute component of the UTC offset (e.g. "20161231T131000-05").
+  * Timestamps that contain a fraction-of-a-second component (e.g. "20161231T131000.1548").
 
 [`Ezvcard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/Ezvcard.html
+[Issue 67]: https://github.com/mangstadt/ez-vcard/issues/67
+[Issue 73]: https://github.com/mangstadt/ez-vcard/issues/73
+[Issue 76]: https://github.com/mangstadt/ez-vcard/issues/76
 
 # 0.10.0
 _October 8, 2016_
