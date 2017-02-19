@@ -1,5 +1,6 @@
 | Version | Release Date | Downloads |
 | ------- | ------------ | --------- |
+| *0.10.2* | _2017-02-19_ | [JAR][0.10.2-jar] &bull; [JAR with Deps][0.10.2-deps] &bull; [Source][0.10.2-src] &bull; Javadocs ([JAR][0.10.2-javadocs-jar] \| [HTML][0.10.2-javadocs]) |
 | *0.10.1* | _2016-12-31_ | [JAR][0.10.1-jar] &bull; [JAR with Deps][0.10.1-deps] &bull; [Source][0.10.1-src] &bull; Javadocs ([JAR][0.10.1-javadocs-jar] \| [HTML][0.10.1-javadocs]) |
 | *0.10.0* | _2016-10-08_ | [JAR][0.10.0-jar] &bull; [JAR with Deps][0.10.0-deps] &bull; [Source][0.10.0-src] &bull; Javadocs ([JAR][0.10.0-javadocs-jar] \| [HTML][0.10.0-javadocs]) |
 | *0.9.11* | _2016-08-28_ | [JAR][0.9.11-jar] &bull; [JAR with Deps][0.9.11-deps] &bull; [Source][0.9.11-src] &bull; Javadocs ([JAR][0.9.11-javadocs-jar] \| [HTML][0.9.11-javadocs]) |
@@ -42,6 +43,12 @@
    <version>...</version>
 </dependency>
 ```
+
+[0.10.2-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.10.2/ez-vcard-0.10.2.jar
+[0.10.2-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.10.2/ez-vcard-0.10.2-with-deps.zip
+[0.10.2-src]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.10.2/ez-vcard-0.10.2-sources.jar)
+[0.10.2-javadocs-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.10.2/ez-vcard-0.10.2-javadoc.jar
+[0.10.2-javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/0.10.2/index.html
 
 [0.10.1-jar]: http://search.maven.org/remotecontent?filepath=com/googlecode/ez-vcard/ez-vcard/0.10.1/ez-vcard-0.10.1.jar
 [0.10.1-deps]: http://mangstadt.github.io/ez-vcard/downloads/0.10.1/ez-vcard-0.10.1-with-deps.zip

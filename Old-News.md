@@ -1,3 +1,7 @@
+**February 19, 2017**
+
+[[Version 0.10.2|Downloads]] released.  This release adds a number of improvements and bug fixes.  Please see the [[Changelog]] for details.
+
 **December 31, 2016**
 
 [[Version 0.10.1|Downloads]] released.  This release adds a number of improvements and bug fixes.  Please see the [[Changelog]] for details.

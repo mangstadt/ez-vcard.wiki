@@ -1,5 +1,5 @@
-# 0.10.2-SNAPSHOT
-_under development_
+# 0.10.2
+_February 19, 2017_
 
 * Fixed an issue regarding how commas are escaped in version 2.1 vCards ([Issue 67]).
 * Parse warnings are now represented by the `ParseWarning` class, instead of a String.  This gives you access to more information about the warning, such as the warning code and line number. 
