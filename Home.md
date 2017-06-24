@@ -1,4 +1,4 @@
-#ez-vcard wiki
+# ez-vcard wiki
 
 Welcome to the ez-vcard wiki.  This is where all of ez-vard's documentation goes.
 

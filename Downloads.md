@@ -34,7 +34,7 @@
 | *0.1.1* | _2012-07-28_ | [JAR][0.1.1-jar] &bull; [JAR with Deps][0.1.1-deps] &bull; [Source][0.1.1-src] &bull; Javadocs ([JAR][0.1.1-javadocs-jar]) |
 | *0.1.0* | _2012-07-23_ | [JAR][0.1.0-jar] &bull; [JAR with Deps][0.1.0-deps] &bull; [Source][0.1.0-src] &bull; Javadocs ([JAR][0.1.0-javadocs-jar]) |
 
-#Maven
+# Maven
 
 ```xml
 <dependency>

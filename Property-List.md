@@ -1,6 +1,6 @@
 The page contains a listing of all the vCard properties ez-vcard supports, along with code samples.
 
-#ADR
+# ADR
 
 Defines a mailing address.
 
@@ -36,7 +36,7 @@ for (Address adr : vcard.getAddresses()){
 }
 ```
 
-#AGENT
+# AGENT
 Contains the contact information of someone who acts on behalf of the person defined in the vCard.
 
 ![][y] **2.1** [vCard 2.1 p.18][2.1] |
@@ -76,7 +76,7 @@ if (agentVCard != null){
 }
 ```
 
-#ANNIVERSARY
+# ANNIVERSARY
 Defines the person's anniversary.
 
 ![][n] **2.1** |
@@ -129,7 +129,7 @@ if (text != null){
 }
 ```
 
-#BDAY
+# BDAY
 Defines the person's birthday.
 
 ![][y] **2.1** [vCard 2.1 p.11][2.1] |
@@ -181,7 +181,7 @@ if (text != null){
 }
 ```
 
-#BIRTHPLACE
+# BIRTHPLACE
 Defines the location of the person's birth.
 
 ![][n] **2.1** |
@@ -229,7 +229,7 @@ if (uri != null){
 }
 ```
 
-#CALADRURI
+# CALADRURI
 Defines a URL to use for sending a scheduling request to the person's calendar.
 
 ![][n] **2.1** |
@@ -243,7 +243,7 @@ VCard vcard = new VCard();
 vcard.addCalendarRequestUri("mailto:janedoe@ibm.com");
 ```
 
-#CALURI
+# CALURI
 Defines a URL that points to the person's calendar.
 
 ![][n] **2.1** |
@@ -257,7 +257,7 @@ VCard vcard = new VCard();
 vcard.addCalendarUri("http://www.ibm.com/janedoe/calendar");
 ```
 
-#CATEGORIES
+# CATEGORIES
 Defines a list of keywords that can be used to describe the person.
 
 ![][n] **2.1** |
@@ -271,7 +271,7 @@ VCard vcard = new VCard();
 vcard.setCategories("Developer", "Java coder", "Ladies' man");
 ```
 
-#CLASS
+# CLASS
 Describes the sensitivity of the information in the vCard.
 
 ![][n] **2.1** |
@@ -286,7 +286,7 @@ VCard vcard = new VCard();
 vcard.setClassification("PUBLIC");
 ```
 
-#CLIENTPIDMAP
+# CLIENTPIDMAP
 Maps a globally-unique URI to a PID parameter value.  The PID parameter can be set on any property where multiple instances are allowed (such as EMAIL or ADR, but not N because only 1 instance of N is allowed).  It allows an individual property instance to be uniquely identifiable.
 
 The CLIENTPIDMAP property and the PID parameter are used during the synchronization (merging) process of two versions of the same vCard.  For example, if the user has a copy of her vCard on her desktop computer and her smart phone, and she makes different modifications to each copy, then the two copies could be synchronized in order to merge all the changes into a single, new vCard.
@@ -318,7 +318,7 @@ clientpidmap = ClientPidMap.random(2);
 vcard.addClientPidMap(clientpidmap);
 ```
 
-#DEATHDATE
+# DEATHDATE
 Defines the person's time of death.
 
 ![][n] **2.1** |
@@ -371,7 +371,7 @@ if (text != null){
 }
 ```
 
-#DEATHPLACE
+# DEATHPLACE
 Defines the location of the person's death.
 
 ![][n] **2.1** |
@@ -419,7 +419,7 @@ if (uri != null){
 }
 ```
 
-#EMAIL
+# EMAIL
 Defines an email address associated with the person.
 
 ![][y] **2.1** [vCard 2.1 p.15][2.1] |
@@ -436,7 +436,7 @@ Email workEmail = vcard.addEmail("jdoe@company.com", EmailType.WORK);
 workEmail.setPref(1); //the most preferred email
 ```
 
-#EXPERTISE
+# EXPERTISE
 Defines a professional subject area that the person has knowledge of. For example, if the person is a software engineer, he or she might list technologies such as "Java", "Web services", and "Agile development practices".
 
 ![][n] **2.1** |
@@ -455,7 +455,7 @@ expertise.setLevel(ExpertiseLevel.EXPERT);
 vcard.addExpertise(expertise);
 ```
 
-#FBURL
+# FBURL
 Defines a URL that shows when the person is free/busy on their calendar.
 
 ![][n] **2.1** |
@@ -469,7 +469,7 @@ VCard vcard = new VCard();
 vcard.addFbUrl("http://www.example.com/freebusy/janedoe");
 ```
 
-#FN
+# FN
 Defines the person's full name in a human-readable format.
 
 ![][y] **2.1** [vCard 2.1 p.9][2.1] |
@@ -483,7 +483,7 @@ VCard vcard = new VCard();
 vcard.setFormattedName("Dr. Gregory House M.D.");
 ```
 
-#GENDER
+# GENDER
 Defines the person's sex.
 
 ![][n] **2.1** |
@@ -509,7 +509,7 @@ if (gender.isMale()){
 //etc
 ```
 
-#GEO
+# GEO
 A set of latitude/longitude coordinates. There is no rule for what these coordinates must represent, but the meaning could vary depending on the value of the vCard KIND property.
  
 * "individual": the location of the person's home or workplace.
@@ -528,7 +528,7 @@ VCard vcard = new VCard();
 vcard.setGeo(40.7127, -74.0059);
 ```
 
-#HOBBY
+# HOBBY
 Defines a recreational activity that the person actively engages in. For example, if a person has a hobby of "hockey", it would mean that he likes to play hockey. Someone who just likes to <i>watch</i> hockey would list hockey as an INTEREST instead.
 
 ![][n] **2.1** |
@@ -546,7 +546,7 @@ hobby.setLevel(HobbyLevel.LOW);
 vcard.addHobby(hobby);
 ```
 
-#IMPP
+# IMPP
 An instant message handle.  The handle is represented as a URI in the format `<IM-PROTOCOL>:<IM-HANDLE>`.  For example, someone with a Yahoo! Messenger handle of `johndoe@yahoo.com` would have an IMPP vCard property value of `ymsgr:johndoe@yahoo.com`.
 
 ![][n] **2.1** |
@@ -568,7 +568,7 @@ impp = Impp.msn("janedoe@msn.com");
 vcard.addImpp(impp);
 ```
 
-#INTEREST
+# INTEREST
 Defines a recreational activity that the person is interested in. For example, if a person has an interest in "hockey", it would mean that he likes to watch hockey games. Someone who likes to actually <i>play</i> hockey would list hockey as a HOBBY instead.
 
 ![][n] **2.1** |
@@ -586,7 +586,7 @@ interest.setLevel(InterestLevel.HIGH);
 vcard.addInterest(interest);
 ```
 
-#KEY
+# KEY
 Defines a public encryption key.
 
 ![][y] **2.1** [vCard 2.1 p.22][2.1] |
@@ -638,7 +638,7 @@ for (Key key : vcard.getKeys()){
 }
 ```
 
-#KIND
+# KIND
 Defines the type of entity that this vCard represents, such as an individual or an organization.
 
 ![][n] **2.1** |
@@ -665,7 +665,7 @@ if (kind.isIndividual()){
 //etc
 ```
 
-#LABEL
+# LABEL
 Defines the exact text to put on the mailing label when sending snail mail to the person.
 
 Note that, when using ez-vcard, instances of this class should NOT be added to the `VCard` object. Instead, use the `Address.setLabel()` method to assign a mailing label to its corresponding [ADR](#adr) property.
@@ -682,7 +682,7 @@ Note that, when using ez-vcard, instances of this class should NOT be added to t
 
 ez-vcard defines an "orphaned label" as a LABEL property that could not be assigned to an address (a LABEL is assigned to an address if its list of TYPE parameters is identical to the address's list of TYPE parameters). The `VCard.addOrphanedLabel()` method can be used to add such labels to a vCard, but its use is strongly discouraged. The `VCard.getOrphanedLabels()` method can be useful when parsing version 2.1 or 3.0 vCards in order to retrieve any label properties that the parser could not assign to an address.
 
-#LANG
+# LANG
 Defines a language that the person speaks.
 
 ![][n] **2.1** |
@@ -701,7 +701,7 @@ lang = vcard.addLanguage("fr");
 lang.setPref(2); //second-most preferred
 ```
 
-#LOGO
+# LOGO
 Defines a company logo.
 
 ![][y] **2.1** [vCard 2.1 p.17][2.1] |
@@ -742,7 +742,7 @@ for (Logo logo : vcard.getLogos()){
 }
 ```
 
-#MAILER
+# MAILER
 Defines the email client that the person uses.
 
 ![][y] **2.1** [vCard 2.1 p.15][2.1] |
@@ -756,7 +756,7 @@ VCard vcard = new VCard();
 vcard.setMailer("Thunderbird");
 ```
 
-#MEMBER
+# MEMBER
 Defines the members that make up the group. This property can only be used if the vCard's [KIND](#kind) property is set to "group".
 
 ![][n] **2.1** |
@@ -780,7 +780,7 @@ member = new Member("urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af");
 vcard.addMember(member);
 ```
   
-#N
+# N
 Defines the individual components of the person's name.
 
 ![][y] **2.1** [vCard 2.1 p.9][2.1] |
@@ -800,7 +800,7 @@ n.getSuffixes().add("MD");
 vcard.setStructuredName(n);
 ```
 
-#NAME
+# NAME
 Defines a textual representation of the [SOURCE](#source) property.
 
 ![][n] **2.1** |
@@ -814,7 +814,7 @@ VCard vcard = new VCard();
 vcard.setSourceDisplayText("My vCard");
 ```
 
-#NICKNAME
+# NICKNAME
 Defines the person's nicknames.
 
 ![][n] **2.1** |
@@ -828,7 +828,7 @@ VCard vcard = new VCard();
 vcard.setNickname("Rick", "Ricky", "Bobby");
 ```
 
-#NOTE
+# NOTE
 Defines a free-form text field that contains miscellaneous information.
 
 ![][y] **2.1** [vCard 2.1 p.19][2.1] |
@@ -843,7 +843,7 @@ Note note = vcard.addNote("This is a\nmiscellaneous comment."); //can contain ne
 note.setLanguage("en-us");
 ```
 
-#ORG
+# ORG
 Defines a list of organizations the person belongs to. The list is ordered. It begins with the broadest organization and ends with the most specific.
 
 ![][y] **2.1** [vCard 2.1 p.19][2.1] |
@@ -857,7 +857,7 @@ VCard vcard = new VCard();
 vcard.setOrganization("Google", "Gmail Team", "Spam Detection Squad");
 ```
 
-#ORG-DIRECTORY
+# ORG-DIRECTORY
 Defines a URI that can be used to retrieve information about the person's co-workers.
 
 ![][n] **2.1** |
@@ -872,7 +872,7 @@ VCard vcard = new VCard();
 vcard.addOrgDirectory("http://www.company.com/staff");
 ```
 
-#PHOTO
+# PHOTO
 Defines a photo, such as the person's portrait.
 
 ![][y] **2.1** [vCard 2.1 p.10][2.1] |
@@ -913,7 +913,7 @@ for (Photo photo : vcard.getPhotos()){
 }
 ```
 
-#PRODID
+# PRODID
 Identifies the software application that created the vCard.
 
 ![][n] **2.1** |
@@ -927,7 +927,7 @@ VCard vcard = new VCard();
 vcard.setProdId("ez-vcard 0.9.6");
 ```
 
-#PROFILE
+# PROFILE
 Simply identifies the data as being vCard data.
 
 ![][n] **2.1** |
@@ -942,7 +942,7 @@ Profile profile = new Profile();
 vcard.setProfile(profile);
 ```
 
-#RELATED
+# RELATED
 Defines someone that the person is related to.
 
 ![][n] **2.1** |
@@ -972,7 +972,7 @@ related.getTypes().add(RelatedType.SIBLING);
 vcard.addRelated(related);
 ```
 
-#REV
+# REV
 Defines the date that the vCard was last modified by its owner.
 
 ![][y] **2.1** [vCard 2.1 p.19][2.1] |
@@ -986,7 +986,7 @@ VCard vcard = new VCard();
 vcard.setRevision(new Date());
 ```
 
-#ROLE
+# ROLE
 Defines the function that the person plays within his or her organization.
 
 ![][y] **2.1** [vCard 2.1 p.17][2.1] |
@@ -1000,7 +1000,7 @@ VCard vcard = new VCard();
 vcard.addRole("Project Leader");
 ```
 
-#SORT-STRING
+# SORT-STRING
 Defines a string that should be used to sort the vCard.
 
 ![][n] **2.1** |
@@ -1034,7 +1034,7 @@ n.setSortAs("Armour");
 vcard.setStructuredName(n);
 ```
 
-#SOUND
+# SOUND
 Defines a sound, such as the correct pronunciation of the person's name.
 
 ![][y] **2.1** [vCard 2.1 p.20][2.1] |
@@ -1075,7 +1075,7 @@ for (Sound sound : vcard.getSounds()){
 }
 ```
 
-#SOURCE
+# SOURCE
 Defines a URL that can be used to retrieve the latest version of the vCard.
 
 ![][n] **2.1** |
@@ -1089,7 +1089,7 @@ VCard vcard = new VCard();
 vcard.addSource("http://www.company.com/employees/doe_john.vcf");
 ```
 
-#TEL
+# TEL
 Defines a telephone number.
 
 ![][y] **2.1** [vCard 2.1 p.13][2.1] |
@@ -1115,7 +1115,7 @@ tel.setPref(1); //the most preferred
 vcard.addTelephoneNumber(tel);
 ```
 
-#TITLE
+# TITLE
 Defines the person's title in his or her organization.
 
 ![][y] **2.1** [vCard 2.1 p.17][2.1] |
@@ -1129,7 +1129,7 @@ VCard vcard = new VCard();
 vcard.addTitle("Research Scientist");
 ```
 
-#TZ
+# TZ
 Defines the timezone that the person lives or works in.
 
 ![][y] **2.1** [vCard 2.1 p.16][2.1] |
@@ -1150,7 +1150,7 @@ tz = new Timezone(javaTz);
 vcard.addTimezone(tz);
 ```
 
-#UID
+# UID
 Defines a globally unique identifier for this vCard.
 
 ![][y] **2.1** [vCard 2.1 p.21][2.1] |
@@ -1168,7 +1168,7 @@ Uid uid = Uid.random();
 vcard.setUid(uid);
 ```
 
-#URL
+# URL
 Defines a URL that points to the person's homepage or business website.
 
 ![][y] **2.1** [vCard 2.1 p.21][2.1] |
@@ -1182,7 +1182,7 @@ VCard vcard = new VCard();
 vcard.addUrl("http://www.company.com");
 ```
 
-#XML
+# XML
 Contains an XML element that was not recognized when parsing an xCard (XML-formatted vCard).
 
 ![][n] **2.1** |

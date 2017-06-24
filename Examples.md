@@ -1,6 +1,6 @@
-#1 Reading
+# 1 Reading
 
-##Example 1.1: Reading from a plain-text vCard
+## Example 1.1: Reading from a plain-text vCard
 
 ```java
 String text =
@@ -15,7 +15,7 @@ VCard vcard = Ezvcard.parse(text).first();
 
 _See the [[Plain text]] page for more info._
 
-##Example 1.2: Reading from an XML document (xCard)
+## Example 1.2: Reading from an XML document (xCard)
 
 ```java
 String xml =
@@ -36,7 +36,7 @@ VCard vcard = Ezvcard.parseXml(xml).first();
 
 _See the [[xCard]] page for more info._
 
-##Example 1.3: Reading from an HTML document (hCard)
+## Example 1.3: Reading from an HTML document (hCard)
 
 ```java
 String html =
@@ -60,7 +60,7 @@ VCard vcard = Ezvcard.parseHtml(html).first();
 
 _See the [[hCard]] page for more info._
 
-##Example 1.4: Reading from a JSON string (jCard)
+## Example 1.4: Reading from a JSON string (jCard)
 
 ```java
 String json =
@@ -77,23 +77,23 @@ VCard vcard = Ezvcard.parseJson(json).first();
 
 _See the [[jCard]] page for more info._
 
-##Example 1.5: Reading from a file
+## Example 1.5: Reading from a file
 
 ```java
 File file = new File("vcard.vcf");
 VCard vcard = Ezvcard.parse(file).first();
 ```
 
-##Example 1.6: Reading multiple vCards from the same file
+## Example 1.6: Reading multiple vCards from the same file
 
 ```java
 File file = new File("vcards.vcf");
 List<VCard> vcards = Ezvcard.parse(reader).all();
 ```
 
-#2 Writing
+# 2 Writing
 
-##Example 2.1: Writing a plain-text vCard
+## Example 2.1: Writing a plain-text vCard
 
 ```java
 VCard vcard = new VCard();
@@ -112,7 +112,7 @@ String text = Ezvcard.write(vcard).version(VCardVersion.V3_0).go();
 
 _See the [[Plain text]] page for more info._
 
-##Example 2.2: Writing to an XML document (xCard)
+## Example 2.2: Writing to an XML document (xCard)
 
 ```java
 VCard vcard = ...
@@ -121,7 +121,7 @@ String xml = Ezvcard.writeXml(vcard).go();
 
 _See the [[xCard]] page for more info._
 
-##Example 2.3: Writing to an HTML document (hCard)
+## Example 2.3: Writing to an HTML document (hCard)
 
 ```java
 VCard vcard = ...
@@ -130,7 +130,7 @@ String html = Ezvcard.writeHtml(vcard).go();
 
 _See the [[hCard]] page for more info._
 
-##Example 2.4: Writing to a JSON string (jCard)
+## Example 2.4: Writing to a JSON string (jCard)
 
 ```java
 VCard vcard = ...
@@ -139,7 +139,7 @@ String json = Ezvcard.writeJson(vcard).go();
 
 _See the [[jCard]] page for more info._
 
-##Example 2.5: Writing to a file
+## Example 2.5: Writing to a file
 
 ```java
 VCard vcard = ...
@@ -147,7 +147,7 @@ File file = new File("vcard.vcf");
 Ezvcard.write(vcard).go(file);
 ```
 
-##Example 2.6: Writing multiple vCards to the same file
+## Example 2.6: Writing multiple vCards to the same file
 
 ```java
 Collection<VCard> vcards = ...
@@ -155,9 +155,9 @@ File file = new File("vcards.vcf");
 Ezvcard.write(vcards).go(file);
 ```
 
-#3 Extended (non-standard) data
+# 3 Extended (non-standard) data
 
-##Example 3.1: Getting an extended  property
+## Example 3.1: Getting an extended  property
 
 ```java
 VCard vcard = ...
@@ -165,14 +165,14 @@ RawProperty manager = vcard.getExtendedProperty("X-MS-MANAGER");
 System.out.println(manager.getValue());
 ```
 
-##Example 3.2: Setting an extended property
+## Example 3.2: Setting an extended property
 
 ```java
 VCard vcard = ...
 vcard.setExtendedProperty("X-MS-MANAGER", "Michael Scott");
 ```
 
-##Example 3.3: Getting an extended parameter 
+## Example 3.3: Getting an extended parameter 
 
 ```java
 VCard vcard = ...
@@ -180,16 +180,16 @@ Geo geo = vcard.getGeo();
 String vacation = geo.getParameter("X-VACATION");
 ```
 
-##Example 3.4: Setting an extended parameter
+## Example 3.4: Setting an extended parameter
 
 ```java
 Geo geo = new Geo(21.306944,-157.858333);
 geo.setParameter("X-VACATION", "true");
 ```
 
-#4 Misc
+# 4 Misc
 
-##Example 4.1: Converting a vCard from one version to another
+## Example 4.1: Converting a vCard from one version to another
 
 ```java
 File fromFile = new File("vcard-2.1.vcf");
@@ -199,7 +199,7 @@ VCard vcard = Ezvcard.parse(fromFile).first();
 Ezvcard.write(vcard).version(VCardVersion.V4_0).go(toFile);
 ```
 
-##Example 4.2: Creating alternative representations (ALTID parameter)
+## Example 4.2: Creating alternative representations (ALTID parameter)
 
 Properties that support alternative representations have special methods in the `VCard` class that allow you to add groups of alternative representation property instances.  These methods end in "Alt" and accept a collection of property objects.  An appropriate `ALTID` parameter value is automatically generated and assigned to the properties.
 
@@ -218,7 +218,7 @@ note3.setLanguage("de");
 vcard.addNoteAlt(note1, note2, note3);
 ```
 
-##Example 4.3: Creating a vCard
+## Example 4.3: Creating a vCard
 
 The code below generates a complete vCard, encoding it in plain text, XML, HTML, and JSON formats.
 
@@ -341,7 +341,7 @@ public class JohnDoeVCard {
 }
 ```
 
-##Example 4.4: Validating a VCard object
+## Example 4.4: Validating a VCard object
 
 ```java
 VCard vcard = new VCard();
