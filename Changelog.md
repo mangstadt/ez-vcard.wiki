@@ -1,3 +1,9 @@
+# 0.10.3
+_August 12, 2017_
+
+* Folded property values encoded in quoted-printable are no longer indented (see [this](https://github.com/mangstadt/vinnie/issues/1) and [this](https://github.com/mangstadt/ez-vcard/issues/80) issue).
+* Added `foldLines()` method to `Ezvcard` chaining API.
+
 # 0.10.2
 _February 19, 2017_
 
