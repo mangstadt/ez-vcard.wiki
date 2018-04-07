@@ -1,3 +1,11 @@
+# 0.10.4
+_April 7, 2018_
+
+* Fixed issue where the `all()` method in the chaining parser API was not considering custom scripts ([Issue 81]).
+* Updated vinnie dependency to support OSGi.
+
+[Issue 81]: https://github.com/mangstadt/ez-vcard/issues/81
+
 # 0.10.3
 _August 12, 2017_
 
@@ -133,7 +141,7 @@ _July 26, 2014_
 
  * Fixed a bug where not all newline sequences were being written as `<br />` in hCards (credit: aliteralmind).
  * Fixed a bug where XCardWriter was incorrectly encoding "\r" characters in Windows newline sequences (credit: aliteralmind).
- * Date property values are now encoded correctly in version 3.0 vCards (credit: 沈健).  Before, they were encoded in "basic" format (e.g. "20140726").  Now, they are encoded in "extended" format (e.g. "2014-07-26").
+ * Date property values are now encoded correctly in version 3.0 vCards (credit: æ²ˆå�¥).  Before, they were encoded in "basic" format (e.g. "20140726").  Now, they are encoded in "extended" format (e.g. "2014-07-26").
 
 # 0.9.4 
 _May 31, 2014_

@@ -1,3 +1,7 @@
+**April 7, 2018**
+
+[[Version 0.10.4|Downloads]] released.  This release adds a few improvements and bug fixes.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.
+
 **August 12, 2017**
 
 [[Version 0.10.3|Downloads]] released.  This release adds a few improvements and bug fixes.  Please see the [[Changelog]] for details.
