@@ -143,9 +143,9 @@ If your application does not require jCard functionality, you can exclude the "j
 [RFC 7095]: http://tools.ietf.org/html/rfc7095
 [`JCardReader`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardReader.html
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
-[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#readNext()
-[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings()
-[reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html#close()
+[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#readNext--
+[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings--
+[reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardReader.html#close--
 [`JCardWriter`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/json/JCardWriter.html
-[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write(ezvcard.VCard)
-[writer-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardWriter.html#close()
+[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write-ezvcard.VCard-
+[writer-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/json/JCardWriter.html#close--

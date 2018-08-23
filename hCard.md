@@ -178,10 +178,10 @@ If your application does not require the use of the [`HCardPage`] class, you can
 [hCard]: http://microformats.org/wiki/hcard
 [`HCardParser`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardParser.html
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
-[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardParser.html#readNext()
-[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings()
+[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardParser.html#readNext--
+[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings--
 [Javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
 [`HCardPage`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
 [template]: https://github.com/mangstadt/ez-vcard/blob/master/src/main/resources/ezvcard/io/html/hcard-template.html
-[`add()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardPage.html#add(ezvcard.VCard)
-[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardPage.html#write()
+[`add()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardPage.html#add-ezvcard.VCard-
+[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/html/HCardPage.html#write--

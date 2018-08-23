@@ -142,8 +142,8 @@ All vCard versions have similar, but not identical, syntax.  The table below des
 | Characters permitted in groups, property names, and parameter names | Any printable, 7-bit ASCII character except: `[]=:.,;` | `-`, `0-9`, `A-Z`, `a-z` |
 | Characters permitted in parameter values | Any printable, 7-bit ASCII character except: `[]=:.,` | Any printable character except: `"`. |
 
-[getLabel]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getLabel()
-[setLabel]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#setLabel(java.lang.String)
-[getOrphanedLabels]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getOrphanedLabels()
-[addNoteAlt]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addNoteAlt(ezvcard.property.Note...)
+[getLabel]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getLabel--
+[setLabel]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#setLabel-java.lang.String-
+[getOrphanedLabels]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getOrphanedLabels--
+[addNoteAlt]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addNoteAlt-ezvcard.property.Note...-
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html

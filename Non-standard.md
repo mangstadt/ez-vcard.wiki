@@ -55,10 +55,10 @@ FormattedName fn = new FormattedName("John Doe");
 fn.addParameter("X-GENDER", "male");
 ```
 
-[getExtendedProperties]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperties(java.lang.String)
+[getExtendedProperties]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperties-java.lang.String-
 [`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
-[getParameter]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#getParameter(java.lang.String)
-[getParameters]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#getParameters(java.lang.String)
+[getParameter]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#getParameter-java.lang.String-
+[getParameters]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#getParameters-java.lang.String-
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
-[addExtendedProperty]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addExtendedProperty(java.lang.String,%20java.lang.String)
-[addParameter]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#addParameter(java.lang.String,%20java.lang.String)
+[addExtendedProperty]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#addExtendedProperty-java.lang.String-java.lang.String-
+[addParameter]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/VCardProperty.html#addParameter-java.lang.String-java.lang.String-

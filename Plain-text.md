@@ -116,11 +116,11 @@ try {
 [2.1]: https://www.imc.org/pdi/pdiproddev.html
 [`VCardReader`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardReader.html
 [`VCard`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCard.html
-[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#readNext()
-[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings()
-[reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#close()
+[`readNext()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#readNext--
+[`getWarnings()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings--
+[reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardReader.html#close--
 [`VCardWriter`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/text/VCardWriter.html
 [`VCardVersion`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/VCardVersion.html
-[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write(ezvcard.VCard)
-[writer-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardWriter.html#close()
+[`write()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamWriter.html#write-ezvcard.VCard-
+[writer-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/text/VCardWriter.html#close--
 [Javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
