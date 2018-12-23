@@ -1,5 +1,13 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.10.5
+_December 23, 2018_
+
+* Fixed issue where the values of plaintext KEY properties were not written ([Issue 91]).
+* Updated dependency libraries to latest versions.
+
+[Issue 91]: https://github.com/mangstadt/ez-vcard/issues/91
+
 # 0.10.4
 _April 7, 2018_
 
