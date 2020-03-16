@@ -1,5 +1,16 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.10.6
+_March 16, 2020_
+
+* URIs can now be used as KEY property values ([Issue 100]).
+* Relaxed date parsing: Dates with single digit month and/or date components can now be parsed, provided they are in extended format (e.g. 2020-1-3). Before this change, such a date would fail to parse, causing the property to be parsed as a `RawProperty` object ([Issue 102]).
+* Updated dependency libraries to latest versions.
+
+[Issue 100]: https://github.com/mangstadt/ez-vcard/issues/100
+[`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
+[Issue 102]: https://github.com/mangstadt/ez-vcard/issues/102
+
 # 0.10.5
 _December 23, 2018_
 

@@ -1,3 +1,7 @@
+**March 16, 2020**
+
+[Version 0.10.6](https://github.com/mangstadt/ez-vcard/wiki/Downloads) released.  This release adds a couple small improvements and updates ez-vcard's dependencies.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.
+
 **December 23, 2018**
 
 [[Version 0.10.5|Downloads]] released.  This release adds a bug fix and updates ez-vcard's dependencies.  Please see the [[Changelog]] for details.
