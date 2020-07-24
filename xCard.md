@@ -216,7 +216,7 @@ document.write(file, 2);
 [reader-close]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardReader.html#close--
 [Javadocs]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html
 [`XCardDocument`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/xml/XCardDocument.html
-[Document]: http://docs.oracle.com/javase/1.5.0/docs/api/index.html?org/w3c/dom/Document.html
+[Document]: http://docs.oracle.com/javase/6/docs/api/index.html?org/w3c/dom/Document.html
 [`getVCards()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getVCards--
 [`getDocument()`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardDocument.html#getDocument--
 [`Xml`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Xml.html

@@ -426,7 +426,7 @@ vcw.close();
 [`RawProperty`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/RawProperty.html
 [getExtendedProperty]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/VCard.html#getExtendedProperty-java.lang.String-
 [getWarnings]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/StreamReader.html#getWarnings--
-[Element]: http://docs.oracle.com/javase/1.5.0/docs/api/index.html?org/w3c/dom/Element.html
+[Element]: https://docs.oracle.com/javase/6/docs/api/index.html?org/w3c/dom/Element.html
 [element-method]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardElement.html#element--
 [append]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/io/xml/XCardElement.html#append-ezvcard.VCardDataType-java.lang.String-
 [`Xml`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Xml.html

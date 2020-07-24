@@ -1,5 +1,20 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.11.0
+_July 24, 2020_
+
+* Properties with date/time values now preserve the date/time components that were in the original timestamp string from the source vCard data ([Issue 107]). The components are stored in a `java.util.Calendar` object and can be accessed using the following methods:
+   * Anniversary.getCalendar()
+   * Birthday.getCalendar()
+   * Deathdate.getCalendar()
+   * Revision.getCalendar()
+* ez-vcard now requires at least Java 6. Java 5 is no longer supported by newer JDKs ([Issue 90]).
+* Updated Jackson dependency to latest version.
+* Minor improvements from IntelliJ code analysis.
+
+[Issue 90]: https://github.com/mangstadt/ez-vcard/issues/90
+[Issue 107]: https://github.com/mangstadt/ez-vcard/issues/107
+
 # 0.10.6
 _March 16, 2020_
 

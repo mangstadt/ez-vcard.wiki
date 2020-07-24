@@ -1,4 +1,4 @@
-ez-vcard requires Java **1.5** or above (with some exceptions, see below).
+ez-vcard requires Java **1.6** or above.
 
 ez-vcard uses the following dependencies.  Many can be excluded, depending on the kind of vCard formats your application requires. 
 
@@ -15,8 +15,8 @@ Maven coordinates: `org.freemarker:freemarker:2.3.30`
 Templating library used for creating HTML pages that contain hCards (HTML-encoded vCards).
 
 **[Jackson](http://jackson.codehaus.org)** *optional*  
-Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.10.3`  
-JSON library used for parsing and writing jCards (JSON-encoded vCards). Requires a 1.6 JVM.
+Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.11.1`  
+JSON library used for parsing and writing jCards (JSON-encoded vCards).
 
 **[Apache Commons Codec](http://commons.apache.org/codec/)**  
 Maven coordinates: `commons-codec:commons-codec:1.10`  

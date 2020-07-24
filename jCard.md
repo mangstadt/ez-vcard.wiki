@@ -1,7 +1,5 @@
 vCard data can be encoded in JSON using the **jCard** format.  The jCard specification is defined in [RFC 7095].  jCards *only* adhere to version 4.0 of the vCard specification.  They do not support versions 2.1 or 3.0.
 
-Note that, unlike the rest of ez-vcard which requires a 1.5 JVM, you must have a **1.6 JVM or later** in order to work with jCards.
-
 Below is an example of a jCard.
 
 ```json
