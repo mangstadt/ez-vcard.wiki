@@ -15,7 +15,7 @@ Maven coordinates: `org.freemarker:freemarker:2.3.30`
 Templating library used for creating HTML pages that contain hCards (HTML-encoded vCards).
 
 **[Jackson](http://jackson.codehaus.org)** *optional*  
-Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.11.1`  
+Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.11.3`  
 JSON library used for parsing and writing jCards (JSON-encoded vCards).
 
 **[Apache Commons Codec](http://commons.apache.org/codec/)**  

@@ -1,5 +1,13 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.11.1
+_October 24, 2020_
+
+* Fixed an issue where property values encoded in quoted-printable encoding would be included in 3.0 and 4.0 vCards. These vCard versions do not support quoted-printable encoding ([Issue 112]).
+* Updated Jackson dependency to latest version.
+
+[Issue 112]: https://github.com/mangstadt/ez-vcard/issues/112
+
 # 0.11.0
 _July 24, 2020_
 
