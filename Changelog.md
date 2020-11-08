@@ -1,5 +1,12 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.11.2
+_November 8, 2020_
+
+* Fixed an issue where locale-specific digit characters were used in timestamps and other numeric values ([Issue 113]).
+
+[Issue 113]: https://github.com/mangstadt/ez-vcard/issues/113
+
 # 0.11.1
 _October 24, 2020_
 
