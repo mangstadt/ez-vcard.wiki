@@ -91,9 +91,16 @@ FN;ENCODING=QUOTED-PRINTABLE;CHARSET=ISO-8859-1:Andr=E9 M=FCller
 END:VCARD
 ```
 
+### I am getting a NPE on startup when using ez-vcard with my Android app ###
+
+Several Android developers who use ez-vcard in their apps have reported getting a `NullPointerException` on startup. The exception is thrown from the static initializer of the [`Ezvcard`] class when it tries to read a `.properties` file from the classpath.
+
+Many people were able to solve the problem by adjusting their Proguard rules. See [this issue](https://github.com/mangstadt/ez-vcard/issues/116) for more information.
+
 [getStreetAddressFull]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddressFull--
 [getStreetAddresses]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddresses--
 [`HCardPage`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/io/html/HCardPage.html
 [Freemarker]: http://freemarker.incubator.apache.org/
 [template]: https://github.com/mangstadt/ez-vcard/blob/master/src/main/resources/ezvcard/io/html/hcard-template.html
 [`Address`]: http://mangstadt.github.io/ez-vcard/javadocs/latest/index.html?ezvcard/property/Address.html
+[`Ezvcard`]: https://github.com/mangstadt/ez-vcard/blob/master/src/main/java/ezvcard/Ezvcard.java
