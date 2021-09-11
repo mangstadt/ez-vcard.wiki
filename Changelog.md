@@ -1,5 +1,18 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.11.3
+_September 11, 2021_
+
+* Fixed more issues where locale-specific digit characters were used in timestamps and other numeric values ([Issue 113]).
+* Removed a `.properties` file that has been causing problems for many Android/Proguard users ([Issue 116]). 
+* Updated jsoup dependency in response to vulnerability [CVE-2021-37714] ([Issue 118]).
+* Updated jackson and freemarker dependencies to their latest versions.
+
+[Issue 113]: https://github.com/mangstadt/ez-vcard/issues/113
+[Issue 116]: https://github.com/mangstadt/ez-vcard/issues/116
+[Issue 118]: https://github.com/mangstadt/ez-vcard/issues/118
+[CVE-2021-37714]: https://nvd.nist.gov/vuln/detail/CVE-2021-37714
+
 # 0.11.2
 _November 8, 2020_
 

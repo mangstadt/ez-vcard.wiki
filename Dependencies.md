@@ -7,15 +7,15 @@ Maven coordinates: `com.github.mangstadt:vinnie:2.0.2`
 A lightweight library that reads and writes "vobject" data (vCard and iCalendar).
 
 **[jsoup](http://jsoup.org)** *optional*  
-Maven coordinates: `org.jsoup:jsoup:1.13.1`  
+Maven coordinates: `org.jsoup:jsoup:1.14.2`  
 HTML parser used for parsing hCards (HTML-encoded vCards).
 
 **[FreeMarker](http://freemarker.org)** *optional*  
-Maven coordinates: `org.freemarker:freemarker:2.3.30`  
+Maven coordinates: `org.freemarker:freemarker:2.3.31`  
 Templating library used for creating HTML pages that contain hCards (HTML-encoded vCards).
 
 **[Jackson](http://jackson.codehaus.org)** *optional*  
-Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.11.3`  
+Maven coordinates: `com.fasterxml.jackson.core:jackson-core:2.12.5`  
 JSON library used for parsing and writing jCards (JSON-encoded vCards).
 
 **[Apache Commons Codec](http://commons.apache.org/codec/)**  
