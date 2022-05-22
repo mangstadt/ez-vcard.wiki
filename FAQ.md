@@ -95,7 +95,9 @@ END:VCARD
 
 Several Android developers who use ez-vcard in their apps have reported getting a `NullPointerException` on startup. The exception is thrown from the static initializer of the [`Ezvcard`] class when it tries to read a `.properties` file from the classpath.
 
-Many people were able to solve the problem by adjusting their Proguard rules. See [this issue](https://github.com/mangstadt/ez-vcard/issues/116) for more information.
+This properties file was removed in version 0.11.3, so upgrading should resolve the issue.
+
+If you are unable to upgrade to version 0.11.3 or later, many people were able to solve the problem by adjusting their Proguard rules. See [this issue](https://github.com/mangstadt/ez-vcard/issues/116) for more information.
 
 [getStreetAddressFull]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddressFull--
 [getStreetAddresses]: http://mangstadt.github.io/ez-vcard/javadocs/latest/ezvcard/property/Address.html#getStreetAddresses--
