@@ -1,5 +1,17 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.12.0
+_February 4, 2023_
+
+* **ez-vcard now requires Java 1.8.**
+* Replaced old Java date/time code with `java.time`.
+* Replaced old Java file system code with the newer API (`java.nio.Path`, etc).
+* Impp property now uses case-insensitive string comparison for URI scheme ([Issue 123]).
+* Added "Automatic-Module-Name" to JAR file manifest.
+* Updated dependencies to their latest versions.
+
+[Issue 123]: https://github.com/mangstadt/ez-vcard/issues/123
+
 # 0.11.3
 _September 11, 2021_
 

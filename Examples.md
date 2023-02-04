@@ -80,14 +80,14 @@ _See the [[jCard]] page for more info._
 ## Example 1.5: Reading from a file
 
 ```java
-File file = new File("vcard.vcf");
+Path file = Paths.get("vcard.vcf");
 VCard vcard = Ezvcard.parse(file).first();
 ```
 
 ## Example 1.6: Reading multiple vCards from the same file
 
 ```java
-File file = new File("vcards.vcf");
+Path file = Paths.get("vcards.vcf");
 List<VCard> vcards = Ezvcard.parse(reader).all();
 ```
 
@@ -143,7 +143,7 @@ _See the [[jCard]] page for more info._
 
 ```java
 VCard vcard = ...
-File file = new File("vcard.vcf");
+Path file = Paths.get("vcard.vcf");
 Ezvcard.write(vcard).go(file);
 ```
 
@@ -151,7 +151,7 @@ Ezvcard.write(vcard).go(file);
 
 ```java
 Collection<VCard> vcards = ...
-File file = new File("vcards.vcf");
+Path file = Paths.get("vcards.vcf");
 Ezvcard.write(vcards).go(file);
 ```
 
@@ -192,8 +192,8 @@ geo.setParameter("X-VACATION", "true");
 ## Example 4.1: Converting a vCard from one version to another
 
 ```java
-File fromFile = new File("vcard-2.1.vcf");
-File toFile = new File("vcard-4.0.vcf");
+Path fromFile = Paths.get("vcard-2.1.vcf");
+Path toFile = Paths.get("vcard-4.0.vcf");
 
 VCard vcard = Ezvcard.parse(fromFile).first();
 Ezvcard.write(vcard).version(VCardVersion.V4_0).go(toFile);
@@ -246,22 +246,22 @@ public class JohnDoeVCard {
     System.out.println(vcard.validate(VCardVersion.V4_0));
 
     //write vCard
-    File file = new File("john-doe.vcf");
+    Path file = Paths.get("john-doe.vcf");
     System.out.println("Writing " + file.getName() + "...");
     Ezvcard.write(vcard).version(VCardVersion.V3_0).go(file);
 
     //write xCard
-    file = new File("john-doe.xml");
+    file = Paths.get("john-doe.xml");
     System.out.println("Writing " + file.getName() + "...");
     Ezvcard.writeXml(vcard).indent(2).go(file);
 
     //write hCard
-    file = new File("john-doe.html");
+    file = Paths.get("john-doe.html");
     System.out.println("Writing " + file.getName() + "...");
     Ezvcard.writeHtml(vcard).go(file);
 
     //write jCard
-    file = new File("john-doe.json");
+    file = Paths.get("john-doe.json");
     System.out.println("Writing " + file.getName() + "...");
     Ezvcard.writeJson(vcard).go(file);
   }

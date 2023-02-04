@@ -1,3 +1,7 @@
+**February 4, 2023**
+
+[Version 0.12.0](https://github.com/mangstadt/ez-vcard/wiki/Downloads) released.  This release updates to Java 1.8 and a few other things.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.
+
 **September 11, 2021**
 
 [Version 0.11.3](https://github.com/mangstadt/ez-vcard/wiki/Downloads) released.  This release fixes a locale-specific issue related to number formatting and updates a dependency.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.
