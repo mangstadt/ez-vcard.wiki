@@ -1,6 +1,6 @@
 | Name | Specification |
 | ---- | ------------- |
-| vCard 2.1 | [versit Consortium Specification](http://www.acatysmoof.com/posting/openwebmail-patches/041025/vCard-2.1/vcard-21.rtf) |
+| vCard 2.1 | [versit Consortium Specification](https://github.com/mangstadt/ez-vcard/raw/master/docs/vcard-21.pdf) |
 | vCard 3.0 | [RFC 2426](http://tools.ietf.org/html/rfc2426) |
 | vCard 4.0 | [RFC 6350](http://tools.ietf.org/html/rfc6350) |
 | xCard | [RFC 6351](http://tools.ietf.org/html/rfc6351) |
