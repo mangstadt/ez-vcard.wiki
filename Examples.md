@@ -88,7 +88,7 @@ VCard vcard = Ezvcard.parse(file).first();
 
 ```java
 Path file = Paths.get("vcards.vcf");
-List<VCard> vcards = Ezvcard.parse(reader).all();
+List<VCard> vcards = Ezvcard.parse(file).all();
 ```
 
 # 2 Writing
