@@ -1,5 +1,16 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.12.1
+_August 27, 2023_
+
+* Fixed an issue that caused a crash when a date/time property contained an invalid component (e.g. "13" for the month). A warning is now logged instead ([Issue 134]).
+* KIND property now uses case-insensitive string comparison for its "is*" methods ([Issue 140]).
+* Removed hyphen character from "Automatic-Module-Name" JAR manifest entry because hyphens cannot be used in module names.
+* Updated dependencies.
+
+[Issue 134]: https://github.com/mangstadt/ez-vcard/issues/134
+[Issue 140]: https://github.com/mangstadt/ez-vcard/issues/140
+
 # 0.12.0
 _February 4, 2023_
 
