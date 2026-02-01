@@ -1,5 +1,21 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.12.2-SNAPSHOT
+_TBD_
+
+* Partial dates are now parsed and written no matter what the vCard version is ([Issue 155]). Previously, they were only handled for 4.0 vCards.
+* Data URIs in PHOTO, LOGO, SOUND, and KEY properties are now parsed no matter what the vCard version is ([Issue 160]). Previously, they were only parsed for 4.0 vCards.
+* Made `Ezvcard.parse()` iterable and streamable ([PR 157]).
+* hCards: Freemarker's `TemplateException` is now propagated, since it is possible for user to provide their own template file.
+* hCards: Always use a period for the decimal separator in the GEO property, no matter the locale ([PR 147]).
+* Heavily refactored codebase to reduce cognitive complexity and utilize Java streams.
+* Updated dependencies.
+
+[PR 147]: https://github.com/mangstadt/ez-vcard/pull/147
+[Issue 155]: https://github.com/mangstadt/ez-vcard/issues/155
+[PR 157]: https://github.com/mangstadt/ez-vcard/pull/157
+[Issue 160]: https://github.com/mangstadt/ez-vcard/issues/160
+
 # 0.12.1
 _August 27, 2023_
 
