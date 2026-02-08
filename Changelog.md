@@ -5,6 +5,7 @@ _TBD_
 
 * Partial dates are now parsed and written no matter what the vCard version is ([Issue 155]). Previously, they were only handled for 4.0 vCards.
 * Data URIs in PHOTO, LOGO, SOUND, and KEY properties are now parsed no matter what the vCard version is ([Issue 160]). Previously, they were only parsed for 4.0 vCards.
+* Fix null issue with `StructuredName.setSortAs` method.
 * Made `Ezvcard.parse()` iterable and streamable ([PR 157]).
 * hCards: Freemarker's `TemplateException` is now propagated, since it is possible for user to provide their own template file.
 * hCards: Always use a period for the decimal separator in the GEO property, no matter the locale ([PR 147]).
