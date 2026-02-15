@@ -1,6 +1,6 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
-# 0.12.2-SNAPSHOT
+# 0.12.2
 _February 15, 2026_
 
 * Partial dates are now parsed and written no matter what the vCard version is ([Issue 155]). Previously, they were only handled for 4.0 vCards.
