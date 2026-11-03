@@ -1,5 +1,17 @@
 *Regarding backwards-compatibility: Regrettably, I have not been formally adhering to [semantic versioning](https://semver.org) convention when assigning version numbers to each release. Each release may or may not introduce API changes that break builds.*
 
+# 0.12.3-SNAPSHOT
+_not released_
+
+* Fixed an issue that occurred under certain locales that caused property/parameter names to break when converted to lowercase (e.g. the infamous Turkish "i").
+* UTF-8 is now uniformly used by default to read/write all vCards, no matter the vCard version or format. Previously, either UTF-8 or JVM default was used depending on the circumstances.
+* Fixed an issue that prevented a vCard from getting parsed fully if `END:VCARD` was missing at the end of the stream.
+* Fixed an issue with `GEO` that caused large uncertainty values to be formatted incorrectly ([PR 165]).
+* Fixed various edge case bugs by updating [vinnie](https://github.com/mangstadt/vinnie) dependency.
+* Updated dependencies.
+
+[PR 165]: https://github.com/mangstadt/ez-vcard/pull/165
+
 # 0.12.2
 _February 15, 2026_
 
