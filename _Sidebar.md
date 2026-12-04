@@ -4,7 +4,7 @@
 *[[Examples]]*  
 *[[FAQ]]*  
 *[Javadocs]*  
-*[[Downloads]]*
+*[[Downloads]]*  
 *[[Contributors]]*
 
 **1 [[An Overview of the vCard data format|vCard Overview]]**
