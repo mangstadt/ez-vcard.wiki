@@ -3,14 +3,20 @@
 # 0.12.3-SNAPSHOT
 _not released_
 
-* Fixed an issue that occurred under certain locales that caused property/parameter names to break when converted to lowercase (e.g. the infamous Turkish "i").
+* Fixed an issue that caused property/parameter names to break under certain locales in xCard and jCard formats (e.g. the infamous Turkish "i").
 * UTF-8 is now uniformly used by default to read/write all vCards, no matter the vCard version or format. Previously, either UTF-8 or JVM default was used depending on the circumstances.
 * Fixed an issue that prevented a vCard from getting parsed fully if `END:VCARD` was missing at the end of the stream.
 * Fixed an issue with `GEO` that caused large uncertainty values to be formatted incorrectly ([Issue 164]).
-* Fixed various edge case bugs by updating [vinnie](https://github.com/mangstadt/vinnie) dependency.
+* Fixed a character encoding issue with `GEO` and `TEL` ([PR 179]).
+* Added `UrlType` class for representing `TYPE` parameter values of the `URL` property ([Issue 62], [PR 178]).
+* Java's native base64 functionality is now used instead of code from commons-codec.
+* Fixed several edge case bugs in [vinnie](https://github.com/mangstadt/vinnie) dependency.
 * Updated dependencies.
 
+[Issue 62]: https://github.com/mangstadt/ez-vcard/issues/62
 [Issue 164]: https://github.com/mangstadt/ez-vcard/issues/164
+[PR 178]: https://github.com/mangstadt/ez-vcard/pull/178
+[PR 179]: https://github.com/mangstadt/ez-vcard/pull/179
 
 # 0.12.2
 _February 15, 2026_
