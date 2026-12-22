@@ -26,6 +26,7 @@ David Nault ([Issue 3](https://github.com/mangstadt/ez-vcard/issues/3), [Issue 7
 [PHJ2000](https://github.com/PHJ2000) ([floating-point formatting issue](https://github.com/mangstadt/ez-vcard/pull/165))  
 [Steven Ruppert](https://github.com/blendmaster) ([folding surrogate character pairs](https://github.com/mangstadt/ez-vcard/pull/36), [parsing tel URIs](https://github.com/mangstadt/ez-vcard/pull/38))  
 Melchin Sapir (README suggestion)  
+[sevenv1](https://github.com/sevenv1) ([partial date Z offsets](https://github.com/mangstadt/ez-vcard/pull/183), [label fix](https://github.com/mangstadt/ez-vcard/pull/184))  
 Matt Siegel ([base64 property value bug](https://github.com/mangstadt/ez-vcard/issues/21), [unit test bug](https://github.com/mangstadt/ez-vcard/issues/22))  
 [spannm](https://github.com/spannm) (Maven build improvements, [unit test fix](https://github.com/mangstadt/ez-vcard/pull/177))  
 David Spieler ([hCard template bug](https://github.com/mangstadt/ez-vcard/issues/19))  

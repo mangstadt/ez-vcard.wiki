@@ -1,3 +1,7 @@
+**December 22, 2026**
+
+[Version 0.12.3](https://github.com/mangstadt/ez-vcard/wiki/Downloads) released.  This release includes several bug fixes.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.
+
 **February 15, 2026**
 
 [Version 0.12.2](https://github.com/mangstadt/ez-vcard/wiki/Downloads) released.  This release includes a few bug fixes.  Please see the [changelog](https://github.com/mangstadt/ez-vcard/wiki/Changelog) for details.

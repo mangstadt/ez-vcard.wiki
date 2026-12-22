@@ -3,15 +3,17 @@
 # 0.12.3-SNAPSHOT
 _not released_
 
-* Fixed an issue that caused property/parameter names to break under certain locales in xCard and jCard formats (e.g. the infamous Turkish "i").
+* Fixed an issue that caused property/parameter names to break under certain locales in xCard and jCard formats.
 * UTF-8 is now uniformly used by default to read/write all vCards, no matter the vCard version or format. Previously, either UTF-8 or JVM default was used depending on the circumstances.
+* Java's native base64 functionality is now used instead of commons-codec.
+* Fixed an issue that caused a `NoClassDefFoundError` to be thrown any time the `VCard` class was accessed in environments where the optional freemarker dependency was excluded.
 * Fixed an issue that prevented a vCard from getting parsed fully if `END:VCARD` was missing at the end of the stream.
 * Fixed an issue with `GEO` that caused large uncertainty values to be formatted incorrectly ([Issue 164]).
 * Fixed a character encoding issues with `GEO` and `TEL` ([PR 179], [PR 180]).
 * Fixed a parsing issue with partial dates.
+* Partial dates now accept "Z" timezone offset ([PR 183]).
+* Fixed an issue where address label properties lost the address' PREF value when written to 2.1 and 3.0 vCards ([PR 184]).
 * Added `UrlType` class for representing `TYPE` parameter values of the `URL` property ([Issue 62], [PR 178]).
-* Fixed an issue that caused a `NoClassDefFoundError` to be thrown any time the `VCard` class was accessed in environments where the optional freemarker dependency was excluded.
-* Java's native base64 functionality is now used instead of code from commons-codec.
 * Fixed several edge case bugs in [vinnie](https://github.com/mangstadt/vinnie) dependency.
 * Updated dependencies.
 
@@ -20,6 +22,8 @@ _not released_
 [PR 178]: https://github.com/mangstadt/ez-vcard/pull/178
 [PR 179]: https://github.com/mangstadt/ez-vcard/pull/179
 [PR 180]: https://github.com/mangstadt/ez-vcard/pull/180
+[PR 183]: https://github.com/mangstadt/ez-vcard/pull/183
+[PR 184]: https://github.com/mangstadt/ez-vcard/pull/184
 
 # 0.12.2
 _February 15, 2026_
